@@ -4,6 +4,11 @@ SpellType is local autocomplete for Apple Silicon Macs. It shows inline
 suggestions as you write. Press Tab to accept the next complete unit, or keep
 typing to dismiss or consume matching text. Inference runs on your Mac.
 
+## Project status
+
+SpellType is a one-time open-source release provided as-is. Community forks
+are welcome to continue development and distribute their own versions.
+
 ## Build and run
 
 Use an Apple Silicon Mac with macOS 14 or later, Xcode 26 with Swift 6.2 or

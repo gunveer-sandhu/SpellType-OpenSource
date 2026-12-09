@@ -2,10 +2,10 @@
 
 ## Get the model
 
-The first public download is planned for GitHub Releases. A later Hugging Face
-mirror can offer the same archive and checksum. Either source uses the import
-steps below. This source checkout requires an existing compatible model folder
-until the download is published.
+- [Model ZIP (1.68 GB)](https://github.com/gunveer-sandhu/SpellType-OpenSource/releases/download/v1.0.20/spelltype-model-mac-arm64-stable-004.zip)
+- [SHA-256 checksum](https://github.com/gunveer-sandhu/SpellType-OpenSource/releases/download/v1.0.20/spelltype-model-mac-arm64-stable-004.zip.sha256)
+
+The archive contains the exact model files that the app verifies at import.
 
 ## Verify and import
 
@@ -37,5 +37,5 @@ human-authored synthetic data. The retained corpus has 560 training, 118
 validation, and 200 sealed evaluation cases.
 
 The source checkout includes the [synthetic quality corpus](../Tools/AutocompleteQualityCorpus/README.md)
-and deterministic replays. The code license and the model artifacts have
-separate provenance and terms.
+and deterministic replays. The SpellType adaptation is available under
+Apache 2.0. The model archive includes the license and upstream attribution.

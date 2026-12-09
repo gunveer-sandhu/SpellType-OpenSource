@@ -1,7 +1,7 @@
-# Contributing
+# Working on a fork
 
-Start with the [build instructions](README.md#build-and-run). For an app
-change, run the nearest check and include the result in your pull request.
+Start with the [build instructions](README.md#build-and-run). Run the nearest
+check when you change the app, and record the result in your fork.
 
 | Change | Command |
 | --- | --- |
