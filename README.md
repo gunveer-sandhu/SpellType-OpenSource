@@ -4,7 +4,7 @@ SpellType is local autocomplete for Apple Silicon Macs. It shows inline
 suggestions as you write. Press Tab to accept the next complete unit, or keep
 typing to dismiss or consume matching text. Inference runs on your Mac.
 
-[Interactive demo](https://spelltype.app/) · [Architecture walkthrough](docs/architecture.md) ·
+[Architecture walkthrough](docs/architecture.md) ·
 [Build instructions](#build-and-run) · [Model setup](docs/model.md)
 
 ## Project status
