@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "v2_email_train_001",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could we meet Saturday morning to divide supplies and routes for the neighborhood cleanup?",
+    "email_kind": "new_message",
+    "email_subject": "Cleanup planning"
+  },
+  {
+    "id": "v2_email_train_002",
+    "split": "train",
+    "mode": "email",
+    "draft": "Thursday works better for me, and I can arrive at the cafe shortly after noon.",
+    "email_kind": "response",
+    "email_subject": "Lunch reservation",
+    "email_sender": "Lunch organizer",
+    "email_message": "Would Thursday or Friday be easier for our lunch reservation?"
+  },
+  {
+    "id": "v2_email_train_003",
+    "split": "train",
+    "mode": "email",
+    "draft": "The kitchen faucet is still dripping; could someone inspect it on Tuesday afternoon?",
+    "email_kind": "new_message",
+    "email_subject": "Faucet repair"
+  },
+  {
+    "id": "v2_email_train_004",
+    "split": "train",
+    "mode": "email",
+    "draft": "I'll bring the practice questions and reserve a quiet table near the back.",
+    "email_kind": "response",
+    "email_subject": "Study group",
+    "email_sender": null,
+    "email_message": "Can you bring the practice questions when we study at the library?"
+  },
+  {
+    "id": "v2_email_train_005",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please use the revised attachment; the earlier file contains an outdated chart on page three.",
+    "email_kind": "new_message",
+    "email_subject": "Revised chart"
+  },
+  {
+    "id": "v2_email_train_006",
+    "split": "train",
+    "mode": "email",
+    "draft": "Two trays of lemon squares will be ready before the bake sale opens.",
+    "email_kind": "response",
+    "email_subject": "Bake sale contributions",
+    "email_sender": "Event volunteer",
+    "email_message": "What would you like to contribute to Saturday's community bake sale?"
+  },
+  {
+    "id": "v2_email_train_007",
+    "split": "train",
+    "mode": "email",
+    "draft": "Is luggage storage available for a few hours before the evening check-in window?",
+    "email_kind": "new_message",
+    "email_subject": "Early luggage storage"
+  },
+  {
+    "id": "v2_email_train_008",
+    "split": "train",
+    "mode": "email",
+    "draft": "The reset worked, and I can access my account normally again now.",
+    "email_kind": "response",
+    "email_subject": "Account access",
+    "email_sender": null,
+    "email_message": "Please try the new reset link and tell us whether access returns."
+  },
+  {
+    "id": "v2_email_train_009",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could you comment on whether the final paragraph connects clearly to the main argument?",
+    "email_kind": "new_message",
+    "email_subject": "Essay feedback"
+  },
+  {
+    "id": "v2_email_train_010",
+    "split": "train",
+    "mode": "email",
+    "draft": "I can't attend the gallery opening, but I'd love to visit another weekend.",
+    "email_kind": "response",
+    "email_subject": "Gallery opening",
+    "email_sender": "Friend",
+    "email_message": "Would you like to join me at the gallery opening this Friday?"
+  },
+  {
+    "id": "v2_email_train_011",
+    "split": "train",
+    "mode": "email",
+    "draft": "Someone will be home between one and four to let the plumber inside.",
+    "email_kind": "new_message",
+    "email_subject": "Plumber access"
+  },
+  {
+    "id": "v2_email_train_012",
+    "split": "train",
+    "mode": "email",
+    "draft": "The slides are ready, and I've added the shorter example you suggested yesterday.",
+    "email_kind": "response",
+    "email_subject": "Presentation slides",
+    "email_sender": null,
+    "email_message": "Are the presentation slides ready, including the shorter example we discussed?"
+  },
+  {
+    "id": "v2_email_train_013",
+    "split": "train",
+    "mode": "email",
+    "draft": "I'm following up to ask when the next library volunteer orientation will be held.",
+    "email_kind": "new_message",
+    "email_subject": "Volunteer orientation"
+  },
+  {
+    "id": "v2_email_train_014",
+    "split": "train",
+    "mode": "email",
+    "draft": "Thanks for the recipe; adding toasted cumin made the soup especially flavorful.",
+    "email_kind": "response",
+    "email_subject": "Soup recipe",
+    "email_sender": "Relative",
+    "email_message": "I hope the lentil soup recipe worked well for your dinner."
+  },
+  {
+    "id": "v2_email_train_015",
+    "split": "train",
+    "mode": "email",
+    "draft": "Are the upper trails dry enough for ordinary walking shoes this weekend?",
+    "email_kind": "new_message",
+    "email_subject": "Trail conditions"
+  },
+  {
+    "id": "v2_email_train_016",
+    "split": "train",
+    "mode": "email",
+    "draft": "I saw the location change and will go directly to the west entrance.",
+    "email_kind": "response",
+    "email_subject": "Workshop location",
+    "email_sender": null,
+    "email_message": "The workshop has moved from the east hall to the west entrance."
+  },
+  {
+    "id": "v2_email_train_017",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could you send another copy of the receipt for last month's equipment rental?",
+    "email_kind": "new_message",
+    "email_subject": "Rental receipt"
+  },
+  {
+    "id": "v2_email_train_018",
+    "split": "train",
+    "mode": "email",
+    "draft": "There are two open seats, and we can pick you up beside the station.",
+    "email_kind": "response",
+    "email_subject": "Festival carpool",
+    "email_sender": "Festival attendee",
+    "email_message": "Do you still have room in the carpool for the festival?"
+  },
+  {
+    "id": "v2_email_train_019",
+    "split": "train",
+    "mode": "email",
+    "draft": "Would Wednesday evening suit everyone for our next quartet practice session?",
+    "email_kind": "new_message",
+    "email_subject": "Quartet practice"
+  },
+  {
+    "id": "v2_email_train_020",
+    "split": "train",
+    "mode": "email",
+    "draft": "The label downloaded correctly; should I place it over the original shipping sticker?",
+    "email_kind": "response",
+    "email_subject": "Return label",
+    "email_sender": null,
+    "email_message": "Your return label is attached and ready to print."
+  },
+  {
+    "id": "v2_email_train_021",
+    "split": "train",
+    "mode": "email",
+    "draft": "The pottery workshop was welcoming, though a longer glazing demonstration would help beginners.",
+    "email_kind": "new_message",
+    "email_subject": "Workshop feedback"
+  },
+  {
+    "id": "v2_email_train_022",
+    "split": "train",
+    "mode": "email",
+    "draft": "The smaller porcelain knob suits the cabinet, so please use the plain white finish.",
+    "email_kind": "response",
+    "email_subject": "Cabinet knob sample",
+    "email_sender": "Hardware shop",
+    "email_message": "The replacement cabinet knobs come in two sizes and either plain white or blue patterned porcelain."
+  },
+  {
+    "id": "v2_email_train_023",
+    "split": "train",
+    "mode": "email",
+    "draft": "The shared garden needs a sturdy rake and two smaller watering cans this season.",
+    "email_kind": "new_message",
+    "email_subject": "Garden tools"
+  },
+  {
+    "id": "v2_email_train_024",
+    "split": "train",
+    "mode": "email",
+    "draft": "That column shows the review date, while the next one records final approval.",
+    "email_kind": "response",
+    "email_subject": "Spreadsheet labels",
+    "email_sender": null,
+    "email_message": "Does the highlighted column show the review date or the approval date?"
+  },
+  {
+    "id": "v2_email_train_025",
+    "split": "train",
+    "mode": "email",
+    "draft": "We're hosting a board game evening next Sunday and would be delighted if you joined us.",
+    "email_kind": "new_message",
+    "email_subject": "Board game evening"
+  },
+  {
+    "id": "v2_email_train_026",
+    "split": "train",
+    "mode": "email",
+    "draft": "Tuesday's office hours fit my schedule, and I'll bring my notes from class.",
+    "email_kind": "response",
+    "email_subject": "Office hours",
+    "email_sender": "Course instructor",
+    "email_message": "I have office hours Monday afternoon and Tuesday morning this week."
+  },
+  {
+    "id": "v2_email_train_027",
+    "split": "train",
+    "mode": "email",
+    "draft": "I'm checking whether the printed photographs from last month's session are ready for collection.",
+    "email_kind": "new_message",
+    "email_subject": "Photograph collection"
+  },
+  {
+    "id": "v2_email_train_028",
+    "split": "train",
+    "mode": "email",
+    "draft": "Yes, I collected the parcel from next door and brought it safely inside.",
+    "email_kind": "response",
+    "email_subject": "Parcel collected",
+    "email_sender": null,
+    "email_message": "Did you manage to collect the parcel that our neighbor accepted?"
+  },
+  {
+    "id": "v2_email_train_029",
+    "split": "train",
+    "mode": "email",
+    "draft": "Is the community room available for a small discussion group on Thursday evening?",
+    "email_kind": "new_message",
+    "email_subject": "Community room"
+  },
+  {
+    "id": "v2_email_train_030",
+    "split": "train",
+    "mode": "email",
+    "draft": "The adjusted timeline works, provided the first review stays scheduled for Monday.",
+    "email_kind": "response",
+    "email_subject": "Adjusted timeline",
+    "email_sender": "Project coordinator",
+    "email_message": "Could the team use this adjusted timeline for the next two milestones?"
+  },
+  {
+    "id": "v2_email_train_031",
+    "split": "train",
+    "mode": "email",
+    "draft": "The cat eats after sunset, and her favorite toy is stored beside the bookshelf.",
+    "email_kind": "new_message",
+    "email_subject": "Cat sitting notes"
+  },
+  {
+    "id": "v2_email_train_032",
+    "split": "train",
+    "mode": "email",
+    "draft": "I'll bring the rice salad without nuts and label the container clearly.",
+    "email_kind": "response",
+    "email_subject": "Potluck dish",
+    "email_sender": null,
+    "email_message": "Please tell me what dish you're bringing and whether it contains nuts."
+  },
+  {
+    "id": "v2_email_train_033",
+    "split": "train",
+    "mode": "email",
+    "draft": "I'd like to reserve two city bicycles for the full day next Friday.",
+    "email_kind": "new_message",
+    "email_subject": "Bicycle reservation"
+  },
+  {
+    "id": "v2_email_train_034",
+    "split": "train",
+    "mode": "email",
+    "draft": "Notifications are arriving again after I cleared the old preference and restarted the app.",
+    "email_kind": "response",
+    "email_subject": "Notification issue",
+    "email_sender": "App support",
+    "email_message": "Please reset the notification preference, restart the app, and check again."
+  },
+  {
+    "id": "v2_email_train_035",
+    "split": "train",
+    "mode": "email",
+    "draft": "Which materials should participants bring to the introductory watercolor class on Saturday?",
+    "email_kind": "new_message",
+    "email_subject": "Watercolor materials"
+  },
+  {
+    "id": "v2_email_train_036",
+    "split": "train",
+    "mode": "email",
+    "draft": "Let's use the covered pavilion if rain leaves the riverside lawn too wet.",
+    "email_kind": "response",
+    "email_subject": "Picnic weather plan",
+    "email_sender": null,
+    "email_message": "If it rains, should we use the covered pavilion instead of the lawn?"
+  },
+  {
+    "id": "v2_email_train_037",
+    "split": "train",
+    "mode": "email",
+    "draft": "The volunteer roster lists me twice on Sunday; please remove the later shift.",
+    "email_kind": "new_message",
+    "email_subject": "Roster correction"
+  },
+  {
+    "id": "v2_email_train_038",
+    "split": "train",
+    "mode": "email",
+    "draft": "I finished using the ladder and can return it to your porch tonight.",
+    "email_kind": "response",
+    "email_subject": "Borrowed ladder",
+    "email_sender": "Neighbor",
+    "email_message": "Are you finished with the ladder, or do you need it another day?"
+  },
+  {
+    "id": "v2_email_train_039",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could you update me on the estimate for repairing the scratched wooden cabinet?",
+    "email_kind": "new_message",
+    "email_subject": "Cabinet estimate"
+  },
+  {
+    "id": "v2_email_train_040",
+    "split": "train",
+    "mode": "email",
+    "draft": "The introduction reads clearly; the comparison section needs one concrete example before approval.",
+    "email_kind": "response",
+    "email_subject": "Proposal comments",
+    "email_sender": null,
+    "email_message": "Could you share your feedback on the current proposal draft?"
+  },
+  {
+    "id": "v2_email_train_041",
+    "split": "train",
+    "mode": "email",
+    "draft": "A few neighbors are walking the riverside path Sunday morning, and you're welcome to join.",
+    "email_kind": "new_message",
+    "email_subject": "Sunday walk"
+  },
+  {
+    "id": "v2_email_train_042",
+    "split": "train",
+    "mode": "email",
+    "draft": "Wednesday afternoon is open, so we can complete the experiment before the lab closes.",
+    "email_kind": "response",
+    "email_subject": "Lab partner schedule",
+    "email_sender": "Lab partner",
+    "email_message": "Can we finish the experiment Wednesday afternoon or Thursday morning?"
+  },
+  {
+    "id": "v2_email_train_043",
+    "split": "train",
+    "mode": "email",
+    "draft": "Do you expect the gardening guide to return to stock before the holiday weekend?",
+    "email_kind": "new_message",
+    "email_subject": "Book availability"
+  },
+  {
+    "id": "v2_email_train_044",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please sharpen the existing blade if it is sound enough for another season.",
+    "email_kind": "response",
+    "email_subject": "Lawnmower service",
+    "email_sender": null,
+    "email_message": "Your lawnmower blade can be sharpened or replaced during the service."
+  },
+  {
+    "id": "v2_email_train_045",
+    "split": "train",
+    "mode": "email",
+    "draft": "The mug arrived with a cracked handle; could you arrange a replacement in blue?",
+    "email_kind": "new_message",
+    "email_subject": "Damaged mug"
+  },
+  {
+    "id": "v2_email_train_046",
+    "split": "train",
+    "mode": "email",
+    "draft": "I'll leave the spare keys in the labeled envelope inside the hallway drawer.",
+    "email_kind": "response",
+    "email_subject": "Spare keys",
+    "email_sender": "Housemate",
+    "email_message": "Where will you leave the spare keys before your trip?"
+  },
+  {
+    "id": "v2_email_train_047",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could we reserve the larger rehearsal room for our final run-through on Monday?",
+    "email_kind": "new_message",
+    "email_subject": "Rehearsal room"
+  },
+  {
+    "id": "v2_email_train_048",
+    "split": "train",
+    "mode": "email",
+    "draft": "You may share the landscape photographs, but please keep the personal portraits private.",
+    "email_kind": "response",
+    "email_subject": "Photograph sharing",
+    "email_sender": null,
+    "email_message": "May I share some of the photographs from our trip with the group?"
+  },
+  {
+    "id": "v2_email_valid_001",
+    "split": "valid",
+    "mode": "email",
+    "draft": "I'd like to donate a framed print to the silent auction; please confirm how it should be labeled.",
+    "email_kind": "new_message",
+    "email_subject": "Silent auction donation"
+  },
+  {
+    "id": "v2_email_valid_002",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Eight o'clock is fine, and I'll have the bread stall arranged before customers arrive.",
+    "email_kind": "response",
+    "email_subject": "Market stall setup",
+    "email_sender": "Market coordinator",
+    "email_message": "Can you have your stall ready by eight for the farmers market?"
+  },
+  {
+    "id": "v2_email_valid_003",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Does the household membership include one guest admission for special exhibitions?",
+    "email_kind": "new_message",
+    "email_subject": "Museum guest admission"
+  },
+  {
+    "id": "v2_email_valid_004",
+    "split": "valid",
+    "mode": "email",
+    "draft": "The navigation feels intuitive, although the search filters need clearer labels and spacing.",
+    "email_kind": "response",
+    "email_subject": "Design review",
+    "email_sender": null,
+    "email_message": "What stood out when you reviewed the latest interface design?"
+  },
+  {
+    "id": "v2_email_valid_005",
+    "split": "valid",
+    "mode": "email",
+    "draft": "The newsletter deadline is Wednesday, not Tuesday as stated in yesterday's reminder.",
+    "email_kind": "new_message",
+    "email_subject": "Newsletter deadline correction"
+  },
+  {
+    "id": "v2_email_valid_006",
+    "split": "valid",
+    "mode": "email",
+    "draft": "We'll arrive after nine, and the lockbox instructions will make late check-in easy.",
+    "email_kind": "response",
+    "email_subject": "Late check-in",
+    "email_sender": "Rental host",
+    "email_message": "Late check-in is available using the lockbox instructions in your booking."
+  },
+  {
+    "id": "v2_email_valid_007",
+    "split": "valid",
+    "mode": "email",
+    "draft": "My sewing machine is skipping stitches; when could I bring it in for service?",
+    "email_kind": "new_message",
+    "email_subject": "Sewing machine service"
+  },
+  {
+    "id": "v2_email_valid_008",
+    "split": "valid",
+    "mode": "email",
+    "draft": "That reading order makes sense, and I'll start with the shorter historical overview.",
+    "email_kind": "response",
+    "email_subject": "Reading list order",
+    "email_sender": null,
+    "email_message": "Start with the historical overview before moving to the longer case study."
+  },
+  {
+    "id": "v2_email_valid_009",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Bring any extra flower or herb seeds to the courtyard swap next Saturday.",
+    "email_kind": "new_message",
+    "email_subject": "Courtyard seed swap"
+  },
+  {
+    "id": "v2_email_valid_010",
+    "split": "valid",
+    "mode": "email",
+    "draft": "My display name now updates correctly across both the desktop and mobile views.",
+    "email_kind": "response",
+    "email_subject": "Display name update",
+    "email_sender": "Technical support",
+    "email_message": "Please sign out once, then check whether your new display name appears everywhere."
+  },
+  {
+    "id": "v2_email_valid_011",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Could you inspect the chimney sometime before we begin using the fireplace this autumn?",
+    "email_kind": "new_message",
+    "email_subject": "Chimney inspection"
+  },
+  {
+    "id": "v2_email_valid_012",
+    "split": "valid",
+    "mode": "email",
+    "draft": "That order works for me; I'll prepare the vegetables while the bread is baking.",
+    "email_kind": "response",
+    "email_subject": "Cooking club oven schedule",
+    "email_sender": null,
+    "email_message": "The bread needs the oven first, followed by the roasted vegetables."
+  },
+  {
+    "id": "v2_email_test_001",
+    "split": "test",
+    "mode": "email",
+    "draft": "How should beginners register for the astronomy club's public telescope evening?",
+    "email_kind": "new_message",
+    "email_subject": "Telescope evening registration"
+  },
+  {
+    "id": "v2_email_test_002",
+    "split": "test",
+    "mode": "email",
+    "draft": "Thanks for confirming; I'll hand-wash both bowls and keep them out of the dishwasher.",
+    "email_kind": "response",
+    "email_subject": "Glazed bowl care",
+    "email_sender": "Ceramics studio",
+    "email_message": "The glaze is food-safe, but the finished bowls should be washed by hand."
+  },
+  {
+    "id": "v2_email_test_003",
+    "split": "test",
+    "mode": "email",
+    "draft": "The role printed on my conference badge should read facilitator rather than attendee.",
+    "email_kind": "new_message",
+    "email_subject": "Badge correction"
+  },
+  {
+    "id": "v2_email_test_004",
+    "split": "test",
+    "mode": "email",
+    "draft": "I'll need them Saturday morning, and I'm planning to follow the longer marked route.",
+    "email_kind": "response",
+    "email_subject": "Snowshoe rental",
+    "email_sender": null,
+    "email_message": "Which day do you need the snowshoes, and which route are you planning?"
+  },
+  {
+    "id": "v2_email_test_005",
+    "split": "test",
+    "mode": "email",
+    "draft": "Could the archive scan these posters at a resolution suitable for a small exhibition print?",
+    "email_kind": "new_message",
+    "email_subject": "Poster scanning"
+  },
+  {
+    "id": "v2_email_test_006",
+    "split": "test",
+    "mode": "email",
+    "draft": "I'll join the shoreline bird count and bring a spare pair of binoculars.",
+    "email_kind": "response",
+    "email_subject": "Shoreline bird count",
+    "email_sender": "Wildlife group",
+    "email_message": "Can you join Sunday's shoreline bird count, and do you have binoculars?"
+  },
+  {
+    "id": "v2_email_test_007",
+    "split": "test",
+    "mode": "email",
+    "draft": "The upright piano sounds uneven again; are tuning appointments available during weekday mornings?",
+    "email_kind": "new_message",
+    "email_subject": "Piano tuning"
+  },
+  {
+    "id": "v2_email_test_008",
+    "split": "test",
+    "mode": "email",
+    "draft": "Removing the old download restored syncing, including my highlights from the latest chapter.",
+    "email_kind": "response",
+    "email_subject": "Reader sync restored",
+    "email_sender": null,
+    "email_message": "Try removing the old download before syncing the book again."
+  },
+  {
+    "id": "v2_email_test_009",
+    "split": "test",
+    "mode": "email",
+    "draft": "Which terminal exit is closest to the evening airport shuttle pickup point?",
+    "email_kind": "new_message",
+    "email_subject": "Airport shuttle stop"
+  },
+  {
+    "id": "v2_email_test_010",
+    "split": "test",
+    "mode": "email",
+    "draft": "Thanks for the reminder; I'll change into clean shoes before entering the studio.",
+    "email_kind": "response",
+    "email_subject": "Dance class footwear",
+    "email_sender": "Dance instructor",
+    "email_message": "The studio floor is delicate, so please bring clean, soft-soled shoes."
+  },
+  {
+    "id": "v2_email_test_011",
+    "split": "test",
+    "mode": "email",
+    "draft": "The west wall has been cleaned and primed, so painting can begin after lunch.",
+    "email_kind": "new_message",
+    "email_subject": "Mural wall preparation"
+  },
+  {
+    "id": "v2_email_test_012",
+    "split": "test",
+    "mode": "email",
+    "draft": "The green compost bin arrived this morning and fits neatly beside the shed.",
+    "email_kind": "response",
+    "email_subject": "Compost bin delivery",
+    "email_sender": null,
+    "email_message": "Your replacement compost bin is scheduled for delivery today."
+  },
+  {
+    "id": "v2_email_test_013",
+    "split": "test",
+    "mode": "email",
+    "draft": "I'd like the tutoring session to focus on interpreting graphs and explaining each conclusion clearly.",
+    "email_kind": "new_message",
+    "email_subject": "Tutoring focus"
+  },
+  {
+    "id": "v2_email_test_014",
+    "split": "test",
+    "mode": "email",
+    "draft": "The transcript edits look accurate, especially the corrected timestamps around the closing interview.",
+    "email_kind": "response",
+    "email_subject": "Podcast transcript edits",
+    "email_sender": "Audio producer",
+    "email_message": "Please review the corrected transcript timestamps before we publish the episode."
+  },
+  {
+    "id": "v2_email_test_015",
+    "split": "test",
+    "mode": "email",
+    "draft": "I received two shipping notices for one order; could you confirm that only one parcel was sent?",
+    "email_kind": "new_message",
+    "email_subject": "Duplicate shipping notice"
+  },
+  {
+    "id": "v2_email_test_016",
+    "split": "test",
+    "mode": "email",
+    "draft": "The lobby table is easy to find, so let's hold the book exchange there.",
+    "email_kind": "response",
+    "email_subject": "Book exchange location",
+    "email_sender": null,
+    "email_message": "Would the lobby table or upstairs landing be better for our book exchange?"
+  },
+  {
+    "id": "v2_email_test_017",
+    "split": "test",
+    "mode": "email",
+    "draft": "Could the jacket sleeves be shortened before the celebration at the end of the month?",
+    "email_kind": "new_message",
+    "email_subject": "Jacket alteration"
+  },
+  {
+    "id": "v2_email_test_018",
+    "split": "test",
+    "mode": "email",
+    "draft": "We'll purchase firewood onsite and keep it covered beside the cooking shelter.",
+    "email_kind": "response",
+    "email_subject": "Campsite firewood",
+    "email_sender": "Campground office",
+    "email_message": "Firewood is sold onsite and should remain covered if rain begins."
+  },
+  {
+    "id": "v2_email_test_019",
+    "split": "test",
+    "mode": "email",
+    "draft": "Please send twelve copies of the updated sheet music before Thursday's choir rehearsal.",
+    "email_kind": "new_message",
+    "email_subject": "Choir music copies"
+  },
+  {
+    "id": "v2_email_test_020",
+    "split": "test",
+    "mode": "email",
+    "draft": "The digital manual opened correctly, and its maintenance diagram answers my original question.",
+    "email_kind": "response",
+    "email_subject": "Appliance manual",
+    "email_sender": null,
+    "email_message": "We've attached the appliance manual with the maintenance diagram you requested."
+  },
+  {
+    "id": "v2_email_test_021",
+    "split": "test",
+    "mode": "email",
+    "draft": "Has the corrected classified advertisement been scheduled for next weekend's local edition?",
+    "email_kind": "new_message",
+    "email_subject": "Classified advertisement"
+  },
+  {
+    "id": "v2_email_test_022",
+    "split": "test",
+    "mode": "email",
+    "draft": "Arranging three tables per row will leave enough space for participants to move between activities.",
+    "email_kind": "response",
+    "email_subject": "Workshop room layout",
+    "email_sender": "Venue coordinator",
+    "email_message": "How should we arrange the tables for your hands-on workshop?"
+  },
+  {
+    "id": "v2_email_test_023",
+    "split": "test",
+    "mode": "email",
+    "draft": "Thank you for the rosemary cutting; it's already growing new leaves near my kitchen window.",
+    "email_kind": "new_message",
+    "email_subject": "Rosemary cutting"
+  },
+  {
+    "id": "v2_email_test_024",
+    "split": "test",
+    "mode": "email",
+    "draft": "A recording would help because I'll miss the live seminar while traveling home.",
+    "email_kind": "response",
+    "email_subject": "Seminar recording",
+    "email_sender": null,
+    "email_message": "Would a recording be useful for anyone unable to attend the live seminar?"
+  },
+  {
+    "id": "v2_email_test_025",
+    "split": "test",
+    "mode": "email",
+    "draft": "I found a blue corner piece under the cafe table after Wednesday's puzzle night.",
+    "email_kind": "new_message",
+    "email_subject": "Missing puzzle piece"
+  },
+  {
+    "id": "v2_email_test_026",
+    "split": "test",
+    "mode": "email",
+    "draft": "The replacement lid seals properly, and the bottle no longer leaks in my bag.",
+    "email_kind": "response",
+    "email_subject": "Bottle lid replacement",
+    "email_sender": "Customer care",
+    "email_message": "Please check the replacement lid and report whether the seal holds."
+  },
+  {
+    "id": "v2_email_test_027",
+    "split": "test",
+    "mode": "email",
+    "draft": "The cycling map marks the riverside bridge incorrectly; the route crosses one block farther north.",
+    "email_kind": "new_message",
+    "email_subject": "Cycling map correction"
+  },
+  {
+    "id": "v2_email_test_028",
+    "split": "test",
+    "mode": "email",
+    "draft": "Six labeled crates are ready, with the heavier pantry items packed on the bottom.",
+    "email_kind": "response",
+    "email_subject": "Pantry crate count",
+    "email_sender": null,
+    "email_message": "How many crates are packed, and are the heavier items arranged safely?"
+  },
+  {
+    "id": "v2_email_test_029",
+    "split": "test",
+    "mode": "email",
+    "draft": "Is there a printed route guide showing the landmarks discussed during the harbor tour?",
+    "email_kind": "new_message",
+    "email_subject": "Harbor tour commentary"
+  },
+  {
+    "id": "v2_email_test_030",
+    "split": "test",
+    "mode": "email",
+    "draft": "The width matches my notes, but I'll measure the screen height once more tonight.",
+    "email_kind": "response",
+    "email_subject": "Window screen measurements",
+    "email_sender": "Repair shop",
+    "email_message": "Please confirm both window screen measurements before we cut the frame."
+  },
+  {
+    "id": "v2_email_train_049",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could we schedule the final costume fitting before Thursday evening's community theater rehearsal?",
+    "email_kind": "new_message",
+    "email_subject": "Final costume fitting"
+  },
+  {
+    "id": "v2_email_train_050",
+    "split": "train",
+    "mode": "email",
+    "draft": "Will the striped awning fabric arrive before the cafe closes on Thursday?",
+    "email_kind": "new_message",
+    "email_subject": "Striped awning fabric"
+  },
+  {
+    "id": "v2_email_train_051",
+    "split": "train",
+    "mode": "email",
+    "draft": "The courtyard bicycle rack has started wobbling; could the mounting bolts be checked this week?",
+    "email_kind": "new_message",
+    "email_subject": "Courtyard bicycle rack"
+  },
+  {
+    "id": "v2_email_train_052",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could the hardware co-op label each fastener drawer by size before the next stock count?",
+    "email_kind": "new_message",
+    "email_subject": "Fastener drawer labels"
+  },
+  {
+    "id": "v2_email_train_053",
+    "split": "train",
+    "mode": "email",
+    "draft": "I may have left a striped umbrella beneath my seat after the afternoon screening.",
+    "email_kind": "new_message",
+    "email_subject": "Umbrella after screening"
+  },
+  {
+    "id": "v2_email_train_054",
+    "split": "train",
+    "mode": "email",
+    "draft": "We have six extra tomato seedlings to contribute to the school garden this spring.",
+    "email_kind": "new_message",
+    "email_subject": "Tomato seedling contribution"
+  },
+  {
+    "id": "v2_email_train_055",
+    "split": "train",
+    "mode": "email",
+    "draft": "May I record our local history conversation for the neighborhood archive next month?",
+    "email_kind": "new_message",
+    "email_subject": "Oral history recording"
+  },
+  {
+    "id": "v2_email_train_056",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could you estimate the cost of repairing a mantel clock that has stopped chiming?",
+    "email_kind": "new_message",
+    "email_subject": "Mantel clock repair"
+  },
+  {
+    "id": "v2_email_train_057",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please add me to the waiting list for the adult beginner swimming course.",
+    "email_kind": "new_message",
+    "email_subject": "Beginner swimming waitlist"
+  },
+  {
+    "id": "v2_email_train_058",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could you mail two linen samples in the warmer neutral colors shown online?",
+    "email_kind": "new_message",
+    "email_subject": "Linen fabric samples"
+  },
+  {
+    "id": "v2_email_train_059",
+    "split": "train",
+    "mode": "email",
+    "draft": "Is the orchard tour route suitable for visitors using a walking frame?",
+    "email_kind": "new_message",
+    "email_subject": "Orchard tour route"
+  },
+  {
+    "id": "v2_email_train_060",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could the theater workshop restring an old marionette before the children's performance in June?",
+    "email_kind": "new_message",
+    "email_subject": "Marionette restringing"
+  },
+  {
+    "id": "v2_email_train_061",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could the reading society borrow the library's portable display case for its anniversary exhibit?",
+    "email_kind": "new_message",
+    "email_subject": "Portable display case"
+  },
+  {
+    "id": "v2_email_train_062",
+    "split": "train",
+    "mode": "email",
+    "draft": "Does the appliance shop stock replacement carbon filters for a recirculating cooker hood?",
+    "email_kind": "new_message",
+    "email_subject": "Cooker hood filters"
+  },
+  {
+    "id": "v2_email_train_063",
+    "split": "train",
+    "mode": "email",
+    "draft": "Can we book a pair of shaded picnic benches for a family lunch next Sunday?",
+    "email_kind": "new_message",
+    "email_subject": "Shaded picnic benches"
+  },
+  {
+    "id": "v2_email_train_064",
+    "split": "train",
+    "mode": "email",
+    "draft": "Will the medium roast decaffeinated beans be back on the shelf by Friday?",
+    "email_kind": "new_message",
+    "email_subject": "Decaffeinated coffee beans"
+  },
+  {
+    "id": "v2_email_train_065",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please print the new alphabetical dividers on heavier card before the cooking club reorganizes its recipe box.",
+    "email_kind": "new_message",
+    "email_subject": "Recipe box dividers"
+  },
+  {
+    "id": "v2_email_train_066",
+    "split": "train",
+    "mode": "email",
+    "draft": "Is covered canoe storage available at the boathouse for the remainder of summer?",
+    "email_kind": "new_message",
+    "email_subject": "Summer canoe storage"
+  },
+  {
+    "id": "v2_email_train_067",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please leave the bookcase panels with reception rather than outside the building entrance.",
+    "email_kind": "new_message",
+    "email_subject": "Bookcase panel delivery"
+  },
+  {
+    "id": "v2_email_train_068",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could the heritage center lend us a handcart for moving framed panels into the gallery?",
+    "email_kind": "new_message",
+    "email_subject": "Gallery handcart loan"
+  },
+  {
+    "id": "v2_email_train_069",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could the school theater borrow your painted garden gate for its spring production?",
+    "email_kind": "new_message",
+    "email_subject": "Garden gate prop loan"
+  },
+  {
+    "id": "v2_email_train_070",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please send a preview showing the photograph with the moss green mat option.",
+    "email_kind": "new_message",
+    "email_subject": "Photograph mat preview"
+  },
+  {
+    "id": "v2_email_train_071",
+    "split": "train",
+    "mode": "email",
+    "draft": "Does the guesthouse breakfast include a vegetarian option that can be prepared without eggs?",
+    "email_kind": "new_message",
+    "email_subject": "Guesthouse breakfast option"
+  },
+  {
+    "id": "v2_email_train_072",
+    "split": "train",
+    "mode": "email",
+    "draft": "The library return slot jams halfway open when a large book passes through it.",
+    "email_kind": "new_message",
+    "email_subject": "Library return slot"
+  },
+  {
+    "id": "v2_email_train_073",
+    "split": "train",
+    "mode": "email",
+    "draft": "Would you save the larger wool remnants from my alterations for a small patchwork project?",
+    "email_kind": "new_message",
+    "email_subject": "Wool fabric remnants"
+  },
+  {
+    "id": "v2_email_train_074",
+    "split": "train",
+    "mode": "email",
+    "draft": "May I bring a toaster with an unreliable timer to Saturday's repair cafe?",
+    "email_kind": "new_message",
+    "email_subject": "Repair cafe toaster"
+  },
+  {
+    "id": "v2_email_train_075",
+    "split": "train",
+    "mode": "email",
+    "draft": "Is advance permission required for a small sketching group to visit the public garden?",
+    "email_kind": "new_message",
+    "email_subject": "Public garden sketching"
+  },
+  {
+    "id": "v2_email_train_076",
+    "split": "train",
+    "mode": "email",
+    "draft": "Our paper recycling bin lost a wheel during collection and needs to be replaced.",
+    "email_kind": "new_message",
+    "email_subject": "Recycling bin wheel"
+  },
+  {
+    "id": "v2_email_train_077",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please label my pottery club shelf before the new term begins next Monday.",
+    "email_kind": "new_message",
+    "email_subject": "Pottery club shelf label"
+  },
+  {
+    "id": "v2_email_train_078",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could you confirm whether seats remain in the quiet coach on the morning train?",
+    "email_kind": "new_message",
+    "email_subject": "Quiet coach seats"
+  },
+  {
+    "id": "v2_email_train_079",
+    "split": "train",
+    "mode": "email",
+    "draft": "My surname is misspelled in the draft program for Saturday's dance recital.",
+    "email_kind": "new_message",
+    "email_subject": "Dance recital program"
+  },
+  {
+    "id": "v2_email_train_080",
+    "split": "train",
+    "mode": "email",
+    "draft": "Which paper weight would you recommend for hand binding a small collection of poems?",
+    "email_kind": "new_message",
+    "email_subject": "Bookbinding paper weight"
+  },
+  {
+    "id": "v2_email_train_081",
+    "split": "train",
+    "mode": "email",
+    "draft": "We need one more volunteer for the lobby plant watering rota during August.",
+    "email_kind": "new_message",
+    "email_subject": "Lobby plant rota"
+  },
+  {
+    "id": "v2_email_train_082",
+    "split": "train",
+    "mode": "email",
+    "draft": "Has the restored weather vane been installed on the town hall roof for Saturday's open day?",
+    "email_kind": "new_message",
+    "email_subject": "Town hall weather vane"
+  },
+  {
+    "id": "v2_email_train_083",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could your shop clean a camera lens with dust trapped behind the front element?",
+    "email_kind": "new_message",
+    "email_subject": "Camera lens cleaning"
+  },
+  {
+    "id": "v2_email_train_084",
+    "split": "train",
+    "mode": "email",
+    "draft": "I'm interested in visiting the community radio studio during its next public tour.",
+    "email_kind": "new_message",
+    "email_subject": "Community radio tour"
+  },
+  {
+    "id": "v2_email_train_085",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could the local mill prepare two bags of rye flour for collection on Friday?",
+    "email_kind": "new_message",
+    "email_subject": "Rye flour order"
+  },
+  {
+    "id": "v2_email_train_086",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please reserve one beginner table for our first visit to the Thursday chess club.",
+    "email_kind": "new_message",
+    "email_subject": "Beginner chess table"
+  },
+  {
+    "id": "v2_email_train_087",
+    "split": "train",
+    "mode": "email",
+    "draft": "Do you rent small lap looms for beginners attending the weekend weaving circle?",
+    "email_kind": "new_message",
+    "email_subject": "Beginner lap loom rental"
+  },
+  {
+    "id": "v2_email_train_088",
+    "split": "train",
+    "mode": "email",
+    "draft": "Are monthly locker rentals available near the public pool's changing rooms?",
+    "email_kind": "new_message",
+    "email_subject": "Pool locker rental"
+  },
+  {
+    "id": "v2_email_train_089",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please include one sample of the recycled cream envelope with my stationery proof.",
+    "email_kind": "new_message",
+    "email_subject": "Recycled envelope sample"
+  },
+  {
+    "id": "v2_email_train_090",
+    "split": "train",
+    "mode": "email",
+    "draft": "I can water the young street trees on Tuesday and Friday mornings this month.",
+    "email_kind": "new_message",
+    "email_subject": "Street tree watering"
+  },
+  {
+    "id": "v2_email_train_091",
+    "split": "train",
+    "mode": "email",
+    "draft": "What time does the museum coat check close after the Friday evening lecture?",
+    "email_kind": "new_message",
+    "email_subject": "Museum coat check hours"
+  },
+  {
+    "id": "v2_email_train_092",
+    "split": "train",
+    "mode": "email",
+    "draft": "The porch light outside cabin twelve flickers and may need a new bulb.",
+    "email_kind": "new_message",
+    "email_subject": "Cabin porch light"
+  },
+  {
+    "id": "v2_email_train_093",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could I review a color proof before the larger batch of posters is printed?",
+    "email_kind": "new_message",
+    "email_subject": "Poster color proof"
+  },
+  {
+    "id": "v2_email_train_094",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please let me know when the delivery vase can be returned to your flower shop.",
+    "email_kind": "new_message",
+    "email_subject": "Delivery vase return"
+  },
+  {
+    "id": "v2_email_train_095",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could you send the complete ingredient list before next week's regional cooking class?",
+    "email_kind": "new_message",
+    "email_subject": "Cooking class ingredients"
+  },
+  {
+    "id": "v2_email_train_096",
+    "split": "train",
+    "mode": "email",
+    "draft": "We would like fifteen minutes for a sound check before the park concert begins.",
+    "email_kind": "new_message",
+    "email_subject": "Park concert sound check"
+  },
+  {
+    "id": "v2_email_train_097",
+    "split": "train",
+    "mode": "email",
+    "draft": "I found an original newspaper announcing the ferry launch; would the archive like it for the local collection?",
+    "email_kind": "new_message",
+    "email_subject": "Historic ferry newspaper donation"
+  },
+  {
+    "id": "v2_email_train_098",
+    "split": "train",
+    "mode": "email",
+    "draft": "Could I book a morning slot for a small dog's first professional grooming visit?",
+    "email_kind": "new_message",
+    "email_subject": "First dog grooming visit"
+  },
+  {
+    "id": "v2_email_train_099",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please collect the empty moving boxes from the lobby sometime after Wednesday afternoon.",
+    "email_kind": "new_message",
+    "email_subject": "Empty moving box collection"
+  },
+  {
+    "id": "v2_email_train_100",
+    "split": "train",
+    "mode": "email",
+    "draft": "The firm cushion suits the stool, and dark blue will hide marks from regular use.",
+    "email_kind": "response",
+    "email_subject": "Piano stool upholstery",
+    "email_sender": "Upholsterer",
+    "email_message": "Would you prefer the soft or firm cushion, and which fabric color should we use?"
+  },
+  {
+    "id": "v2_email_train_101",
+    "split": "train",
+    "mode": "email",
+    "draft": "Thanks for checking, but I need the guide this weekend, so please don't hold a copy.",
+    "email_kind": "response",
+    "email_subject": "Backordered field guide",
+    "email_sender": "Bookshop assistant",
+    "email_message": "The field guide is backordered until next Tuesday; would you like us to hold a copy?"
+  },
+  {
+    "id": "v2_email_train_102",
+    "split": "train",
+    "mode": "email",
+    "draft": "I can return the wheelbarrow Sunday morning after I finish spreading the compost.",
+    "email_kind": "response",
+    "email_subject": "Wheelbarrow return",
+    "email_sender": "Neighbor",
+    "email_message": "When do you think you can bring the wheelbarrow back?"
+  },
+  {
+    "id": "v2_email_train_103",
+    "split": "train",
+    "mode": "email",
+    "draft": "The shorter route sounds better, especially since it still includes the old railway arches.",
+    "email_kind": "response",
+    "email_subject": "Historic district walk",
+    "email_sender": "Tour guide",
+    "email_message": "We can offer a shorter historic district route that still reaches the railway arches."
+  },
+  {
+    "id": "v2_email_train_104",
+    "split": "train",
+    "mode": "email",
+    "draft": "The wider shade fits securely now and no longer brushes against the switch.",
+    "email_kind": "response",
+    "email_subject": "Lamp shade fitting",
+    "email_sender": "Lighting repairer",
+    "email_message": "The wider replacement shade is ready; please check that it clears the lamp switch."
+  },
+  {
+    "id": "v2_email_train_105",
+    "split": "train",
+    "mode": "email",
+    "draft": "I received the renewal form and will bring the completed copy to Thursday's meeting.",
+    "email_kind": "response",
+    "email_subject": "Membership renewal",
+    "email_sender": "Club secretary",
+    "email_message": "Your membership renewal form is attached and can also be returned at the next meeting."
+  },
+  {
+    "id": "v2_email_train_106",
+    "split": "train",
+    "mode": "email",
+    "draft": "The plain kraft sleeves will work, and I would like fifty included with the order.",
+    "email_kind": "response",
+    "email_subject": "Record sleeve order",
+    "email_sender": "Record shop",
+    "email_message": "We can supply plain kraft record sleeves or printed sleeves in the same size."
+  },
+  {
+    "id": "v2_email_train_107",
+    "split": "train",
+    "mode": "email",
+    "draft": "Tuesday afternoon works, and someone will be present to guide the delivery truck.",
+    "email_kind": "response",
+    "email_subject": "Compost delivery",
+    "email_sender": "Garden coordinator",
+    "email_message": "Can someone accept the compost delivery on Tuesday afternoon?"
+  },
+  {
+    "id": "v2_email_train_108",
+    "split": "train",
+    "mode": "email",
+    "draft": "Friday at five conflicts with work; could we keep Wednesday or choose an earlier Friday time?",
+    "email_kind": "response",
+    "email_subject": "Music lesson change",
+    "email_sender": "Music teacher",
+    "email_message": "I can move your lesson from Wednesday to Friday at five."
+  },
+  {
+    "id": "v2_email_train_109",
+    "split": "train",
+    "mode": "email",
+    "draft": "The uncoated ivory paper has the softer finish I wanted for the invitations.",
+    "email_kind": "response",
+    "email_subject": "Invitation paper stock",
+    "email_sender": "Print studio",
+    "email_message": "Do the invitations suit the smooth coated stock or the softer uncoated ivory paper?"
+  },
+  {
+    "id": "v2_email_train_110",
+    "split": "train",
+    "mode": "email",
+    "draft": "The medium mesh will separate the stones without removing too much useful soil.",
+    "email_kind": "response",
+    "email_subject": "Garden sieve mesh",
+    "email_sender": "Garden supplier",
+    "email_message": "The soil sieves are available with fine, medium, or wide mesh."
+  },
+  {
+    "id": "v2_email_train_111",
+    "split": "train",
+    "mode": "email",
+    "draft": "I can prepare the wicks on Friday afternoon and bundle them by length.",
+    "email_kind": "response",
+    "email_subject": "Lantern workshop wicks",
+    "email_sender": "Craft instructor",
+    "email_message": "The workshop needs someone to cut cotton wicks before Saturday's lantern-making session."
+  },
+  {
+    "id": "v2_email_train_112",
+    "split": "train",
+    "mode": "email",
+    "draft": "We'll reach the house around seven and join everyone for dinner shortly afterward.",
+    "email_kind": "response",
+    "email_subject": "Guest room arrival",
+    "email_sender": "Host",
+    "email_message": "What time do you expect to reach the house for dinner?"
+  },
+  {
+    "id": "v2_email_train_113",
+    "split": "train",
+    "mode": "email",
+    "draft": "The rounded grip feels steadier and still leaves my fingers clear of the ink.",
+    "email_kind": "response",
+    "email_subject": "Wooden stamp handle",
+    "email_sender": "Printmaking tutor",
+    "email_message": "The workshop stamps use either a rounded wooden grip or a flatter rectangular handle."
+  },
+  {
+    "id": "v2_email_train_114",
+    "split": "train",
+    "mode": "email",
+    "draft": "Saturday suits me; the library card used for the request is already in my wallet.",
+    "email_kind": "response",
+    "email_subject": "Interlibrary loan pickup",
+    "email_sender": "Library assistant",
+    "email_message": "Your interlibrary loan has arrived and can be collected through Saturday."
+  },
+  {
+    "id": "v2_email_train_115",
+    "split": "train",
+    "mode": "email",
+    "draft": "The north field is fine, and our group can move the cones before practice begins.",
+    "email_kind": "response",
+    "email_subject": "Practice field change",
+    "email_sender": "Team coach",
+    "email_message": "Practice has moved to the north field because the usual pitch is being reseeded."
+  },
+  {
+    "id": "v2_email_train_116",
+    "split": "train",
+    "mode": "email",
+    "draft": "The dark wooden buttons match the fabric best, so please use those for the coat.",
+    "email_kind": "response",
+    "email_subject": "Coat button options",
+    "email_sender": "Tailor",
+    "email_message": "The coat can be finished with dark wooden buttons or the original black style."
+  },
+  {
+    "id": "v2_email_train_117",
+    "split": "train",
+    "mode": "email",
+    "draft": "One drying rack will hold the prints if we stagger the two workshop groups.",
+    "email_kind": "response",
+    "email_subject": "Darkroom drying rack",
+    "email_sender": "Photography tutor",
+    "email_message": "The darkroom has two drying racks available for the afternoon print workshop."
+  },
+  {
+    "id": "v2_email_train_118",
+    "split": "train",
+    "mode": "email",
+    "draft": "The revised label is accurate, including the date and the medium listed beneath the title.",
+    "email_kind": "response",
+    "email_subject": "Artwork label proof",
+    "email_sender": "Gallery staff",
+    "email_message": "The artwork label now includes the corrected date and medium; please review the proof."
+  },
+  {
+    "id": "v2_email_train_119",
+    "split": "train",
+    "mode": "email",
+    "draft": "The matte white finish will keep attention on the sculpture rather than the base.",
+    "email_kind": "response",
+    "email_subject": "Display plinth finish",
+    "email_sender": "Gallery preparator",
+    "email_message": "The display plinth can be finished in matte white or sealed natural wood."
+  },
+  {
+    "id": "v2_email_train_120",
+    "split": "train",
+    "mode": "email",
+    "draft": "The blue felt lining will protect the corners without making the case too tight.",
+    "email_kind": "response",
+    "email_subject": "Accordion case lining",
+    "email_sender": "Instrument repairer",
+    "email_message": "The accordion case can be lined with blue felt or thicker gray wool."
+  },
+  {
+    "id": "v2_email_train_121",
+    "split": "train",
+    "mode": "email",
+    "draft": "Six smooth boards will suffice, allowing us to rotate the damp sheets between them.",
+    "email_kind": "response",
+    "email_subject": "Paper drying boards",
+    "email_sender": "Print workshop",
+    "email_message": "How many drying boards will your group need during the handmade paper session?"
+  },
+  {
+    "id": "v2_email_train_122",
+    "split": "train",
+    "mode": "email",
+    "draft": "The smaller guards leave enough clearance beside the shelves, so please fit that size.",
+    "email_kind": "response",
+    "email_subject": "Book trolley wheel guards",
+    "email_sender": "Library workshop",
+    "email_message": "Which wheel guard size should we fit to the narrow book trolley?"
+  },
+  {
+    "id": "v2_email_train_123",
+    "split": "train",
+    "mode": "email",
+    "draft": "Four cloth-covered weights will hold the corners flat without touching the printed border.",
+    "email_kind": "response",
+    "email_subject": "Drafting sheet weights",
+    "email_sender": "Design studio",
+    "email_message": "The drafting table has several cloth-covered weights available for the large plan sheets."
+  },
+  {
+    "id": "v2_email_train_124",
+    "split": "train",
+    "mode": "email",
+    "draft": "The ten o'clock departure gives us enough daylight for the hilltop stop.",
+    "email_kind": "response",
+    "email_subject": "Scenic bus departure",
+    "email_sender": "Travel planner",
+    "email_message": "The scenic bus leaves at ten or noon and pauses at the hilltop viewpoint."
+  },
+  {
+    "id": "v2_email_train_125",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please order the replacement switch; I am happy to wait until the part arrives.",
+    "email_kind": "response",
+    "email_subject": "Desk fan repair",
+    "email_sender": "Repair shop",
+    "email_message": "The fan needs a replacement switch that should arrive early next week."
+  },
+  {
+    "id": "v2_email_train_126",
+    "split": "train",
+    "mode": "email",
+    "draft": "I can collect it Saturday morning and will bring straps to keep the frame steady.",
+    "email_kind": "response",
+    "email_subject": "Spinning wheel collection",
+    "email_sender": null,
+    "email_message": "The restored spinning wheel can be collected on Saturday morning."
+  },
+  {
+    "id": "v2_email_train_127",
+    "split": "train",
+    "mode": "email",
+    "draft": "The medium pot will be large enough for the recipe and easier to store afterward.",
+    "email_kind": "response",
+    "email_subject": "Soup pot size",
+    "email_sender": null,
+    "email_message": "We have medium and large stockpots available for the soup workshop."
+  },
+  {
+    "id": "v2_email_train_128",
+    "split": "train",
+    "mode": "email",
+    "draft": "The earlier start suits me, and I'll meet the group beside the east gate.",
+    "email_kind": "response",
+    "email_subject": "Dawn bird walk",
+    "email_sender": null,
+    "email_message": "The dawn bird walk will begin thirty minutes earlier beside the east gate."
+  },
+  {
+    "id": "v2_email_train_129",
+    "split": "train",
+    "mode": "email",
+    "draft": "The tighter crop emphasizes the doorway, so please use it for the exhibition panel.",
+    "email_kind": "response",
+    "email_subject": "Exhibition photograph crop",
+    "email_sender": null,
+    "email_message": "I uploaded two crops of the doorway photograph for your exhibition panel."
+  },
+  {
+    "id": "v2_email_train_130",
+    "split": "train",
+    "mode": "email",
+    "draft": "The pear filling sounds ideal, especially with the toasted almond topping you described.",
+    "email_kind": "response",
+    "email_subject": "Pastry filling choice",
+    "email_sender": null,
+    "email_message": "The pastry can be filled with pear or plum and finished with toasted almonds."
+  },
+  {
+    "id": "v2_email_train_131",
+    "split": "train",
+    "mode": "email",
+    "draft": "Comments on pacing would be most useful before I revise the middle section.",
+    "email_kind": "response",
+    "email_subject": "Writing circle feedback",
+    "email_sender": null,
+    "email_message": "Which section of your new story should the writing circle discuss most closely?"
+  },
+  {
+    "id": "v2_email_train_132",
+    "split": "train",
+    "mode": "email",
+    "draft": "Apartment numbers will be clearer and take less space on the narrow shelf edges.",
+    "email_kind": "response",
+    "email_subject": "Parcel shelf labels",
+    "email_sender": null,
+    "email_message": "Should the shared parcel shelves use apartment numbers or alphabetical labels?"
+  },
+  {
+    "id": "v2_email_train_133",
+    "split": "train",
+    "mode": "email",
+    "draft": "I'll order the revised workbook so my exercises match the pages used in class.",
+    "email_kind": "response",
+    "email_subject": "Language workbook edition",
+    "email_sender": null,
+    "email_message": "This term uses the revised workbook, although the chapter sequence is mostly unchanged."
+  },
+  {
+    "id": "v2_email_train_134",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please reserve the larger skates because I will be wearing thick socks.",
+    "email_kind": "response",
+    "email_subject": "Ice skate reservation",
+    "email_sender": null,
+    "email_message": "We can reserve either skate size; thick socks may affect which feels more comfortable."
+  },
+  {
+    "id": "v2_email_train_135",
+    "split": "train",
+    "mode": "email",
+    "draft": "Yes, all six are empty, labeled, and bundled together for Monday's return.",
+    "email_kind": "response",
+    "email_subject": "Poster mailing tubes",
+    "email_sender": null,
+    "email_message": "Are the six poster tubes ready to come back to the print shop?"
+  },
+  {
+    "id": "v2_email_train_136",
+    "split": "train",
+    "mode": "email",
+    "draft": "The new mister produces an even spray and does not drip between uses.",
+    "email_kind": "response",
+    "email_subject": "Plant mister replacement",
+    "email_sender": null,
+    "email_message": "Please test the replacement plant mister, then describe how evenly the nozzle sprays."
+  },
+  {
+    "id": "v2_email_train_137",
+    "split": "train",
+    "mode": "email",
+    "draft": "The narrow gaps look balanced and still leave enough room for the border pieces.",
+    "email_kind": "response",
+    "email_subject": "Ceramic house number spacing",
+    "email_sender": null,
+    "email_message": "The house number tiles can be mounted close together or separated by narrow gaps."
+  },
+  {
+    "id": "v2_email_train_138",
+    "split": "train",
+    "mode": "email",
+    "draft": "The readings are complete, and I can bring the rain gauge back tomorrow.",
+    "email_kind": "response",
+    "email_subject": "Rain gauge return",
+    "email_sender": null,
+    "email_message": "Have you finished recording this week's rainfall with the gauge I lent you?"
+  },
+  {
+    "id": "v2_email_train_139",
+    "split": "train",
+    "mode": "email",
+    "draft": "The shorter roll is correct, but the cream canvas should be slightly heavier.",
+    "email_kind": "response",
+    "email_subject": "Canvas roll weight",
+    "email_sender": null,
+    "email_message": "The canvas order lists two roll lengths and two available fabric weights."
+  },
+  {
+    "id": "v2_email_train_140",
+    "split": "train",
+    "mode": "email",
+    "draft": "I can measure and bundle the bunting on Thursday evening before the decorating team arrives.",
+    "email_kind": "response",
+    "email_subject": "Festival bunting preparation",
+    "email_sender": null,
+    "email_message": "Could you prepare the fabric bunting before the hall decorating starts on Friday?"
+  },
+  {
+    "id": "v2_email_train_141",
+    "split": "train",
+    "mode": "email",
+    "draft": "The recessed grips are easier to stack, so that option will suit the storage room.",
+    "email_kind": "response",
+    "email_subject": "Wooden crate handles",
+    "email_sender": null,
+    "email_message": "The wooden storage crates can use rope handles or recessed side grips."
+  },
+  {
+    "id": "v2_email_train_142",
+    "split": "train",
+    "mode": "email",
+    "draft": "Twelve aprons should cover the participants, with two smaller sizes kept near the entrance.",
+    "email_kind": "response",
+    "email_subject": "Workshop apron count",
+    "email_sender": null,
+    "email_message": "How many cotton aprons should we prepare for the printing class?"
+  },
+  {
+    "id": "v2_email_train_143",
+    "split": "train",
+    "mode": "email",
+    "draft": "The washable liner fits the hamper neatly and keeps loose threads away from the wicker.",
+    "email_kind": "response",
+    "email_subject": "Sewing hamper liner",
+    "email_sender": null,
+    "email_message": "Try the washable cotton liner and check whether it sits flat inside the hamper."
+  },
+  {
+    "id": "v2_email_train_144",
+    "split": "train",
+    "mode": "email",
+    "draft": "The notes would be helpful, particularly the diagram explained near the end.",
+    "email_kind": "response",
+    "email_subject": "Public lecture notes",
+    "email_sender": null,
+    "email_message": "I can share my notes from the public lecture, including the final diagram."
+  },
+  {
+    "id": "v2_email_train_145",
+    "split": "train",
+    "mode": "email",
+    "draft": "I'll bring a folding table and a cloth for the neighborhood yard sale.",
+    "email_kind": "response",
+    "email_subject": "Yard sale table",
+    "email_sender": null,
+    "email_message": "Can you bring an extra folding table for the neighborhood yard sale?"
+  },
+  {
+    "id": "v2_email_train_146",
+    "split": "train",
+    "mode": "email",
+    "draft": "The rust-colored square balances the cooler fabrics, so let's place it near the center.",
+    "email_kind": "response",
+    "email_subject": "Quilt square placement",
+    "email_sender": null,
+    "email_message": "Would the rust-colored square work near the center of the quilt?"
+  },
+  {
+    "id": "v2_email_train_147",
+    "split": "train",
+    "mode": "email",
+    "draft": "Neither option works this week, but please include me when the next volunteer tour is scheduled.",
+    "email_kind": "response",
+    "email_subject": "Aquarium volunteer tour",
+    "email_sender": null,
+    "email_message": "The aquarium volunteer tour is offered Wednesday evening or Saturday morning."
+  },
+  {
+    "id": "v2_email_train_148",
+    "split": "train",
+    "mode": "email",
+    "draft": "The shorter planter fits the ledge and still leaves room to open the window.",
+    "email_kind": "response",
+    "email_subject": "Balcony herb planter",
+    "email_sender": null,
+    "email_message": "The cedar herb planters come in two lengths for narrow balcony ledges."
+  },
+  {
+    "id": "v2_email_train_149",
+    "split": "train",
+    "mode": "email",
+    "draft": "The caption is accurate, but the street name should be capitalized in the final version.",
+    "email_kind": "response",
+    "email_subject": "Newsletter photograph caption",
+    "email_sender": null,
+    "email_message": "Please review the proposed caption for the neighborhood newsletter photograph."
+  },
+  {
+    "id": "v2_email_train_150",
+    "split": "train",
+    "mode": "email",
+    "draft": "The rubber base grips the floor now, and the door remains open without sliding.",
+    "email_kind": "response",
+    "email_subject": "Library doorstop repair",
+    "email_sender": null,
+    "email_message": "We added a new rubber base to the heavy doorstop and tested it on the smooth floor."
+  },
+  {
+    "id": "v2_email_valid_013",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Could our class attend the handbell demonstration scheduled at the cultural center next month?",
+    "email_kind": "new_message",
+    "email_subject": "Handbell demonstration visit"
+  },
+  {
+    "id": "v2_email_valid_014",
+    "split": "valid",
+    "mode": "email",
+    "draft": "The updated rehearsal room still echoes near the rear wall; could someone assess the remaining reflection?",
+    "email_kind": "new_message",
+    "email_subject": "Rehearsal room echo"
+  },
+  {
+    "id": "v2_email_valid_015",
+    "split": "valid",
+    "mode": "email",
+    "draft": "What time can unopened pantry donations be delivered to the community kitchen on Sunday?",
+    "email_kind": "new_message",
+    "email_subject": "Pantry donation hours"
+  },
+  {
+    "id": "v2_email_valid_016",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Could the courtyard fountain lights remain on until the evening garden tour finishes?",
+    "email_kind": "new_message",
+    "email_subject": "Courtyard fountain lighting"
+  },
+  {
+    "id": "v2_email_valid_017",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Are visitors welcome to observe the community orchestra's open rehearsal on Tuesday?",
+    "email_kind": "new_message",
+    "email_subject": "Open orchestra rehearsal"
+  },
+  {
+    "id": "v2_email_valid_018",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Could the print shop produce twenty simple bookplates using the attached leaf illustration?",
+    "email_kind": "new_message",
+    "email_subject": "Leaf bookplate printing"
+  },
+  {
+    "id": "v2_email_valid_019",
+    "split": "valid",
+    "mode": "email",
+    "draft": "The rain barrel workshop should include a temporary collection setup for renters who cannot alter exterior walls.",
+    "email_kind": "new_message",
+    "email_subject": "Rain barrel workshop"
+  },
+  {
+    "id": "v2_email_valid_020",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Do you lend portable magnifiers for visitors examining the upstairs coin collection?",
+    "email_kind": "new_message",
+    "email_subject": "Coin display magnifiers"
+  },
+  {
+    "id": "v2_email_valid_021",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Could the clock shop engrave a short date beneath the restored brass desk bell?",
+    "email_kind": "new_message",
+    "email_subject": "Desk bell engraving"
+  },
+  {
+    "id": "v2_email_valid_022",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Neither delivery window works for me; could the trays be held at the nursery until Sunday?",
+    "email_kind": "response",
+    "email_subject": "Herb tray delivery",
+    "email_sender": "Nursery coordinator",
+    "email_message": "Your herb trays can be delivered Friday morning or Saturday afternoon."
+  },
+  {
+    "id": "v2_email_valid_023",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Two audio receivers will be enough, and we can collect them before the tour begins.",
+    "email_kind": "response",
+    "email_subject": "Walking tour receivers",
+    "email_sender": "Tour office",
+    "email_message": "We can reserve portable audio receivers for anyone joining the walking tour."
+  },
+  {
+    "id": "v2_email_valid_024",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Please hold the ribbon for me; Thursday evening is my easiest collection time.",
+    "email_kind": "response",
+    "email_subject": "Typewriter ribbon replacement",
+    "email_sender": "Repair counter",
+    "email_message": "A matching replacement ribbon has arrived for your manual typewriter."
+  },
+  {
+    "id": "v2_email_valid_025",
+    "split": "valid",
+    "mode": "email",
+    "draft": "I'll bring the shallow pan because it will fit comfortably on the shared oven rack.",
+    "email_kind": "response",
+    "email_subject": "Baking pan choice",
+    "email_sender": "Baking instructor",
+    "email_message": "Please bring either a shallow pan or a deep round tin to the baking session."
+  },
+  {
+    "id": "v2_email_valid_026",
+    "split": "valid",
+    "mode": "email",
+    "draft": "The north room sounds suitable, especially with the adjustable blinds for the afternoon session.",
+    "email_kind": "response",
+    "email_subject": "Afternoon art room",
+    "email_sender": "Art center coordinator",
+    "email_message": "The north room has adjustable blinds and is available for your afternoon art session."
+  },
+  {
+    "id": "v2_email_valid_027",
+    "split": "valid",
+    "mode": "email",
+    "draft": "The larger diagrams are much clearer, and every instruction now fits on one page.",
+    "email_kind": "response",
+    "email_subject": "Workshop handout revision",
+    "email_sender": null,
+    "email_message": "The revised handout uses larger diagrams and a shorter set of instructions."
+  },
+  {
+    "id": "v2_email_valid_028",
+    "split": "valid",
+    "mode": "email",
+    "draft": "I'll return the empty basket when I collect next week's vegetable order.",
+    "email_kind": "response",
+    "email_subject": "Produce order basket",
+    "email_sender": null,
+    "email_message": "Your produce order is ready in a reusable basket that can be returned later."
+  },
+  {
+    "id": "v2_email_valid_029",
+    "split": "valid",
+    "mode": "email",
+    "draft": "That connection leaves enough time, so I'll keep the original departure.",
+    "email_kind": "response",
+    "email_subject": "Regional rail connection",
+    "email_sender": null,
+    "email_message": "The regional train arrives twelve minutes before your connecting service departs."
+  },
+  {
+    "id": "v2_email_valid_030",
+    "split": "valid",
+    "mode": "email",
+    "draft": "Both cards read well, though the second card needs shorter wording on its lower line.",
+    "email_kind": "response",
+    "email_subject": "Community kitchen shelf cards",
+    "email_sender": null,
+    "email_message": "Please review the two instruction cards prepared for the community kitchen's storage shelves."
+  },
+  {
+    "id": "v2_email_test_031",
+    "split": "test",
+    "mode": "email",
+    "draft": "Could you supply two weatherproof chains for the wooden porch swing at our community hall?",
+    "email_kind": "new_message",
+    "email_subject": "Porch swing chains"
+  },
+  {
+    "id": "v2_email_test_032",
+    "split": "test",
+    "mode": "email",
+    "draft": "May customers bring clean glass jars for refills at the new grocery counter?",
+    "email_kind": "new_message",
+    "email_subject": "Grocery refill jars"
+  },
+  {
+    "id": "v2_email_test_033",
+    "split": "test",
+    "mode": "email",
+    "draft": "I can demonstrate simple paper marbling during the craft library's open afternoon next Wednesday.",
+    "email_kind": "new_message",
+    "email_subject": "Paper marbling demonstration"
+  },
+  {
+    "id": "v2_email_test_034",
+    "split": "test",
+    "mode": "email",
+    "draft": "Could a rigid storage box be made for the fragile hand-painted mask from last century?",
+    "email_kind": "new_message",
+    "email_subject": "Historic mask storage box"
+  },
+  {
+    "id": "v2_email_test_035",
+    "split": "test",
+    "mode": "email",
+    "draft": "Could the botanical print be photographed before conservation work begins on its faded lower corner?",
+    "email_kind": "new_message",
+    "email_subject": "Botanical print conservation"
+  },
+  {
+    "id": "v2_email_test_036",
+    "split": "test",
+    "mode": "email",
+    "draft": "Should we leave the rented cottage linens folded upstairs or beside the laundry basket?",
+    "email_kind": "new_message",
+    "email_subject": "Cottage linen checkout"
+  },
+  {
+    "id": "v2_email_test_037",
+    "split": "test",
+    "mode": "email",
+    "draft": "The blue tiles arrived one box short; could the missing carton be delivered before installation begins?",
+    "email_kind": "new_message",
+    "email_subject": "Bathroom tile delivery shortage"
+  },
+  {
+    "id": "v2_email_test_038",
+    "split": "test",
+    "mode": "email",
+    "draft": "Please pause the weekly newspaper delivery for the first two Saturdays of September.",
+    "email_kind": "new_message",
+    "email_subject": "Newspaper delivery pause"
+  },
+  {
+    "id": "v2_email_test_039",
+    "split": "test",
+    "mode": "email",
+    "draft": "Are waterproof seat cushions available to borrow during the outdoor cinema evening?",
+    "email_kind": "new_message",
+    "email_subject": "Outdoor cinema cushions"
+  },
+  {
+    "id": "v2_email_test_040",
+    "split": "test",
+    "mode": "email",
+    "draft": "Could the orchestra program be printed in a larger type size for easier reading?",
+    "email_kind": "new_message",
+    "email_subject": "Large print orchestra program"
+  },
+  {
+    "id": "v2_email_test_041",
+    "split": "test",
+    "mode": "email",
+    "draft": "I can share jars of sourdough starter at the bread club meeting on Monday.",
+    "email_kind": "new_message",
+    "email_subject": "Sourdough starter jars"
+  },
+  {
+    "id": "v2_email_test_042",
+    "split": "test",
+    "mode": "email",
+    "draft": "When may I pick up the cleaned stage curtains from your workshop?",
+    "email_kind": "new_message",
+    "email_subject": "Stage curtain collection"
+  },
+  {
+    "id": "v2_email_test_043",
+    "split": "test",
+    "mode": "email",
+    "draft": "Is the introductory soldering session suitable for someone who has only assembled simple kits?",
+    "email_kind": "new_message",
+    "email_subject": "Introductory soldering session"
+  },
+  {
+    "id": "v2_email_test_044",
+    "split": "test",
+    "mode": "email",
+    "draft": "This donated coat needs a working zipper before it goes onto the winter clothing rack.",
+    "email_kind": "new_message",
+    "email_subject": "Donated coat zipper"
+  },
+  {
+    "id": "v2_email_test_045",
+    "split": "test",
+    "mode": "email",
+    "draft": "Please check whether the gallery skylight shades are still set to close before noon.",
+    "email_kind": "new_message",
+    "email_subject": "Gallery skylight shades"
+  },
+  {
+    "id": "v2_email_test_046",
+    "split": "test",
+    "mode": "email",
+    "draft": "I'll book a bicycle space and remove the front basket before boarding.",
+    "email_kind": "response",
+    "email_subject": "Coach bicycle storage",
+    "email_sender": "Coach station",
+    "email_message": "Bicycles can travel in the coach luggage compartment when a space is reserved in advance."
+  },
+  {
+    "id": "v2_email_test_047",
+    "split": "test",
+    "mode": "email",
+    "draft": "The pale ash frame will suit the map better than the darker walnut molding.",
+    "email_kind": "response",
+    "email_subject": "Map frame molding",
+    "email_sender": "Frame shop",
+    "email_message": "Would you prefer pale ash or dark walnut molding around the restored map?"
+  },
+  {
+    "id": "v2_email_test_048",
+    "split": "test",
+    "mode": "email",
+    "draft": "The wider top section will give the climbing roses more support, so please include that one.",
+    "email_kind": "response",
+    "email_subject": "Garden arch sections",
+    "email_sender": "Metalwork studio",
+    "email_message": "The garden arch can use a narrow or wide top section between the two side frames."
+  },
+  {
+    "id": "v2_email_test_049",
+    "split": "test",
+    "mode": "email",
+    "draft": "That's fine; I'll consult it there on Friday and bring my notes for comparison.",
+    "email_kind": "response",
+    "email_subject": "Reference volume access",
+    "email_sender": "Library desk",
+    "email_message": "The atlas volume is available only in the reading room because its binding is fragile."
+  },
+  {
+    "id": "v2_email_test_050",
+    "split": "test",
+    "mode": "email",
+    "draft": "Neither sole matches the original flexibility, so I'd prefer to wait for a closer replacement.",
+    "email_kind": "response",
+    "email_subject": "Rehearsal shoe soles",
+    "email_sender": "Shoe repairer",
+    "email_message": "We can fit either a lightweight sole or a thicker outdoor sole to the shoes."
+  },
+  {
+    "id": "v2_email_test_051",
+    "split": "test",
+    "mode": "email",
+    "draft": "The riverside cafe is our preferred stop; we will meet the group again at one.",
+    "email_kind": "response",
+    "email_subject": "Excursion lunch stop",
+    "email_sender": "Excursion organizer",
+    "email_message": "The coach can stop near the riverside cafe or continue directly to the museum."
+  },
+  {
+    "id": "v2_email_test_052",
+    "split": "test",
+    "mode": "email",
+    "draft": "I'll leave the first layer overnight before adding the finer lines in blue.",
+    "email_kind": "response",
+    "email_subject": "Printmaking ink layers",
+    "email_sender": "Printmaking tutor",
+    "email_message": "The first ink layer should dry fully before you print the finer blue lines."
+  },
+  {
+    "id": "v2_email_test_053",
+    "split": "test",
+    "mode": "email",
+    "draft": "The sheltered lower deck sounds best because we'll have two large instrument cases.",
+    "email_kind": "response",
+    "email_subject": "Ferry deck seating",
+    "email_sender": null,
+    "email_message": "The upper deck is open, while the lower deck has sheltered seating and more luggage space."
+  },
+  {
+    "id": "v2_email_test_054",
+    "split": "test",
+    "mode": "email",
+    "draft": "Put the notes at the back so singers reach the music immediately when rehearsal begins.",
+    "email_kind": "response",
+    "email_subject": "Choir folder page order",
+    "email_sender": null,
+    "email_message": "Should the new choir folders place rehearsal notes before or after the sheet music?"
+  },
+  {
+    "id": "v2_email_test_055",
+    "split": "test",
+    "mode": "email",
+    "draft": "I can refresh the noticeboard twice next week and recycle the expired event sheets.",
+    "email_kind": "response",
+    "email_subject": "Community noticeboard rotation",
+    "email_sender": null,
+    "email_message": "The community noticeboard needs two updates while the usual volunteer is away."
+  },
+  {
+    "id": "v2_email_test_056",
+    "split": "test",
+    "mode": "email",
+    "draft": "I no longer need the spare ticket, so please release it rather than transferring it.",
+    "email_kind": "response",
+    "email_subject": "Spare concert ticket",
+    "email_sender": null,
+    "email_message": "The spare concert ticket can be transferred or left for collection at the entrance."
+  },
+  {
+    "id": "v2_email_test_057",
+    "split": "test",
+    "mode": "email",
+    "draft": "The larger ingredient column is easier to scan, so let's keep this layout.",
+    "email_kind": "response",
+    "email_subject": "Recipe card layout",
+    "email_sender": null,
+    "email_message": "I moved the ingredient column beside the photograph and increased its width."
+  },
+  {
+    "id": "v2_email_test_058",
+    "split": "test",
+    "mode": "email",
+    "draft": "Graphite pencils are sufficient, so the ink pens will stay at home.",
+    "email_kind": "response",
+    "email_subject": "Museum sketch materials",
+    "email_sender": null,
+    "email_message": "Only dry drawing materials are permitted during the museum sketching session."
+  },
+  {
+    "id": "v2_email_test_059",
+    "split": "test",
+    "mode": "email",
+    "draft": "The single outlet can power the speaker, so we'll bring an insulated carrier instead of the warming tray.",
+    "email_kind": "response",
+    "email_subject": "Picnic shelter outlet",
+    "email_sender": null,
+    "email_message": "The picnic shelter has one electrical outlet near the preparation counter."
+  },
+  {
+    "id": "v2_email_test_060",
+    "split": "test",
+    "mode": "email",
+    "draft": "The muted green roof blends nicely with the fence, so please use that color.",
+    "email_kind": "response",
+    "email_subject": "Birdhouse roof color",
+    "email_sender": null,
+    "email_message": "Should the birdhouse roof be painted muted green or left as natural wood?"
+  }
+]

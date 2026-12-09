@@ -1,0 +1,360 @@
+[
+  {
+    "id": "v2_numeric_train_plain_time_01",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll unlock the studio early and have the wheels ready by 8:10 a.m.",
+    "stable_context": "The beginner pottery orientation starts at 8:10 a.m.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "time", "value": "8:10 a.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll unlock the studio early and have the wheels ready by "},
+      {"name": "numeric_partial", "prefix": "I'll unlock the studio early and have the wheels ready by 8"},
+      {"name": "true_healing", "prefix": "I'll unlock the studio early and have the wheels ready by 8:10 a"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_time_02",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I should finish repotting the ferns before the 3:35 p.m. misting cycle begins.",
+    "stable_context": "The greenhouse misting cycle is set for 3:35 p.m.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "time", "value": "3:35 p.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I should finish repotting the ferns before the "},
+      {"name": "numeric_partial", "prefix": "I should finish repotting the ferns before the 3"},
+      {"name": "true_healing", "prefix": "I should finish repotting the ferns before the 3:35 p"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_time_03",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll lay out the thread and needles before the demonstration starts at 12:50 p.m.",
+    "stable_context": "The bookbinding demonstration begins at 12:50 p.m.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "time", "value": "12:50 p.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll lay out the thread and needles before the demonstration starts at "},
+      {"name": "numeric_partial", "prefix": "I'll lay out the thread and needles before the demonstration starts at 1"},
+      {"name": "true_healing", "prefix": "I'll lay out the thread and needles before the demonstration starts at 12:50 p"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_time_04",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I need to test both microphones before our recording begins at 5:05 p.m.",
+    "stable_context": "The community radio recording starts at 5:05 p.m.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "time", "value": "5:05 p.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I need to test both microphones before our recording begins at "},
+      {"name": "numeric_partial", "prefix": "I need to test both microphones before our recording begins at 5"},
+      {"name": "true_healing", "prefix": "I need to test both microphones before our recording begins at 5:05 p"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_date_01",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The calendar note now holds the seed swap on March 18 for our group.",
+    "stable_context": "Our neighborhood seed swap will take place on March 18.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "date", "value": "March 18"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "The calendar note now holds the seed swap on "},
+      {"name": "numeric_partial", "prefix": "The calendar note now holds the seed swap on March 1"},
+      {"name": "true_healing", "prefix": "The calendar note now holds the seed swap on Mar"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_date_02",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll reserve the larger table for our puzzle exchange on April 25 this spring.",
+    "stable_context": "The library approved April 25 for our puzzle exchange.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "date", "value": "April 25"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll reserve the larger table for our puzzle exchange on "},
+      {"name": "numeric_partial", "prefix": "I'll reserve the larger table for our puzzle exchange on April 2"},
+      {"name": "true_healing", "prefix": "I'll reserve the larger table for our puzzle exchange on Apr"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_date_03",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The rehearsal notes now list the costume fitting for July 17 in the annex.",
+    "stable_context": "The costume fitting has been arranged for July 17.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "date", "value": "July 17"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "The rehearsal notes now list the costume fitting for "},
+      {"name": "numeric_partial", "prefix": "The rehearsal notes now list the costume fitting for July 1"},
+      {"name": "true_healing", "prefix": "The rehearsal notes now list the costume fitting for Jul"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_date_04",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I moved the lantern-making reminder to December 16 as the printed flyer specifies.",
+    "stable_context": "The winter lantern-making session is listed for December 16.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "date", "value": "December 16"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I moved the lantern-making reminder to "},
+      {"name": "numeric_partial", "prefix": "I moved the lantern-making reminder to December 1"},
+      {"name": "true_healing", "prefix": "I moved the lantern-making reminder to Dec"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_quantity_01",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll clear the drying racks before the class finishes all 36 clay tiles.",
+    "stable_context": "This mosaic class will glaze 36 clay tiles.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "quantity", "value": "36 clay tiles"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll clear the drying racks before the class finishes all "},
+      {"name": "numeric_partial", "prefix": "I'll clear the drying racks before the class finishes all 3"},
+      {"name": "true_healing", "prefix": "I'll clear the drying racks before the class finishes all 36 clay ti"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_quantity_02",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The folder should contain a clean song sheet for each of the 14 singers.",
+    "stable_context": "The chamber group has 14 singers this season.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "quantity", "value": "14 singers"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "The folder should contain a clean song sheet for each of the "},
+      {"name": "numeric_partial", "prefix": "The folder should contain a clean song sheet for each of the 1"},
+      {"name": "true_healing", "prefix": "The folder should contain a clean song sheet for each of the 14 sing"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_quantity_03",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I set aside enough waterproof markers to label all 72 plant tags.",
+    "stable_context": "The nursery tray arrived with 72 plant tags.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "quantity", "value": "72 plant tags"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I set aside enough waterproof markers to label all "},
+      {"name": "numeric_partial", "prefix": "I set aside enough waterproof markers to label all 7"},
+      {"name": "true_healing", "prefix": "I set aside enough waterproof markers to label all 72 plant ta"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_measurement_01",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll trim the foam carefully until the cushion panel measures 96 cm across.",
+    "stable_context": "The bench cushion panel should be 96 cm wide.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "measurement", "value": "96 cm"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll trim the foam carefully until the cushion panel measures "},
+      {"name": "numeric_partial", "prefix": "I'll trim the foam carefully until the cushion panel measures 9"},
+      {"name": "true_healing", "prefix": "I'll trim the foam carefully until the cushion panel measures 96 c"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_measurement_02",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll label the shelf so everyone knows this ceramic jug holds 3.2 liters.",
+    "stable_context": "The ceramic jug has a marked capacity of 3.2 liters.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "measurement", "value": "3.2 liters"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll label the shelf so everyone knows this ceramic jug holds "},
+      {"name": "numeric_partial", "prefix": "I'll label the shelf so everyone knows this ceramic jug holds 3"},
+      {"name": "true_healing", "prefix": "I'll label the shelf so everyone knows this ceramic jug holds 3.2 li"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_measurement_03",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll reserve enough tablet storage for the offline gallery guide of 640 MB.",
+    "stable_context": "The offline gallery guide occupies 640 MB on each tablet.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "measurement", "value": "640 MB"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll reserve enough tablet storage for the offline gallery guide of "},
+      {"name": "numeric_partial", "prefix": "I'll reserve enough tablet storage for the offline gallery guide of 6"},
+      {"name": "true_healing", "prefix": "I'll reserve enough tablet storage for the offline gallery guide of 640 M"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_ordinal_01",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll return the carving tools to the 26th drawer after sharpening them.",
+    "stable_context": "The spare carving tools belong in the 26th drawer.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "ordinal", "value": "26th"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll return the carving tools to the "},
+      {"name": "numeric_partial", "prefix": "I'll return the carving tools to the 2"},
+      {"name": "true_healing", "prefix": "I'll return the carving tools to the 26t"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_ordinal_02",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "My listening notes should begin with the 33rd track on the rehearsal album.",
+    "stable_context": "The conductor asked us to study the 33rd track first.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "ordinal", "value": "33rd"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "My listening notes should begin with the "},
+      {"name": "numeric_partial", "prefix": "My listening notes should begin with the 3"},
+      {"name": "true_healing", "prefix": "My listening notes should begin with the 33r"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_ordinal_03",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The striped yarn should go back into the 34th basket after winding.",
+    "stable_context": "The weaving room map assigns striped yarn to the 34th basket.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "ordinal", "value": "34th"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "The striped yarn should go back into the "},
+      {"name": "numeric_partial", "prefix": "The striped yarn should go back into the 3"},
+      {"name": "true_healing", "prefix": "The striped yarn should go back into the 34t"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_version_01",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll document the planetarium laptop as running v6.1 before rehearsal.",
+    "stable_context": "The planetarium control laptop is running v6.1.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "version", "value": "v6.1"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll document the planetarium laptop as running "},
+      {"name": "numeric_partial", "prefix": "I'll document the planetarium laptop as running v6."},
+      {"name": "true_healing", "prefix": "I'll document the planetarium laptop as running v"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_version_02",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The pottery label guide should remain on template v7.5 for this batch.",
+    "stable_context": "The studio selected template v7.5 for pottery shelf labels.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "version", "value": "v7.5"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "The pottery label guide should remain on template "},
+      {"name": "numeric_partial", "prefix": "The pottery label guide should remain on template v7."},
+      {"name": "true_healing", "prefix": "The pottery label guide should remain on template v"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_plain_version_03",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll note that the weather display uses firmware v3.2 in the equipment binder.",
+    "stable_context": "The courtyard weather display uses firmware v3.2.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "version", "value": "v3.2"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll note that the weather display uses firmware "},
+      {"name": "numeric_partial", "prefix": "I'll note that the weather display uses firmware v3."},
+      {"name": "true_healing", "prefix": "I'll note that the weather display uses firmware v"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_plain_time_01",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "I'll finish checking the stage lamps before the matinee call at 11:35 a.m.",
+    "stable_context": "The matinee lighting call is at 11:35 a.m.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "time", "value": "11:35 a.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll finish checking the stage lamps before the matinee call at "},
+      {"name": "numeric_partial", "prefix": "I'll finish checking the stage lamps before the matinee call at 1"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_plain_date_01",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "The display checklist now places our quilt exhibition opening on June 21.",
+    "stable_context": "The quilt exhibition will open on June 21.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "date", "value": "June 21"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "The display checklist now places our quilt exhibition opening on "},
+      {"name": "true_healing", "prefix": "The display checklist now places our quilt exhibition opening on Jun"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_plain_quantity_01",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "I'll restock the rolling art cart with all 22 new sketchbooks.",
+    "stable_context": "The supply room received 22 new sketchbooks.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "quantity", "value": "22 new sketchbooks"},
+    "custom_cuts": [
+      {"name": "numeric_partial", "prefix": "I'll restock the rolling art cart with all 2"},
+      {"name": "true_healing", "prefix": "I'll restock the rolling art cart with all 22 new sketch"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_plain_measurement_01",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "I'll hem the linen until the finished table runner is exactly 110 cm long.",
+    "stable_context": "The finished table runner needs to be 110 cm long.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "measurement", "value": "110 cm"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll hem the linen until the finished table runner is exactly "},
+      {"name": "numeric_partial", "prefix": "I'll hem the linen until the finished table runner is exactly 1"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_plain_ordinal_01",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "I'll place the landscape study on the 23rd hook along the gallery rail.",
+    "stable_context": "The hanging plan assigns the landscape study to the 23rd hook.",
+    "plain_product": "notes",
+    "numeric_copy": {"category": "ordinal", "value": "23rd"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll place the landscape study on the "},
+      {"name": "true_healing", "prefix": "I'll place the landscape study on the 23r"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_plain_version_01",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "I'll record the listening station cue library as using index format v8.7.",
+    "stable_context": "The listening station cue library uses index format v8.7.",
+    "plain_product": "google_docs",
+    "numeric_copy": {"category": "version", "value": "v8.7"},
+    "custom_cuts": [
+      {"name": "numeric_partial", "prefix": "I'll record the listening station cue library as using index format v8."},
+      {"name": "true_healing", "prefix": "I'll record the listening station cue library as using index format v"}
+    ]
+  }
+]

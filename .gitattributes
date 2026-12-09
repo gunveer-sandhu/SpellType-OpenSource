@@ -1,0 +1,6 @@
+# Preserve upstream license and notice text verbatim.
+LICENSE whitespace=-blank-at-eol,-blank-at-eof
+licenses/mlx-swift/THIRD_PARTY.md whitespace=-blank-at-eol,-blank-at-eof
+licenses/mlx-swift/json/LICENSE.MIT whitespace=-blank-at-eol,-blank-at-eof
+licenses/swift-asn1/LICENSE.txt whitespace=-blank-at-eol,-blank-at-eof
+licenses/swift-asn1/NOTICE.txt whitespace=-blank-at-eol,-blank-at-eof

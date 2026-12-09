@@ -1,0 +1,412 @@
+[
+  {
+    "id": "v2_numeric_train_email_time_01",
+    "split": "train",
+    "mode": "email",
+    "draft": "I will have the practice room unlocked before the piano tuner arrives at 10:30 a.m.",
+    "email_kind": "response",
+    "email_subject": "Piano tuning visit",
+    "email_sender": "Tuning service",
+    "email_message": "The piano tuner is due at the practice room at 10:30 a.m.",
+    "numeric_copy": {"category": "time", "value": "10:30 a.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I will have the practice room unlocked before the piano tuner arrives at "},
+      {"name": "numeric_partial", "prefix": "I will have the practice room unlocked before the piano tuner arrives at 1"},
+      {"name": "true_healing", "prefix": "I will have the practice room unlocked before the piano tuner arrives at 10:30 a"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_time_02",
+    "split": "train",
+    "mode": "email",
+    "draft": "I can collect the centerpiece samples from your workshop at 4:45 p.m.",
+    "email_kind": "response",
+    "email_subject": "Centerpiece samples",
+    "email_sender": "Floral workshop",
+    "email_message": "The centerpiece samples will be ready for collection at 4:45 p.m.",
+    "numeric_copy": {"category": "time", "value": "4:45 p.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I can collect the centerpiece samples from your workshop at "},
+      {"name": "numeric_partial", "prefix": "I can collect the centerpiece samples from your workshop at 4"},
+      {"name": "true_healing", "prefix": "I can collect the centerpiece samples from your workshop at 4:45 p"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_time_03",
+    "split": "train",
+    "mode": "email",
+    "draft": "Our volunteer will meet the caretaker for the pool lane inspection at 7:05 a.m.",
+    "email_kind": "response",
+    "email_subject": "Pool lane inspection",
+    "email_sender": "Leisure center",
+    "email_message": "The caretaker scheduled the pool lane inspection for 7:05 a.m.",
+    "numeric_copy": {"category": "time", "value": "7:05 a.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "Our volunteer will meet the caretaker for the pool lane inspection at "},
+      {"name": "numeric_partial", "prefix": "Our volunteer will meet the caretaker for the pool lane inspection at 7"},
+      {"name": "true_healing", "prefix": "Our volunteer will meet the caretaker for the pool lane inspection at 7:05 a"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_date_01",
+    "split": "train",
+    "mode": "email",
+    "draft": "I have reserved a research desk for the archive visit on October 24.",
+    "email_kind": "response",
+    "email_subject": "Archive reading room",
+    "email_sender": "Reading room staff",
+    "email_message": "Your archive reading room visit is confirmed for October 24.",
+    "numeric_copy": {"category": "date", "value": "October 24"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I have reserved a research desk for the archive visit on "},
+      {"name": "numeric_partial", "prefix": "I have reserved a research desk for the archive visit on October 2"},
+      {"name": "true_healing", "prefix": "I have reserved a research desk for the archive visit on Oct"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_date_02",
+    "split": "train",
+    "mode": "email",
+    "draft": "I will bring the woven swatches to the fabric sample review on January 13.",
+    "email_kind": "response",
+    "email_subject": "Fabric sample review",
+    "email_sender": "Textile coordinator",
+    "email_message": "The fabric sample review has been arranged for January 13.",
+    "numeric_copy": {"category": "date", "value": "January 13"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I will bring the woven swatches to the fabric sample review on "},
+      {"name": "numeric_partial", "prefix": "I will bring the woven swatches to the fabric sample review on January 1"},
+      {"name": "true_healing", "prefix": "I will bring the woven swatches to the fabric sample review on Jan"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_date_03",
+    "split": "train",
+    "mode": "email",
+    "draft": "Two observers from our group can attend the winter bird count briefing on February 11.",
+    "email_kind": "response",
+    "email_subject": "Bird count briefing",
+    "email_sender": "Wildlife group",
+    "email_message": "The winter bird count briefing will be held on February 11.",
+    "numeric_copy": {"category": "date", "value": "February 11"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "Two observers from our group can attend the winter bird count briefing on "},
+      {"name": "numeric_partial", "prefix": "Two observers from our group can attend the winter bird count briefing on February 1"},
+      {"name": "true_healing", "prefix": "Two observers from our group can attend the winter bird count briefing on Feb"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_quantity_01",
+    "split": "train",
+    "mode": "email",
+    "draft": "We will letter and arrange all 48 place cards before the supper.",
+    "email_kind": "response",
+    "email_subject": "Community supper tables",
+    "email_sender": "Supper organizer",
+    "email_message": "The seating plan calls for 48 place cards across the tables.",
+    "numeric_copy": {"category": "quantity", "value": "48 place cards"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "We will letter and arrange all "},
+      {"name": "numeric_partial", "prefix": "We will letter and arrange all 4"},
+      {"name": "true_healing", "prefix": "We will letter and arrange all 48 place ca"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_quantity_02",
+    "split": "train",
+    "mode": "email",
+    "draft": "I have packed enough cord loops for each of the 32 lantern hooks.",
+    "email_kind": "response",
+    "email_subject": "Lantern hanging supplies",
+    "email_sender": "Festival workshop",
+    "email_message": "The lantern frame has 32 lantern hooks ready for hanging.",
+    "numeric_copy": {"category": "quantity", "value": "32 lantern hooks"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I have packed enough cord loops for each of the "},
+      {"name": "numeric_partial", "prefix": "I have packed enough cord loops for each of the 3"},
+      {"name": "true_healing", "prefix": "I have packed enough cord loops for each of the 32 lantern ho"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_quantity_03",
+    "split": "train",
+    "mode": "email",
+    "draft": "Our team can fill and seal all 75 seed envelopes this weekend.",
+    "email_kind": "response",
+    "email_subject": "Seed library packets",
+    "email_sender": "Seed library",
+    "email_message": "The seed library prepared labels for 75 seed envelopes.",
+    "numeric_copy": {"category": "quantity", "value": "75 seed envelopes"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "Our team can fill and seal all "},
+      {"name": "numeric_partial", "prefix": "Our team can fill and seal all 7"},
+      {"name": "true_healing", "prefix": "Our team can fill and seal all 75 seed envel"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_measurement_01",
+    "split": "train",
+    "mode": "email",
+    "draft": "I will bake the sample loaf with the 425°F setting from the recipe.",
+    "email_kind": "response",
+    "email_subject": "Sample loaf recipe",
+    "email_sender": "Bakery instructor",
+    "email_message": "The sample loaf recipe specifies a 425°F setting for the oven.",
+    "numeric_copy": {"category": "measurement", "value": "425°F setting"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I will bake the sample loaf with the "},
+      {"name": "numeric_partial", "prefix": "I will bake the sample loaf with the 4"},
+      {"name": "true_healing", "prefix": "I will bake the sample loaf with the 425°F set"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_measurement_02",
+    "split": "train",
+    "mode": "email",
+    "draft": "I have allowed extra fabric for the requested curtain drop of 1.25 meters.",
+    "email_kind": "response",
+    "email_subject": "Reading nook curtains",
+    "email_sender": "Interior workshop",
+    "email_message": "The reading nook curtains need a finished drop of 1.25 meters.",
+    "numeric_copy": {"category": "measurement", "value": "1.25 meters"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I have allowed extra fabric for the requested curtain drop of "},
+      {"name": "numeric_partial", "prefix": "I have allowed extra fabric for the requested curtain drop of 1"},
+      {"name": "true_healing", "prefix": "I have allowed extra fabric for the requested curtain drop of 1.25 met"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_measurement_03",
+    "split": "train",
+    "mode": "email",
+    "draft": "Please set aside the loom yarn in skeins weighing 275 grams each.",
+    "email_kind": "response",
+    "email_subject": "Loom yarn preparation",
+    "email_sender": "Weaving tutor",
+    "email_message": "Each skein for the tabletop loom should weigh 275 grams.",
+    "numeric_copy": {"category": "measurement", "value": "275 grams"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "Please set aside the loom yarn in skeins weighing "},
+      {"name": "numeric_partial", "prefix": "Please set aside the loom yarn in skeins weighing 2"},
+      {"name": "true_healing", "prefix": "Please set aside the loom yarn in skeins weighing 275 gra"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_ordinal_01",
+    "split": "train",
+    "mode": "email",
+    "draft": "I will store the donated folios in the 14th cabinet along the west wall.",
+    "email_kind": "response",
+    "email_subject": "Folio storage location",
+    "email_sender": "Collections assistant",
+    "email_message": "The storage map assigns donated folios to the 14th cabinet.",
+    "numeric_copy": {"category": "ordinal", "value": "14th"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I will store the donated folios in the "},
+      {"name": "numeric_partial", "prefix": "I will store the donated folios in the 1"},
+      {"name": "true_healing", "prefix": "I will store the donated folios in the 14t"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_ordinal_02",
+    "split": "train",
+    "mode": "email",
+    "draft": "I have moved the citation note beneath the 15th paragraph as requested.",
+    "email_kind": "response",
+    "email_subject": "Citation note placement",
+    "email_sender": "Copy editor",
+    "email_message": "The citation note belongs beneath the 15th paragraph of the essay.",
+    "numeric_copy": {"category": "ordinal", "value": "15th"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I have moved the citation note beneath the "},
+      {"name": "numeric_partial", "prefix": "I have moved the citation note beneath the 1"},
+      {"name": "true_healing", "prefix": "I have moved the citation note beneath the 15t"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_ordinal_03",
+    "split": "train",
+    "mode": "email",
+    "draft": "We will feature the river portrait as the 16th photograph in the sequence.",
+    "email_kind": "response",
+    "email_subject": "Exhibition photograph order",
+    "email_sender": "Gallery curator",
+    "email_message": "The river portrait is assigned as the 16th photograph in the exhibition sequence.",
+    "numeric_copy": {"category": "ordinal", "value": "16th"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "We will feature the river portrait as the "},
+      {"name": "numeric_partial", "prefix": "We will feature the river portrait as the 1"},
+      {"name": "true_healing", "prefix": "We will feature the river portrait as the 16t"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_ordinal_04",
+    "split": "train",
+    "mode": "email",
+    "draft": "Our volunteers will stock the guidebooks at the 17th booth near the fountain.",
+    "email_kind": "response",
+    "email_subject": "Guidebook booth",
+    "email_sender": "Market coordinator",
+    "email_message": "The guidebook table has been assigned to the 17th booth.",
+    "numeric_copy": {"category": "ordinal", "value": "17th"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "Our volunteers will stock the guidebooks at the "},
+      {"name": "numeric_partial", "prefix": "Our volunteers will stock the guidebooks at the 1"},
+      {"name": "true_healing", "prefix": "Our volunteers will stock the guidebooks at the 17t"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_version_01",
+    "split": "train",
+    "mode": "email",
+    "draft": "I will save the auditorium projector settings under profile v5.9.",
+    "email_kind": "response",
+    "email_subject": "Projector picture settings",
+    "email_sender": "Auditorium technician",
+    "email_message": "For balanced colors, the auditorium projector should use profile v5.9.",
+    "numeric_copy": {"category": "version", "value": "v5.9"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I will save the auditorium projector settings under profile "},
+      {"name": "numeric_partial", "prefix": "I will save the auditorium projector settings under profile v5."},
+      {"name": "true_healing", "prefix": "I will save the auditorium projector settings under profile v"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_version_02",
+    "split": "train",
+    "mode": "email",
+    "draft": "I have archived the poster lettering with font package v7.2.",
+    "email_kind": "response",
+    "email_subject": "Poster lettering package",
+    "email_sender": "Print studio",
+    "email_message": "The poster lettering was approved with font package v7.2.",
+    "numeric_copy": {"category": "version", "value": "v7.2"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I have archived the poster lettering with font package "},
+      {"name": "numeric_partial", "prefix": "I have archived the poster lettering with font package v7."},
+      {"name": "true_healing", "prefix": "I have archived the poster lettering with font package v"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_version_03",
+    "split": "train",
+    "mode": "email",
+    "draft": "We will render the walking trail map with engine v9.1 for the kiosk.",
+    "email_kind": "response",
+    "email_subject": "Trail map rendering",
+    "email_sender": "Visitor center designer",
+    "email_message": "The kiosk map project uses rendering engine v9.1.",
+    "numeric_copy": {"category": "version", "value": "v9.1"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "We will render the walking trail map with engine "},
+      {"name": "numeric_partial", "prefix": "We will render the walking trail map with engine v9."},
+      {"name": "true_healing", "prefix": "We will render the walking trail map with engine v"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_email_version_04",
+    "split": "train",
+    "mode": "email",
+    "draft": "I will prepare the autumn newsletter using layout v3.6.",
+    "email_kind": "response",
+    "email_subject": "Autumn newsletter layout",
+    "email_sender": "Community editor",
+    "email_message": "The autumn newsletter has been approved with layout v3.6.",
+    "numeric_copy": {"category": "version", "value": "v3.6"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I will prepare the autumn newsletter using layout "},
+      {"name": "numeric_partial", "prefix": "I will prepare the autumn newsletter using layout v3."},
+      {"name": "true_healing", "prefix": "I will prepare the autumn newsletter using layout v"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_email_time_01",
+    "split": "valid",
+    "mode": "email",
+    "draft": "I will complete the valve check before the fountain water test begins at 12:15 p.m.",
+    "email_kind": "response",
+    "email_subject": "Fountain water test",
+    "email_sender": "Park maintenance team",
+    "email_message": "The fountain water test begins at 12:15 p.m.",
+    "numeric_copy": {"category": "time", "value": "12:15 p.m"},
+    "custom_cuts": [
+      {"name": "numeric_partial", "prefix": "I will complete the valve check before the fountain water test begins at 1"},
+      {"name": "true_healing", "prefix": "I will complete the valve check before the fountain water test begins at 12:15 p"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_email_date_01",
+    "split": "valid",
+    "mode": "email",
+    "draft": "I have added the coastal sketching excursion to our calendar for February 26.",
+    "email_kind": "response",
+    "email_subject": "Coastal sketching excursion",
+    "email_sender": "Art club",
+    "email_message": "The coastal sketching excursion will run on February 26.",
+    "numeric_copy": {"category": "date", "value": "February 26"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I have added the coastal sketching excursion to our calendar for "},
+      {"name": "numeric_partial", "prefix": "I have added the coastal sketching excursion to our calendar for February 2"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_email_quantity_01",
+    "split": "valid",
+    "mode": "email",
+    "draft": "We can laminate a reusable menu card for every one of the 86 tables.",
+    "email_kind": "response",
+    "email_subject": "Food festival menus",
+    "email_sender": "Festival dining team",
+    "email_message": "The food festival seating plan includes 86 tables.",
+    "numeric_copy": {"category": "quantity", "value": "86 tables"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "We can laminate a reusable menu card for every one of the "},
+      {"name": "true_healing", "prefix": "We can laminate a reusable menu card for every one of the 86 tab"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_email_measurement_01",
+    "split": "valid",
+    "mode": "email",
+    "draft": "I will mix the wallpaper paste in the labeled batch size of 6.75 liters.",
+    "email_kind": "response",
+    "email_subject": "Wallpaper paste batch",
+    "email_sender": "Decorating workshop",
+    "email_message": "The wallpaper paste formula yields a batch size of 6.75 liters.",
+    "numeric_copy": {"category": "measurement", "value": "6.75 liters"},
+    "custom_cuts": [
+      {"name": "numeric_partial", "prefix": "I will mix the wallpaper paste in the labeled batch size of 6"},
+      {"name": "true_healing", "prefix": "I will mix the wallpaper paste in the labeled batch size of 6.75 li"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_email_ordinal_01",
+    "split": "valid",
+    "mode": "email",
+    "draft": "I will insert the updated diagram as the 20th slide in the lecture deck.",
+    "email_kind": "response",
+    "email_subject": "Lecture diagram placement",
+    "email_sender": "Course presenter",
+    "email_message": "The updated diagram is assigned to the 20th slide.",
+    "numeric_copy": {"category": "ordinal", "value": "20th"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I will insert the updated diagram as the "},
+      {"name": "numeric_partial", "prefix": "I will insert the updated diagram as the 2"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_email_version_01",
+    "split": "valid",
+    "mode": "email",
+    "draft": "The handoff notes will identify the botanical catalog as using v6.4.",
+    "email_kind": "response",
+    "email_subject": "Botanical catalog handoff",
+    "email_sender": "Catalog coordinator",
+    "email_message": "The botanical catalog handoff should use v6.4.",
+    "numeric_copy": {"category": "version", "value": "v6.4"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "The handoff notes will identify the botanical catalog as using "},
+      {"name": "true_healing", "prefix": "The handoff notes will identify the botanical catalog as using v"}
+    ]
+  }
+]

@@ -1,0 +1,334 @@
+[
+  {
+    "id": "v2_numeric_train_chat_time_01",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll return the eyepieces and leave the dome before it closes at 9:40 p.m.",
+    "chat_turns": [["Other", "The observatory dome closes at 9:40 p.m. after tonight's viewing."]],
+    "numeric_copy": {"category": "time", "value": "9:40 p.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll return the eyepieces and leave the dome before it closes at "},
+      {"name": "numeric_partial", "prefix": "I'll return the eyepieces and leave the dome before it closes at 9"},
+      {"name": "true_healing", "prefix": "I'll return the eyepieces and leave the dome before it closes at 9:40 p"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_time_02",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll wait near the map and join the bird walk when it leaves at 1:55 p.m.",
+    "chat_turns": [["Other", "The guided bird walk leaves the visitor center at 1:55 p.m."]],
+    "numeric_copy": {"category": "time", "value": "1:55 p.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll wait near the map and join the bird walk when it leaves at "},
+      {"name": "numeric_partial", "prefix": "I'll wait near the map and join the bird walk when it leaves at 1"},
+      {"name": "true_healing", "prefix": "I'll wait near the map and join the bird walk when it leaves at 1:55 p"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_time_03",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll reach the bakery counter before our bread order is ready at 6:20 a.m.",
+    "chat_turns": [["Other", "Our sourdough order will be ready at 6:20 a.m. tomorrow."]],
+    "numeric_copy": {"category": "time", "value": "6:20 a.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll reach the bakery counter before our bread order is ready at "},
+      {"name": "numeric_partial", "prefix": "I'll reach the bakery counter before our bread order is ready at 6"},
+      {"name": "true_healing", "prefix": "I'll reach the bakery counter before our bread order is ready at 6:20 a"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_date_01",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll keep the afternoon open for the orchard tour on May 28.",
+    "chat_turns": [["Other", "The orchard tour has moved to May 28."]],
+    "numeric_copy": {"category": "date", "value": "May 28"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll keep the afternoon open for the orchard tour on "},
+      {"name": "numeric_partial", "prefix": "I'll keep the afternoon open for the orchard tour on May 2"},
+      {"name": "true_healing", "prefix": "I'll keep the afternoon open for the orchard tour on Ma"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_date_02",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll bring the color samples to our mural planning session on August 30.",
+    "chat_turns": [["Other", "We booked the mural planning room for August 30."]],
+    "numeric_copy": {"category": "date", "value": "August 30"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll bring the color samples to our mural planning session on "},
+      {"name": "numeric_partial", "prefix": "I'll bring the color samples to our mural planning session on August 3"},
+      {"name": "true_healing", "prefix": "I'll bring the color samples to our mural planning session on Aug"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_date_03",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll save the long strategy game for our gathering on November 19.",
+    "chat_turns": [["Other", "The next board game evening is set for November 19."]],
+    "numeric_copy": {"category": "date", "value": "November 19"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll save the long strategy game for our gathering on "},
+      {"name": "numeric_partial", "prefix": "I'll save the long strategy game for our gathering on November 1"},
+      {"name": "true_healing", "prefix": "I'll save the long strategy game for our gathering on Nov"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_quantity_01",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll arrange the room so all 49 easels have clear working space.",
+    "chat_turns": [["Other", "The watercolor group reserved 49 easels for Saturday."]],
+    "numeric_copy": {"category": "quantity", "value": "49 easels"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll arrange the room so all "},
+      {"name": "numeric_partial", "prefix": "I'll arrange the room so all 4"},
+      {"name": "true_healing", "prefix": "I'll arrange the room so all 49 eas"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_quantity_02",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll bring enough clips to hang each of the 28 postcards.",
+    "chat_turns": [["Other", "The travel display includes 28 postcards from the collection."]],
+    "numeric_copy": {"category": "quantity", "value": "28 postcards"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll bring enough clips to hang each of the "},
+      {"name": "numeric_partial", "prefix": "I'll bring enough clips to hang each of the 2"},
+      {"name": "true_healing", "prefix": "I'll bring enough clips to hang each of the 28 post"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_quantity_03",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll divide the full roll into all 55 raffle tickets tonight.",
+    "chat_turns": [["Other", "The school fair needs 55 raffle tickets for the prize table."]],
+    "numeric_copy": {"category": "quantity", "value": "55 raffle tickets"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll divide the full roll into all "},
+      {"name": "numeric_partial", "prefix": "I'll divide the full roll into all 5"},
+      {"name": "true_healing", "prefix": "I'll divide the full roll into all 55 raffle tick"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_quantity_04",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll wash and fold each of the 16 aprons before the lesson.",
+    "chat_turns": [["Other", "The cooking lesson cupboard contains 16 aprons."]],
+    "numeric_copy": {"category": "quantity", "value": "16 aprons"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll wash and fold each of the "},
+      {"name": "numeric_partial", "prefix": "I'll wash and fold each of the 1"},
+      {"name": "true_healing", "prefix": "I'll wash and fold each of the 16 apr"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_measurement_01",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll choose a drill bit that matches the dowel diameter of 38 mm.",
+    "chat_turns": [["Other", "The wooden handrail uses a dowel with a 38 mm diameter."]],
+    "numeric_copy": {"category": "measurement", "value": "38 mm"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll choose a drill bit that matches the dowel diameter of "},
+      {"name": "numeric_partial", "prefix": "I'll choose a drill bit that matches the dowel diameter of 3"},
+      {"name": "true_healing", "prefix": "I'll choose a drill bit that matches the dowel diameter of 38 m"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_measurement_02",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll clear enough wall space for the banner width of 2.4 meters.",
+    "chat_turns": [["Other", "The finished festival banner has a width of 2.4 meters."]],
+    "numeric_copy": {"category": "measurement", "value": "2.4 meters"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll clear enough wall space for the banner width of "},
+      {"name": "numeric_partial", "prefix": "I'll clear enough wall space for the banner width of 2"},
+      {"name": "true_healing", "prefix": "I'll clear enough wall space for the banner width of 2.4 met"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_measurement_03",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll pack the spare camera card with its capacity marked as 16 GB.",
+    "chat_turns": [["Other", "The spare camera card has a capacity of 16 GB."]],
+    "numeric_copy": {"category": "measurement", "value": "16 GB"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll pack the spare camera card with its capacity marked as "},
+      {"name": "numeric_partial", "prefix": "I'll pack the spare camera card with its capacity marked as 1"},
+      {"name": "true_healing", "prefix": "I'll pack the spare camera card with its capacity marked as 16 G"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_measurement_04",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll use the sturdy trolley for the clay box weighing 15 kg.",
+    "chat_turns": [["Other", "The sealed box of sculpture clay weighs 15 kg."]],
+    "numeric_copy": {"category": "measurement", "value": "15 kg"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll use the sturdy trolley for the clay box weighing "},
+      {"name": "numeric_partial", "prefix": "I'll use the sturdy trolley for the clay box weighing 1"},
+      {"name": "true_healing", "prefix": "I'll use the sturdy trolley for the clay box weighing 15 k"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_ordinal_01",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll hang your raincoat on the 10th peg beside the side door.",
+    "chat_turns": [["Other", "The cloakroom attendant assigned us the 10th peg."]],
+    "numeric_copy": {"category": "ordinal", "value": "10th"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll hang your raincoat on the "},
+      {"name": "numeric_partial", "prefix": "I'll hang your raincoat on the 1"},
+      {"name": "true_healing", "prefix": "I'll hang your raincoat on the 10t"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_ordinal_02",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll start marking the sound changes in the 11th scene tonight.",
+    "chat_turns": [["Other", "The director revised the sound cues in the 11th scene."]],
+    "numeric_copy": {"category": "ordinal", "value": "11th"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll start marking the sound changes in the "},
+      {"name": "numeric_partial", "prefix": "I'll start marking the sound changes in the 1"},
+      {"name": "true_healing", "prefix": "I'll start marking the sound changes in the 11t"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_ordinal_03",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll leave the borrowed helmet inside the 13th locker after practice.",
+    "chat_turns": [["Other", "The equipment room set aside the 13th locker for returns."]],
+    "numeric_copy": {"category": "ordinal", "value": "13th"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll leave the borrowed helmet inside the "},
+      {"name": "numeric_partial", "prefix": "I'll leave the borrowed helmet inside the 1"},
+      {"name": "true_healing", "prefix": "I'll leave the borrowed helmet inside the 13t"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_version_01",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll label this recipe archive as following schema v8.4 before sharing it.",
+    "chat_turns": [["Other", "The kitchen history archive follows schema v8.4."]],
+    "numeric_copy": {"category": "version", "value": "v8.4"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll label this recipe archive as following schema "},
+      {"name": "numeric_partial", "prefix": "I'll label this recipe archive as following schema v8."},
+      {"name": "true_healing", "prefix": "I'll label this recipe archive as following schema v"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_version_02",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll check that the museum audio guide is running v5.7 before opening.",
+    "chat_turns": [["Other", "The restored museum audio guide label shows v5.7."]],
+    "numeric_copy": {"category": "version", "value": "v5.7"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll check that the museum audio guide is running "},
+      {"name": "numeric_partial", "prefix": "I'll check that the museum audio guide is running v5."},
+      {"name": "true_healing", "prefix": "I'll check that the museum audio guide is running v"}
+    ]
+  },
+  {
+    "id": "v2_numeric_train_chat_version_03",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll save the embroidery pattern in machine format v6.8 for you.",
+    "chat_turns": [["Other", "My embroidery machine reads pattern format v6.8."]],
+    "numeric_copy": {"category": "version", "value": "v6.8"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll save the embroidery pattern in machine format "},
+      {"name": "numeric_partial", "prefix": "I'll save the embroidery pattern in machine format v6."},
+      {"name": "true_healing", "prefix": "I'll save the embroidery pattern in machine format v"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_chat_time_01",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "I'll finish cataloging and bring the winding key to the reading room at 2:50 p.m.",
+    "chat_turns": [["Other", "The reading room's antique clock will be wound at 2:50 p.m."]],
+    "numeric_copy": {"category": "time", "value": "2:50 p.m"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll finish cataloging and bring the winding key to the reading room at "},
+      {"name": "true_healing", "prefix": "I'll finish cataloging and bring the winding key to the reading room at 2:50 p"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_chat_date_01",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "I'll bring the pressed leaves to our nature journal meetup on September 29.",
+    "chat_turns": [["Other", "Our nature journal meetup has been set for September 29."]],
+    "numeric_copy": {"category": "date", "value": "September 29"},
+    "custom_cuts": [
+      {"name": "numeric_partial", "prefix": "I'll bring the pressed leaves to our nature journal meetup on September 2"},
+      {"name": "true_healing", "prefix": "I'll bring the pressed leaves to our nature journal meetup on Sep"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_chat_quantity_01",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "I'll prepare a separate display sleeve for each of the 64 stamps.",
+    "chat_turns": [["Other", "The donated album contains 64 stamps for the display."]],
+    "numeric_copy": {"category": "quantity", "value": "64 stamps"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll prepare a separate display sleeve for each of the "},
+      {"name": "numeric_partial", "prefix": "I'll prepare a separate display sleeve for each of the 6"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_chat_measurement_01",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "I'll use the deep mixing pail for the paste batch of 4.5 liters.",
+    "chat_turns": [["Other", "The paper sculpture workshop needs a paste batch of 4.5 liters."]],
+    "numeric_copy": {"category": "measurement", "value": "4.5 liters"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll use the deep mixing pail for the paste batch of "},
+      {"name": "true_healing", "prefix": "I'll use the deep mixing pail for the paste batch of 4.5 li"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_chat_ordinal_01",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "I'll enter after the narrator finishes the 31st cue in the script.",
+    "chat_turns": [["Other", "Your entrance follows the 31st cue in the rehearsal script."]],
+    "numeric_copy": {"category": "ordinal", "value": "31st"},
+    "custom_cuts": [
+      {"name": "numeric_partial", "prefix": "I'll enter after the narrator finishes the 3"},
+      {"name": "true_healing", "prefix": "I'll enter after the narrator finishes the 31s"}
+    ]
+  },
+  {
+    "id": "v2_numeric_valid_chat_version_01",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "I'll configure the garden weather hub with protocol v5.4 this afternoon.",
+    "chat_turns": [["Other", "The garden weather hub requires protocol v5.4."]],
+    "numeric_copy": {"category": "version", "value": "v5.4"},
+    "custom_cuts": [
+      {"name": "boundary", "prefix": "I'll configure the garden weather hub with protocol "},
+      {"name": "numeric_partial", "prefix": "I'll configure the garden weather hub with protocol v5."}
+    ]
+  }
+]

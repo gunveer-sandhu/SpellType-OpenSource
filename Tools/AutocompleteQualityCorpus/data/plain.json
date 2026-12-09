@@ -1,0 +1,2370 @@
+[
+  {
+    "id": "v2-train-plain-hinge-oil",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "That kitchen hinge has started squeaking again, so I'll add one careful drop of oil.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-toasted-oats",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Toast the oats before adding milk; the porridge tastes nuttier without needing extra sugar.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-tote-tear",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll stitch the tiny tear beside the tote handle before it spreads across the canvas.",
+    "stable_context": "The bag caught on a sharp corner at the market.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-north-star",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Tonight I'll find the Big Dipper first, then follow its outer edge toward the North Star.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-swimming-breath",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Exhaling slowly underwater keeps me calmer and makes the next swimming breath feel easier.",
+    "stable_context": "I still hold my breath until I reach the wall.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-watercolor-rooftops",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The rooftop edges blur more naturally when I add them while the sky wash is still damp.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-cat-carrier",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Leave the carrier open near the sofa until the cat starts exploring it without treats.",
+    "stable_context": "She currently hides whenever the carrier comes out of the closet.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-rain-gutter",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Clear the leaves from the rain gutter today; tomorrow's storm could send water over the edge.",
+    "stable_context": "A band of heavy rain is forecast to arrive overnight.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-crossword-switch",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Could switching to another crossword section reveal a useful letter for the clue that's stalling me?",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-sandal-errands",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "These sandals need two short errands before they're comfortable enough for an entire afternoon.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-fermentation-jar",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Morning reminder: loosen the jar lid while the cabbage ferments on the counter.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-dumpling-fold",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Ask Grandpa to demonstrate the dumpling fold slowly while I record his hands from above.",
+    "stable_context": "His written recipe says to seal each edge but never shows the motion.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-cooler-bedroom",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Lowering the bedroom temperature a little helped me sleep through the warmest part of the night.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-kite-tail",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The kite keeps spinning clockwise, so its tail needs another strip of fabric.",
+    "stable_context": "It dives sharply whenever the wind picks up.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-aquarium-light",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Reducing the aquarium light to six hours should slow the green film on the glass.",
+    "stable_context": "The algae returned within days of the last cleaning.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-scarf-needles",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Would larger needles loosen this scarf enough, or is the yarn itself making it stiff?",
+    "stable_context": "The first swatch is much denser than the pattern sample.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-bird-feeder",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll move the feeder farther from the railing because the squirrel can jump from there.",
+    "stable_context": "The squirrel reaches the seed tray from the balcony rail.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-balance-gaze",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Fix your gaze on the bookshelf during the balance pose, and the wobbling settles down.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-grocery-aisles",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "This week's grocery list follows the store aisles, with produce first and frozen food last.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-ferry-horizon",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "If the ferry gets choppy, standing outside and watching the horizon keeps my stomach settled.",
+    "stable_context": "Sitting below deck made me queasy on the previous crossing.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-bathroom-caulk",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Peel away all the loose bathroom caulk before pressing the fresh bead into the corner.",
+    "stable_context": "Water has begun collecting behind the cracked edge of the seal.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-moon-phases",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Drawing the moon's shape every few nights will make its monthly pattern easier to understand.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-shopping-bag",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Hanging my reusable shopping bag beside the coat hook makes it easier to remember.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-skate-laces",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "My toes go numb in these skates; loosening the lower laces should create enough space.",
+    "stable_context": "The ankle support feels secure, but the front of each boot pinches.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-button-pattern",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Sorting the spare buttons by diameter first might reveal a balanced pattern for the cushion.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-ant-trail-observation",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The ants returned to a straight path within minutes after I moved the fallen blossom out of their way.",
+    "stable_context": "They had been detouring around the blossom in a tight curve since morning.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-phone-across-room",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I sleep better when my phone charges across the room instead of beside the bed.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-porch-runner",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The woven runner makes the porch feel warmer and softens the echo from muddy boots.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-lettering-space",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "These letters need more breathing room because the final flourishes will fill the remaining gaps.",
+    "stable_context": "The swashes overlap the words in my first layout.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-trouser-hem",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Pin the trouser hem while wearing the shoes I'll actually pair with them.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-warm-spices",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Whole spices taste deeper after a minute in a dry pan, just as their fragrance reaches the doorway.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-spinning-top",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The spinning top balances longer now that its rough point is slightly smoother.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-grapefruit-water",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A squeeze of grapefruit makes plain sparkling water taste brighter without adding much sweetness.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-flat-clouds",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Are those low, flat clouds bringing steady rain, or just another brief afternoon shower?",
+    "stable_context": "I can already recognize the tall clouds that precede quick storms.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-candle-reset",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "By the fourth candle, every scent blended together until I stepped outside for fresh air.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-wet-sneakers",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Stuff yesterday's newspaper inside the wet sneakers and replace it once the pages feel damp.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-warm-tortillas",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The tortillas cracked at the edges last time because I reheated them without a damp towel.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-wind-chime",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'm moving the wind chime toward the porch corner before the next stretch of breezy nights.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-telescope-focus",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The dim cluster finally came into focus after I aimed the telescope at the bright planet first.",
+    "stable_context": "The star cluster still looks fuzzy through the widest eyepiece.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-handwriting-loops",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Slower loops make my handwriting more legible than trying to force every letter perfectly upright.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-rinse-rice",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Rinse the rice twice more; the water is still cloudy enough to leave it sticky.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-stubborn-jar",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Will the silicone mat open this stubborn jar without putting more strain on my wrist?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-wicker-strand",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Tuck the loose wicker strand beneath its neighbor before it catches on someone's sleeve.",
+    "stable_context": "One reed pulled free along the front edge of the chair.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-family-postcards",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Might these faded postcards connect the unfamiliar names on our family tree?",
+    "stable_context": "Several relatives used nicknames that never appeared in official records.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-chess-backward",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Working backward from checkmate showed me where the defense left the king without an escape.",
+    "stable_context": "I understand the final move but not how the king became trapped.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-dance-backward",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Starting with the final dance step made the earlier movements easier to connect in sequence.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-blanket-fort",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Binder clips on the sofa keep our blanket fort steady without needing heavy chairs.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-dream-details",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I remembered more of last night's dream because I wrote down the details before checking the time.",
+    "stable_context": "Most mornings I remember only the final scene after getting out of bed.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-carved-stamp",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll test the carved stamp on scrap paper before adding it to the finished invitation.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-crisp-chickpeas",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Dry the chickpeas thoroughly before roasting them, and they'll stay crisp after cooling.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-soap-case",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A draining soap case should keep the bar drier at tomorrow's stop than the sealed pouch did.",
+    "stable_context": "The solid bar stayed wet inside its sealed travel pouch yesterday.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-morning-shade",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A campsite with morning shade should keep our tent cooler past breakfast than yesterday's spot.",
+    "stable_context": "Direct sunlight reached our previous tent before anyone was awake.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-doorbell-battery",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Press the doorbell twice after replacing its battery to confirm the upstairs chime still rings.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-embroidery-colors",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "My embroidery bag feels lighter with only the colors required for this pattern inside.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-ceiling-fan",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Clean each ceiling fan blade inside an old pillowcase to catch the falling dust.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-skillet-pizza",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Pizza reheated in a covered skillet stayed softer on top and crisper underneath than the microwaved slice.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-meteor-darkness",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "We'll watch the meteor shower beyond the last streetlight, where the northern sky stays dark.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-mushroom-mist",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Mist the mushroom block lightly again; one corner has begun drying faster than the rest.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-domino-turn",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Our domino path will curve around the table leg before making one final turn.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-mattress-rotation",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Should I rotate the mattress this weekend now that one side has developed a shallow dip?",
+    "stable_context": "The uneven spot is directly beneath my usual sleeping position.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-hand-tendons",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Tracing the tendons on my own hand made their names easier to match with the diagram.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-scavenger-clue",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The first scavenger clue belongs beneath something soft, but nowhere frustratingly difficult.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-wool-coat",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Air the wool coat outdoors before storing it, and any lingering smoke smell should fade.",
+    "stable_context": "I wore it beside a campfire during the final cold evening.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-mosaic-border",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Picture frame idea: an uneven border of tiny glass tiles, playful rather than formal.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-stuck-zipper",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Rub pencil graphite along the stuck zipper teeth, then ease the slider forward without tugging.",
+    "stable_context": "The slider catches at the same spot even when the fabric lies flat.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-juggling-scarves",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Juggling scarves above the bed felt less frustrating because they fell slowly and never rolled away.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-ripe-melon",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "A ripe melon feels surprisingly heavy and gives off a sweet scent near the stem.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-tangled-necklace",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Lay the tangled necklace on a dark towel so each crossing is easier to separate.",
+    "stable_context": "Pulling the chain only tightened the smallest knot near the clasp.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-kayak-grip",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Relaxing my top hand on the paddle stopped the kayak from veering after every stroke.",
+    "stable_context": "The bow kept swinging left during yesterday's practice session.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-shorter-joke",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Could the joke land better with a shorter setup and one clean pause before the surprise?",
+    "stable_context": "Listeners understood the story but anticipated the old ending too soon.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-record-needle",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "The record sounded clearer after I brushed the needle gently from back to front.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-low-omelet",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "My omelet folded cleanly once I kept the heat low and waited for the center to settle.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-morse-spacing",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Tapping Morse code against the table made the spacing between signals much easier to hear.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-damp-paintbrush",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "I'll wrap the paintbrush in a damp cloth during lunch so the bristles stay soft.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-draft-stopper",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "A fabric draft stopper under the bedroom door softened the noise from the hallway.",
+    "stable_context": "Voices outside the room had been waking me before dawn.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-bottle-odor",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Swirl baking soda and warm water inside the bottle to lift the lingering fruit smell.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-wall-dent",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Two thin layers should fill this wall dent more evenly than one thick patch.",
+    "stable_context": "The first repair shrank at the center as it hardened.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-brown-sugar",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Orange peel overnight—will that soften the brown sugar without leaving a strong citrus taste?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-card-trick",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Rehearse the card trick facing a mirror to catch where the hidden swap becomes obvious.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-chopstick-grip",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "The lower chopstick rests against my ring finger while only the upper one moves.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-tide-pools",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Low tide begins just after sunrise, giving us enough time to explore the shallow pools safely.",
+    "stable_context": "The tide chart shows the water rising quickly by late morning.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-parrot-target",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Reward the parrot for touching the target stick gently, before asking it to follow.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-paper-lantern",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Crease the lantern panels along a ruler so the bottom opening stays perfectly square.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-wiper-stripe",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Why do these wiper blades leave a cloudy stripe even after I clean the windshield?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-braille-labels",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Raised labels on everyday containers will help me recognize each new Braille letter by touch.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-cast-iron",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "I'll dry the skillet over low heat, then wipe on a very thin layer of oil.",
+    "stable_context": "A rough patch appeared after I scrubbed away some burned residue.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-eclipse-viewer",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Make the pinhole viewer tonight, since looking directly at tomorrow's eclipse would be dangerous.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-overnight-braid",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "I'll braid my hair while it's slightly damp tonight, hoping the waves last through breakfast.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-chipped-keycap",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "A replacement keycap should make the space bar comfortable to use again.",
+    "stable_context": "The rough corner catches my fingertip whenever I press the space bar.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-climbing-helmet",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Does this climbing helmet sit level without pinching when I tilt my head toward the wall?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-resistance-band",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Loop the resistance band above my knees before squatting, and check that both knees track outward.",
+    "stable_context": "My right knee keeps drifting inward near the bottom of the movement.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-haiku-image",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The empty swing is the strongest image in this haiku, so I'm cutting the extra scenery.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-clear-retainer",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "This clear retainer cleaned up well with a short soak and gentle brushing in cool water.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-knife-angle",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Sharpen the kitchen knife with the same angle on both sides, using light, even strokes.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-fire-exit",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Mark a second exit on our fire plan in case smoke blocks the front stairs.",
+    "stable_context": "The current route relies entirely on the downstairs doorway.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-shadow-puppets",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The shadow-puppet story opens with two oversized shapes that stay recognizable against the bedroom wall.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-foggy-glasses",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "My glasses stopped fogging once I pulled the scarf below my nose and let warm breath escape.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-paint-samples",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "I'll test a lighter second pass on this patch before repainting the whole wall.",
+    "stable_context": "The first coat dried with a faint ridge beside the doorframe.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-quiet-morning",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "No phone until noon tomorrow; I want one quiet morning without news or notifications.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-pumpkin-seeds",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The pumpkin seeds browned more evenly when I spread them across the tray instead of piling them.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-tree-bark",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "These bark photographs should help me identify each tree with the field guide later.",
+    "stable_context": "Several trees have similar leaves but noticeably different trunks.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-mechanical-watch",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Winding the mechanical watch at the same hour daily should make its timekeeping easier to compare.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-router-signal",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Would moving the router above the cabinet improve the weak signal in the back bedroom?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-sandcastle-moat",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Dig the sandcastle moat toward the water slowly, stopping before the next wave reaches it.",
+    "stable_context": "Our earlier channel collapsed when a wave entered too quickly.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-peach-pops",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "I'm blending the peaches with yogurt tonight, then freezing the mixture in the smaller ice-pop molds.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-wheelbarrow-balance",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The wheelbarrow stayed balanced on the slope when I placed the heaviest firewood over its axle.",
+    "stable_context": "The first load pulled downward on the handles and strained my shoulders.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-wedding-toast",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "My wedding toast feels warmer without notes, though the final story still runs over two minutes.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-pickled-onions",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The pickled onions need another hour before they'll taste bright rather than sharply raw.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-bracelet-knots",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Tape one end of the bracelet thread down, so the first knots stay evenly aligned.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-hot-spring",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Do these hot spring pools require a full rinse before entering, or only a quick shower?",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-long-run-water",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "I'll carry water on the longer training run because the park fountains aren't always working.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-thunder-count",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The shrinking gap between lightning and thunder told us the storm was approaching quickly.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-toddler-flight",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Pack reusable stickers for the flight; they'll keep the toddler busy without loose pieces.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-shell-hinges",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "These shells fall into two groups by hinge shape, which should simplify the guide search.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-kitchen-scale",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The next flour batch will start with the kitchen scale reset to zero.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-cake-crumb-coat",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "A thin crumb coat made the final frosting much smoother after the cake had chilled.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-time-capsule",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Each person should add one small object to the time capsule and explain why it matters.",
+    "stable_context": "We plan to open the box together on a future family anniversary.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-fountain-pen",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Flush the fountain pen nib with cool water until the old blue ink stops appearing.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-berry-moisture",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The berries at the bottom stayed firmer when a paper towel absorbed the extra moisture.",
+    "stable_context": "Condensation spoiled the berries at the base of the previous carton.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-rain-stick",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The rain stick sounds more gradual after I added a second spiral inside the cardboard tube.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-pantry-jars",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Tonight I'll match lids to pantry jars before organizing whatever remains on the shelf.",
+    "stable_context": "Several loose lids are mixed among containers of different sizes.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-cereal-bag",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Folding the inner bag twice before adding the clip keeps the cereal crisp without transferring it to another container.",
+    "stable_context": "The open box went soft before we reached the bottom last week.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-bicycle-bell",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A small turn of the clamp should stop the bicycle bell from sliding along the handlebar.",
+    "stable_context": "The bell shifts whenever I ride across a rough patch.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-picnic-napkins",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll tuck cloth napkins beneath the plates, where they can also cushion the picnic basket.",
+    "stable_context": "The dishes rattled against one another during our previous walk.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-charcoal-sticks",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Wrapping the charcoal sticks in scrap paper keeps my fingers cleaner while leaving their tips easy to uncover.",
+    "stable_context": "Loose charcoal marks the inside of the drawing pouch during short trips.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-oven-mitt-loop",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Sewing a short fabric loop onto the oven mitt lets it hang beside the stove instead of disappearing into the utensil drawer.",
+    "stable_context": "The mitt is difficult to find when I need to lift a hot pan quickly.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-rubber-stamp",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "After a few presses on damp cloth, the rubber stamp produced crisp lines again.",
+    "stable_context": "Fine lines in the stamped image have become patchy after several projects.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-window-box",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Could small feet beneath the window box let rain escape instead of pooling around the roots?",
+    "stable_context": "Water remained beneath the planter after yesterday's long shower.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-trail-snacks",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll divide the trail snacks into small pockets so nobody needs to stop and search the shared bag.",
+    "stable_context": "Our shared bag ended up buried beneath jackets on the last walk.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-balcony-screen",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Would the woven screen soften the balcony breeze while leaving the climbing vine visible from inside?",
+    "stable_context": "Loose papers lift from the little table whenever the afternoon wind strengthens.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-sewing-pins",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'm keeping a shallow dish beside the machine so the sewing pins stay visible and off the floor.",
+    "stable_context": "I dropped two pins while reaching across the fabric yesterday.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-lemon-zest",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Before squeezing the lemon, I'll save its fragrant zest for tomorrow's breakfast batter.",
+    "stable_context": "The recipe uses only the juice, but the peel is still fragrant.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-plant-cuttings",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "For now, three healthy cuttings can share the clear vase while their new roots remain easy to watch.",
+    "stable_context": "The longest stems have several leaves but no visible roots yet.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-travel-pouch",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "This trip, every adapter goes into one bright pouch instead of disappearing through the suitcase.",
+    "stable_context": "Small cables disappeared between the dark packing cubes during the last trip.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-teapot-strainer",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Could a roomier strainer give the tea leaves space to open without releasing small pieces?",
+    "stable_context": "The current metal ball packs the leaves tightly and releases stray fragments.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-bookshelf-anchors",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll mark the bookshelf feet with tape before moving it aside to attach the wall anchors.",
+    "stable_context": "The shelf finally sits level in the best corner of the room.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-garden-twine",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll tie loose loops of garden twine around the peas, avoiding pressure on their tender stems.",
+    "stable_context": "Several vines have reached the trellis and begun leaning into the path.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-reusable-labels",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Next season, pencil labels will let me repurpose the storage boxes with much less fuss.",
+    "stable_context": "Permanent marker left last year's contents written across every lid.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-violin-rosin",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Today, two slow passes of rosin gave the violin bow a clear sound and left no white dust.",
+    "stable_context": "The bow had begun slipping quietly across the middle strings.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-desk-cable",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Once clipped beneath the desk, the charging cable stays within reach and off the rug.",
+    "stable_context": "It currently slides behind the table whenever I unplug the laptop.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-pinecone-garland",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll arrange the pinecones from small to large before threading them onto the garland cord.",
+    "stable_context": "The collected pinecones vary widely in size and keep rolling across the table.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-leaf-pressing",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "For this batch, plain paper should absorb leaf moisture while preserving the strongest autumn colors.",
+    "stable_context": "A glossy magazine page trapped dampness around the first small collection.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-camping-mugs",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Between campsites, the metal mugs can hang outside the cooking bag and finish drying.",
+    "stable_context": "They stayed damp after being packed inside with the plates.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-yoga-mat",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Tonight, the yoga mat can stay open near the window for a short evening practice.",
+    "stable_context": "The mat stays forgotten when it is stored behind the bedroom door.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-hallway-mirror",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Would the mirror reflect more daylight from opposite the doorway without making the hallway feel narrow?",
+    "stable_context": "The side wall stays dim even when the nearby room is bright.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-shoe-insoles",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I can alternate the insoles between walks, giving each pair enough time to air fully.",
+    "stable_context": "The shoes still feel damp when I use them on consecutive mornings.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-freezer-herbs",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "This winter, frozen cubes of chopped herbs can brighten quick soups and sauces.",
+    "stable_context": "The garden is producing more parsley than we can use fresh.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-wool-basket",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Perhaps a smooth cotton lining will keep the wool from catching on the basket's woven sides.",
+    "stable_context": "A loose fiber snagged each time I lifted the current project.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-collage-scraps",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Once I sorted the collage scraps by color, a calm background emerged from nearly discarded pieces.",
+    "stable_context": "The first arrangement felt busy because every shape competed for attention.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-patio-cushions",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The patio cushions will dry upright against the railing, where both sides can catch the breeze.",
+    "stable_context": "Their undersides remained damp when they were left flat on the chairs.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-tea-timer",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Starting the timer after pouring the water gave this tea a softer finish than yesterday's cup.",
+    "stable_context": "Yesterday, I started the steeping timer before I had finished pouring the water.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-luggage-ribbon",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Will a striped ribbon make the suitcase recognizable without covering the tag on its handle?",
+    "stable_context": "Several identical dark cases were circling the carousel on our last arrival.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-walking-route",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Turning toward the canal adds ten peaceful minutes to my walk and avoids the busiest road crossing.",
+    "stable_context": "The direct route is shorter but loud during the afternoon rush.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-candle-wick",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Before lighting the candle, I'll trim its wick to keep the flame steady and the glass clear.",
+    "stable_context": "A tall flame left a dark mark along one side of the jar.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-ceramic-planter",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The small ceramic planter looks balanced with one trailing stem curling over its plain edge.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-window-latch",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Once a tiny brush cleared the window latch groove, the handle closed smoothly again.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-game-tokens",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A small fabric bag keeps the wooden game tokens beside the folded board with room to spare.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-sourdough-schedule",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "If I feed the starter after dinner, the next loaf fits a much friendlier morning schedule.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-brush-roll",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The canvas roll holds five useful brushes and leaves the oversized ones safely at home.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-hammock-knot",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The hammock hangs evenly after I shortened the loose loop on the garden side.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-cherry-pits",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Can a drinking straw remove the cherry pits neatly while leaving each piece of fruit mostly whole?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-berry-jam",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A spoonful of tart berries kept the homemade jam bright instead of simply making it sweeter.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-washi-border",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Diagonal strips of washi tape give the plain notebook a playful border yet leave its title visible.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-raincoat-pocket",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll keep a folded cloth in the raincoat pocket for clearing damp glasses during the walk.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-seed-envelopes",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Before storage, each seed envelope needs its harvest month alongside the plant name.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-picnic-thermos",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "At the picnic, our prewarmed thermos kept the tea pleasant through the final cup.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-journal-tabs",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "In the new journal, three paper tabs can separate plans, observations, and sketches.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-apron-pocket",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "This shallow apron pocket holds the tasting spoon securely and never catches against the counter.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-desk-lamp",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "At sunset, I angle the desk lamp toward the wall for softer reading light.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-origami-cranes",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The smallest origami cranes look cheerful strung together above the empty corner of the shelf.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-spice-drawer",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Low jars let every spice label remain visible when I open the shallow drawer.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-beach-towels",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "We'll roll the beach towels tightly, leaving tote space for fruit and a paperback.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-cookie-dough",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Tonight I'll chill half the cookie dough for tomorrow's deeper flavor and neater edges.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-metronome-practice",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The slower metronome setting exposed one uneven measure, but the complete passage still felt engaging.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-sun-print",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Overlapping fern tips created delicate white lines across the deep blue sun print.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-garden-gloves",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll clip the garden gloves by their cuffs so they dry faster than they do folded.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-herb-butter",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Soft butter blends with chopped herbs more evenly and spreads cleanly across warm bread.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-travel-journal",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "In my travel journal, a quick evening sketch captures each place better than a long list.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-bamboo-board",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I dried the bamboo cutting board upright with open space on both sides, and it stayed flat.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-language-flashcards",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Five new language cards feel manageable when I mix them among familiar ones during review.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-corkboard-layout",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The corkboard looks clearer with current plans centered and finished ideas tucked along the edge.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-cloth-wrapping",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Could a square of patterned cloth wrap the small gift neatly and remain useful afterward?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-towel-loop",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Adding a cotton loop helps the kitchen towel stay securely beside the sink.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-morning-stretch",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "While the kettle heats, a gentle shoulder stretch fits naturally into my quiet morning routine.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-pocket-compass",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Would practicing with the pocket compass in the park make each direction easier to recognize outdoors?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-beeswax-wrap",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Warm hands soften the beeswax wrap enough to seal it around the cut end of a cucumber.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-pantry-basket",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "One open basket keeps breakfast ingredients together while still showing what needs replacing.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-fern-rubbings",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The fern rubbings show their delicate veins best under thin paper and broad crayon strokes.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-laundry-colors",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Light, dark, and bright laundry piles make the next few small loads easier to plan.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-stationery-box",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "For spontaneous notes, my stationery box needs only envelopes, two pens, and a few cards.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-cloud-sketch",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Three quick lines captured the cloud's changing shape before its bright edge disappeared.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-linen-scraps",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Narrow linen scraps make soft ties for gift bundles that need no adhesive tape.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-fruit-bowl",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "By tomorrow, the firmer pears should ripen beside the bananas near the fruit bowl.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-sunglasses-case",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The rigid sunglasses case fits the side pocket and prevents the lenses from pressing against my keys.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-hiking-socks",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll pack one dry pair of hiking socks separately for a comfortable finish after the stream crossing.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-paint-palette",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Tonight's limited paint palette keeps the landscape harmonious while I experiment with warmer shadows.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-stone-step",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Beside the outdoor tap, a flat stone creates a dry step and leaves the grass uninterrupted.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-reading-nook",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "With one cushion in the corner, the window seat becomes a comfortable reading nook.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-granola-clusters",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I pressed the granola flat before baking, creating larger clusters that broke apart after cooling.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-coir-doormat",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The coarse coir doormat catches loose grit outside and dries quickly beneath the covered porch.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-film-roll",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "I'll label the finished film roll immediately, before its date and location slip my mind.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-watering-pitcher",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "With its narrow spout, the watering pitcher reaches crowded pots and avoids splashing soil across the windowsill.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-train-plain-archive-index",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A dated index connects each recorded interview to its photographs and keeps the descriptions concise.",
+    "stable_context": "The archive materials are complete but currently arranged in separate folders by format.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-pottery-reflection",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Centering the clay became easier once I stopped correcting every wobble and kept both hands steady.",
+    "stable_context": "During the first pottery lesson, I rushed each adjustment and made the bowl lean farther.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-reading-response",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The narrator becomes more convincing when she admits what she cannot remember about that summer.",
+    "stable_context": "Early chapters present every childhood scene with unusual certainty.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-workshop-outline",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A brief demonstration before the first activity will give participants a shared starting point.",
+    "stable_context": "The workshop combines individual sketching with a longer collaborative exercise.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-neighborhood-history",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Old shop signs reveal how the neighborhood changed from a market street into a residential center.",
+    "stable_context": "Photographs from three decades show the same block serving very different purposes.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-bird-observations",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The smallest birds returned first after the rain and searched beneath leaves for loosened insects.",
+    "stable_context": "The feeder remained empty throughout the heaviest part of the storm.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-soundscape-analysis",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Layers of footsteps and distant traffic establish a busy street before the narrator names the location.",
+    "stable_context": "The audio piece begins with ordinary city sounds beneath a quiet spoken introduction.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-learning-journal",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Drawing the process from memory showed exactly where my understanding became vague.",
+    "stable_context": "I could follow the example easily but struggled to explain it afterward.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-hill-town-reflection",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The hill town felt most alive at dusk when neighbors gathered beside the fountain.",
+    "stable_context": "Most visitors leave after the afternoon market begins packing away its stalls.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-recipe-introduction",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "This simple soup depends on slowly browned onions for its depth rather than a long ingredient list.",
+    "stable_context": "The recipe began as a way to use a few winter vegetables.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-community-garden-proposal",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A shared tool rack would free floor space and help new gardeners find basic equipment quickly.",
+    "stable_context": "Loose tools currently occupy several corners of the narrow shed.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-podcast-notes",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The conversation became livelier once the guest connected the technical idea to an ordinary morning habit.",
+    "stable_context": "The opening explanation was accurate but remained abstract for several minutes.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-book-review",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Warm humor keeps the novel's family disagreements tender even when the characters misunderstand one another.",
+    "stable_context": "The story follows three siblings returning to their childhood home.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-photography-essay",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Soft reflections in the shop windows connect the evening portraits to the street around them.",
+    "stable_context": "Each photograph includes a person near the edge of a busy commercial block.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-craft-tutorial",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Rotating the paper after each cut keeps the border consistent and protects the delicate center pattern.",
+    "stable_context": "The design uses repeated openings around one uncut central shape.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-essay-transition",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A concrete detail from the first scene can bridge naturally into the essay's broader question.",
+    "stable_context": "The opening memory currently ends before the reflective section begins.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-volunteer-reflection",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Greeting people at the entrance taught me how quickly a warm welcome can ease uncertainty.",
+    "stable_context": "Many first-time visitors arrived unsure about where to begin.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-language-learning",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Short conversations helped new vocabulary feel natural in ways that silent memorization never did.",
+    "stable_context": "I knew the written words but hesitated whenever someone asked a simple question.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-riverside-journal",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Thin reeds bent almost flat in the wind while the deeper water remained surprisingly smooth.",
+    "stable_context": "The riverside looked calm from a distance on an unusually breezy afternoon.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-studio-process",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Working at a larger scale allowed accidental textures to become part of the finished piece.",
+    "stable_context": "My first studies were controlled closely within the edges of a small page.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-event-recap",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The open activity table drew steady interest and gave newcomers an easy way into conversation.",
+    "stable_context": "The community afternoon included talks, displays, and several hands-on stations.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-team-collaboration",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Sharing unfinished ideas early made the final plan more coherent and reduced duplicated effort.",
+    "stable_context": "Each person initially developed a separate approach to the same broad goal.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-research-question",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The most useful question is how public spaces shape brief interactions between people who arrive alone.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-course-notes",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Today's examples clarified that a strong category explains differences instead of merely sorting objects.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-market-travel-guide",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The covered market is quietest before breakfast and most colorful when the flower stalls open.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-personal-essay",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Learning to mend small things changed my idea of care from replacement to patient attention.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-exhibition-label",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Layered threads turn an ordinary wooden frame into a shifting field of color and shadow.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-process-memo",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The revised sequence places the shortest review first and reserves focused discussion for uncertain items.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-river-restoration",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Volunteers reopened a narrow channel and watched clear water return around the planted riverbank.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-old-lane-description",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The old lane narrows between stone walls before opening suddenly onto a sunny orchard.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-book-club-prompt",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "When does the main character begin treating the unfamiliar town as somewhere worth protecting?",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-gardening-article",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Mixed heights make a small garden feel layered while still allowing sunlight to reach every plant.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-creative-brief",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The visual direction should feel curious and handmade, with bold shapes softened by natural texture.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-lessons-learned",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Leaving extra time for the first review produced clearer feedback and fewer late revisions.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-family-recipe-story",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Every version of the family bread keeps the same braided shape while the filling changes by season.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-architecture-observation",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Deep window frames create pockets of shade that make the bright courtyard feel even more open.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-music-reflection",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Recording the melody revealed a rushed transition that felt effortless while I was playing.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-meadow-conservation",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A narrow unmown strip can shelter insects while keeping the meadow paths welcoming for visitors.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-interview-outline",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Questions about daily routines will ground the interview before it turns toward broader changes.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-library-listening-space",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A listening table with shared headphones could introduce visitors to stories from the local audio collection.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-classroom-explanation",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The shadow changes direction because the light source moves relative to the object and screen.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-portfolio-caption",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "This poster series uses repeated circles to connect three events while preserving each one's distinct identity.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-lantern-festival",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "At sunset, handmade lanterns turned the narrow square into a warm path of floating color.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-coastal-notes",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Rounded stones collect behind the breakwater while finer sand continues along the open shore.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-reading-space-proposal",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Movable chairs would let the reading space support quiet afternoons and small evening discussions.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-feedback-summary",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Most readers understood the central idea but wanted a clearer connection between the final two examples.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-fiction-scene",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Mara paused at the gate, listening as familiar music drifted from the newly painted house.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-tutorial-closing",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Small variations in spacing will make each finished pattern personal while preserving the basic method.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-monthly-review",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Consistent morning walks gave this month a welcome rhythm even when larger plans shifted.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-oral-history",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Her memories of the station focus on sounds, from rolling carts to the departure bell.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-maker-journal",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The cardboard prototype exposed a weak hinge before I committed to the heavier material.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-seed-library",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "A seed library works best when borrowers record what they planted and return fresh seeds after harvest.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-comparison-paragraph",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "Both approaches encourage exploration, but the second gives beginners more visible landmarks along the way.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-train-plain-seasonal-reflection",
+    "split": "train",
+    "mode": "plain_text",
+    "draft": "The first cool evening changed the park gradually as longer conversations replaced hurried walks.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-window-screen",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Could pressing the loose screen edge into its groove keep evening insects outside?",
+    "stable_context": "A small gap opened near the lower corner of the kitchen window.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-herb-scissors",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "A quick rinse between bunches keeps the herb scissors from carrying basil flavor into the mint.",
+    "stable_context": "Several different herbs need chopping for tonight's meal.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-suitcase-wheels",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "After brushing grit from the suitcase wheels, I'll check their turn before the next journey.",
+    "stable_context": "The case began dragging after being rolled across a sandy platform.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-paperwhite-bulbs",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "I'll give the paperwhite bulbs a quarter turn each morning so their stems grow evenly toward the light.",
+    "stable_context": "Every shoot is leaning toward the same side of the window.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-bread-basket",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "At the next meal, a folded linen cloth should keep the bread warm and prevent excess moisture.",
+    "stable_context": "The uncovered rolls cooled before everyone reached the table last time.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-pastry-brush",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "The wider pastry brush covers each roll with a thin glaze and leaves no heavy streaks.",
+    "stable_context": "The narrow brush deposits too much glaze wherever its bristles first touch.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-freezer-labels",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Even through frost, large freezer labels keep the packed date readable on each container.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-garden-kneeler",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Upside down, the garden kneeler becomes a useful seat for trimming the taller pots.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-citrus-peels",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "I'll tuck dry citrus peels into the kindling box for a pleasant scent when the fire starts.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-portable-charger",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Before leaving, I'll place the portable charger beside the travel documents where I can see it.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-sewing-thread",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "In daylight, the warmer sewing thread disappears into the fabric far better than the first shade.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-plant-saucer",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "A deeper plant saucer catches overflow during slow watering without crowding the narrow windowsill.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-recipe-notebook",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Beside each recipe, a clear margin leaves room for the small changes that made it work.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-shoe-brush",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "With gentle strokes, the softer shoe brush lifts dried dust yet preserves the polished leather.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-tabletop-easel",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "On the tabletop easel, postcard paper stays upright and wet paint remains away from my sleeve.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-umbrella-stand",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Could a washable tray beneath the umbrella stand catch drips before they reach the wooden floor?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-valid-plain-theater-reflection",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "The nearly empty stage made every footstep meaningful and kept attention on the actors' changing distance.",
+    "stable_context": "The production used only two chairs and a long strip of pale fabric.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-morning-commute-essay",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Familiar passengers give the brief morning journey a quiet sense of continuity despite the changing weather.",
+    "stable_context": "I take the same early bus across town throughout the year.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-lesson-summary",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Comparing two imperfect examples made the underlying rule easier to recognize than memorizing its definition.",
+    "stable_context": "The class struggled when the idea was introduced only through formal terminology.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-canal-signs",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Small distance markers could reassure walkers while preserving the canal path's uncluttered appearance.",
+    "stable_context": "Visitors can enter the long waterside route from several unmarked side streets.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-harbor-vignette",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "By midday, the harbor steps became a patchwork of lunch boxes, sketchbooks, and drying umbrellas.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-process-reflection",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Beginning with rough paper models encouraged bolder choices because no early version felt precious.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-folk-song-description",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "The folk song begins as a quiet solo before gathering voices into a bright final refrain.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-valid-plain-fiction-rewrite",
+    "split": "valid",
+    "mode": "plain_text",
+    "draft": "Jonah left the unopened envelope beside the teapot and stepped into the bright garden.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-porch-broom",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Could a narrow hook beside the porch door keep the broom upright and ready for fallen leaves?",
+    "stable_context": "The broom currently slides across the step whenever someone opens the storage cupboard.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-folding-sunhat",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "For the trip, I'll roll the sunhat around a soft shirt to protect its brim.",
+    "stable_context": "The woven brim developed a sharp crease when packed flat on our previous trip.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-sewing-chalk",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Against the dark fabric, pale sewing chalk stays visible and brushes away after stitching.",
+    "stable_context": "Ordinary pencil left a faint line on the first pocket piece.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-binocular-lens",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "After a few gentle circles with the lens cloth, the binocular view became clear again.",
+    "stable_context": "A fingerprint makes the left side of distant objects look hazy.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-terrarium-lid",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Should I slide the terrarium lid open slightly to clear the glass while keeping the moss damp?",
+    "stable_context": "Heavy condensation has hidden the small landscape since yesterday morning.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-camping-rope",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Bright tape at each midpoint makes the ropes easier to coil evenly and identify after dark.",
+    "stable_context": "The ropes became tangled when we searched for matching sections after dark.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-drawer-sachet",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "This small lavender sachet freshens the linen drawer from its own corner, separate from the folded fabric.",
+    "stable_context": "The previous scented paper left a mark beneath the folded tablecloths.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-windmill-model",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Would a tiny paper washer help the windmill blades turn freely instead of scraping against the tower?",
+    "stable_context": "The painted blades catch lightly against the model whenever the breeze changes.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-citrus-juicer",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "After rolling the orange against the counter, the hand juicer collected noticeably more juice.",
+    "stable_context": "The first firm orange produced less juice than expected.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-accordion-folder",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The accordion folder stores them upright, protecting the corners while keeping each page easy to remove.",
+    "stable_context": "The finished reference sheets crease whenever they lie flat beneath heavier books.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-garden-cloche",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "At noon, I'll open the garden cloche slightly to prevent excess warmth around the seedlings.",
+    "stable_context": "The covered soil becomes noticeably warmer during clear afternoons.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-frozen-ginger",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Does grating the ginger while frozen produce fine pieces and leave the fibrous end easy to hold?",
+    "stable_context": "The fresh root bends under the grater and leaves several long strands behind.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-book-jacket",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Would a clear removable cover protect the illustrated book jacket without hiding its textured paper?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-reusable-straw",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Will the narrow cleaning brush reach the bend where pulp gathers inside the reusable straw?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-feather-duster",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Between rooms, the feather duster goes outdoors so loose dust cannot settle on another shelf.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-napkin-rings",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "I'll twist paper into cheerful napkin rings that match the handmade place cards.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-pocket-handkerchief",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Would a narrow stitched border finish the pocket handkerchief yet keep its corners slim?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-fruit-tart",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "For the fruit tart, alternating peach and plum slices creates a simple pattern with gentle contrast.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-salad-spinner",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "After a few quick spins, the leaves were dry enough for dressing and their edges remained intact.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-weaving-shuttle",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Would the smaller weaving shuttle pass smoothly through this narrow section and keep its edges even?",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-kettle-scale",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "After a warm vinegar rinse, the pale scale around the kettle spout wiped away easily.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-magnetic-bookmark",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "This slim magnetic bookmark stays on the exact line and leaves the paperback page flat.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-window-prism",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Just before breakfast, the little window prism sends a ribbon of color across the wall.",
+    "plain_product": "notes"
+  },
+  {
+    "id": "v2-test-plain-z-town-square",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The town square works as a meeting place because every narrow street arrives at its open center.",
+    "stable_context": "Market stalls, benches, and bus stops share a compact public space.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-creative-reflection",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Removing the decorative border gave the central drawing enough space to carry the idea by itself.",
+    "stable_context": "My early version tried to express the same theme through several competing details.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-reading-analysis",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The repeated doorway image marks each moment when the protagonist chooses curiosity over familiar comfort.",
+    "stable_context": "Important decisions occur in three different houses across the novel.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-walking-essay",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Following the stream transformed an ordinary walk into a gradual lesson about the valley's shape.",
+    "stable_context": "The route descended gently from open fields toward the village.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-cafe-observation",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Morning regulars choose the window counter first, leaving the larger tables open for unhurried conversations.",
+    "stable_context": "The neighborhood cafe changes character several times between opening and lunch.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-sound-explanation",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The empty jar sounds brighter because its walls vibrate without soft material absorbing the motion.",
+    "stable_context": "Tapping otherwise identical jars produces different tones when one contains folded cloth.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-bakery-morning",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Warm air reaches the bakery doorway before the rhythmic clatter of trays begins upstairs.",
+    "stable_context": "The family shop begins preparing bread several hours before the street becomes busy.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-exhibition-response",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Viewing the woven pieces from both sides revealed knots that were hidden from the formal display.",
+    "stable_context": "The central installation invited visitors to move around a row of suspended textiles.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-weather-journal",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Recording wind direction beside each cloud sketch revealed a pattern that temperature notes alone had missed.",
+    "stable_context": "My weather journal already includes daily temperature and cloud cover for one month.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-travel-paragraph",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Beyond the crowded promenade, a quiet staircase climbs between gardens toward the old observatory.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-glass-study",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Overlapping translucent glass samples produced an unexpected green that became the study's central color.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-woodland-essay",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Fallen branches create small shelters where moisture lingers long after the woodland path has dried.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-event-overview",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The spring gathering combines local music, shared food, and short demonstrations from neighborhood makers.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-character-scene",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Elena unfolded the faded map slowly, recognizing the blue circle beside her grandmother's village.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-neighborhood-profile",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Independent shops give the neighborhood its character, while shaded sidewalks encourage people to linger between errands.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-public-garden",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "Curved paths reveal the public garden slowly, offering a different view beyond each cluster of shrubs.",
+    "plain_product": "google_docs"
+  },
+  {
+    "id": "v2-test-plain-z-closing-paragraph",
+    "split": "test",
+    "mode": "plain_text",
+    "draft": "The experiment matters less as a final answer than as an invitation to keep observing.",
+    "plain_product": "google_docs"
+  }
+]

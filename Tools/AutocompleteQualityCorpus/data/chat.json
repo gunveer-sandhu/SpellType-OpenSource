@@ -1,0 +1,2258 @@
+[
+  {
+    "id": "v2_chat_train_standup_blocker",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I've narrowed it to the cache layer, and I'll share the logs before stand-up.",
+    "chat_turns": [
+      ["Other", "How is the dashboard refresh going?"],
+      ["You", "The layout is finished, but the data refresh still fails intermittently."],
+      ["Other", "Do you need help before stand-up?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_pronunciation_recording",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Yes, I noticed the second syllable was too short, and slowing down made the rhythm clearer.",
+    "chat_turns": [
+      ["Other", "Did recording yourself help with the pronunciation practice?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_planning_reschedule",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Thursday afternoon works better for me, provided we finish before the client check-in.",
+    "chat_turns": [
+      ["Other", "Can we move the planning session later this week?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_inventory_handoff",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The front shelves are counted; I'm starting the storage room after lunch.",
+    "chat_turns": [
+      ["Other", "Which part of the inventory is still left?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_budget_agenda",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Please add ten minutes for the budget assumptions, especially the revised shipping estimate.",
+    "chat_turns": [
+      ["Other", "Is there anything else for tomorrow's agenda?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_insulated_flask",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Yes, it stayed hot until lunch, and the wide opening made it easy to pour.",
+    "chat_turns": [
+      ["Other", "Did the new insulated flask keep the soup warm during the hike?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_export_filter",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Almost; the export drops rows without dates, so I'm checking that filter now.",
+    "chat_turns": [
+      ["Other", "Does the export finally match the dashboard totals?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_backup_check",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Yes, the archive completed at midnight, and I verified the restore point before restarting the service.",
+    "chat_turns": [
+      ["Other", "Did the overnight database backup finish before maintenance?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_supplier_dependency",
+    "split": "train",
+    "mode": "chat",
+    "draft": "We can finish once the supplier confirms the carton dimensions this afternoon.",
+    "chat_turns": [
+      ["Other", "Can the packaging work be completed today?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_focused_review",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Could you check the first two sections for repetition and leave the formatting alone for now?",
+    "chat_turns": [
+      ["Other", "Where would you like me to focus my review?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_market_list",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Please grab oat milk and ripe bananas; I've already picked up everything else.",
+    "chat_turns": [
+      ["Other", "Do you need anything from the market?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_pickup_parking",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Could you arrive around four, so we have enough time to find parking?",
+    "chat_turns": [
+      ["Other", "What time should I pick you up?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_sauce_balance",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Add a little lemon first, then taste it again before adding more salt.",
+    "chat_turns": [
+      ["Other", "The sauce still tastes a little flat. What should I add?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_blanket_drying",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The towels are dry, but the heavier blanket needs another twenty minutes.",
+    "chat_turns": [
+      ["Other", "Did everything in the dryer finish?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_shaded_hike",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Let's take the shaded loop because the exposed ridge will be hot by noon.",
+    "chat_turns": [
+      ["Other", "Which path should we take on Sunday?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_earlier_film",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The earlier showing is better; we can eat afterward without rushing.",
+    "chat_turns": [
+      ["Other", "Tickets are available at six thirty or eight forty-five."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_sunday_brunch",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'm free after eleven, and the bakery near the park has outdoor tables.",
+    "chat_turns": [
+      ["Other", "Would you like to meet for brunch on Sunday?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_light_reading",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Try the mystery I mentioned; it's quick, funny, and not too complicated.",
+    "chat_turns": [
+      ["Other", "Can you recommend something light to read this weekend?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_later_study_call",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Can we start half an hour later? I need to finish dinner first.",
+    "chat_turns": [
+      ["Other", "Are we still having the study call tonight?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_timezone_choice",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Your morning is easier for me, as long as we avoid the first hour.",
+    "chat_turns": [
+      ["Other", "Should we schedule this for my morning or yours?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_bridge_eta",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I've just passed the bridge and should reach you in about fifteen minutes.",
+    "chat_turns": [
+      ["Other", "How far away are you now?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_courtyard_table",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Let's sit outside if the wind stays calm; the courtyard is quieter.",
+    "chat_turns": [
+      ["Other", "Would you rather sit indoors or outside?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_parking_practice",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Better; I parked smoothly twice, but I still need practice judging the distance from the curb.",
+    "chat_turns": [
+      ["Other", "How did your driving lesson go this morning?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_writing_elective",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'm leaning toward the writing course because its assignments look more practical.",
+    "chat_turns": [
+      ["Other", "Have you decided which elective to take?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_current_file",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The version ending in seven is current; the older copy still has tracked changes.",
+    "chat_turns": [
+      ["Other", "Which document in the folder is the current version?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_ice_quantity",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Two bags should be enough unless more people confirm this afternoon.",
+    "chat_turns": [
+      ["Other", "How much ice should I bring?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_replacement_return",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Great, I'll keep the damaged item packed until they confirm the return method.",
+    "chat_turns": [
+      ["Other", "Support says the replacement has been dispatched."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_missing_receipt",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll check the billing page once more, then contact support if it's still missing.",
+    "chat_turns": [
+      ["Other", "The subscription renewed, but I cannot find the receipt."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_photo_captions",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I've chosen the images; I'm checking the captions for dates and location names now.",
+    "chat_turns": [
+      ["Other", "Have you chosen the photos for the project update?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_tablet_layout",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The layout holds up, although the longest label wraps earlier than expected.",
+    "chat_turns": [
+      ["Other", "Did the settings screen work on the smaller tablet?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_key_lockbox",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Please leave it in the lockbox, and message me once it's secured.",
+    "chat_turns": [
+      ["Other", "Where should I leave the studio key?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_lobby_trolley",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll wait in the lobby and bring the larger trolley downstairs.",
+    "chat_turns": [
+      ["Other", "The courier is about ten minutes away."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_guest_room",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Almost; the clean sheets are on, and I just need to move the drying rack.",
+    "chat_turns": [
+      ["Other", "Is the guest room ready for your cousin tonight?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_lakeside_picnic",
+    "split": "train",
+    "mode": "chat",
+    "draft": "That sounds lovely; I can bring a blanket and something easy to share.",
+    "chat_turns": [
+      ["Other", "A few of us are meeting by the lake on Sunday."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_slow_reply_apology",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Sorry for the slow reply; I wanted to check the details before answering.",
+    "chat_turns": [
+      ["Other", "Did you see the question I sent yesterday?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_missed_call_apology",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Sorry I missed you; I was on the train and couldn't hear my phone.",
+    "chat_turns": [
+      ["Other", "I tried calling a little earlier."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_headphone_comfort",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The lighter pair felt better to me, especially after wearing them for an hour.",
+    "chat_turns": [
+      ["Other", "Which headphones were more comfortable during your test?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_commute_podcast",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The history series is engaging, and most episodes fit comfortably into a short commute.",
+    "chat_turns": [
+      ["Other", "Do you know a good podcast for my commute?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_concrete_opening",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Let's start with the concrete example, then explain the broader point in the second paragraph.",
+    "chat_turns": [
+      ["Other", "The opening still feels too formal to me."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_shorter_title",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Yes, we can drop the subtitle and let the first sentence carry that detail.",
+    "chat_turns": [
+      ["Other", "Does the title feel too long now?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_balcony_plants",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll water the balcony pots tomorrow morning and move the herbs out of direct sun.",
+    "chat_turns": [
+      ["Other", "Could you check the plants while I am away overnight?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_evening_cat_food",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Yes, she finished it, but I'll leave the evening portion slightly smaller.",
+    "chat_turns": [
+      ["Other", "Did the cat eat all of her breakfast?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_rainy_trip_pack",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'm packing a compact umbrella and shoes that can handle wet streets.",
+    "chat_turns": [
+      ["Other", "The forecast shows rain for most of the trip."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_train_over_driving",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The train is slower, but it avoids parking and gives us time to talk.",
+    "chat_turns": [
+      ["Other", "Should we drive or take the train this time?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_welcome_table",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I can arrive early and handle the welcome table before the doors open.",
+    "chat_turns": [
+      ["Other", "Are you able to help with setup tomorrow?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_neighbor_music",
+    "split": "train",
+    "mode": "chat",
+    "draft": "A little, but closing the window solved it, so there's no need to worry.",
+    "chat_turns": [
+      ["Other", "Was the music too loud at your place last night?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_helpful_diagram",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The diagram helped me most; I'll send a photo of the page after class.",
+    "chat_turns": [
+      ["Other", "Which part of the chapter made the idea clearer?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_roast_timing",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Not yet. The carrots are still firm, so I'm giving them another ten minutes.",
+    "chat_turns": [
+      ["Other", "Are the roasted vegetables ready to come out of the oven?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_demo_rehearsal",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "I can rehearse after lunch, once the updated sample data is loaded.",
+    "chat_turns": [
+      ["Other", "When can we run through tomorrow's demo?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_chart_labels",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "The colors are clear; I'd rename the last two labels before sharing it.",
+    "chat_turns": [
+      ["Other", "Does this chart make sense without an explanation?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_recycling_bins",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Glass goes in the blue bin, while cardboard belongs in the larger one.",
+    "chat_turns": [
+      ["Other", "Which bin should I use for the bottles and boxes?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_board_game_rules",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "The first round is confusing, but the turn order makes sense after that.",
+    "chat_turns": [
+      ["Other", "Are the rules for this board game difficult to learn?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_haircut_slot",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Thursday morning is easier, preferably before the first meeting on my calendar.",
+    "chat_turns": [
+      ["Other", "There are haircut openings on Tuesday afternoon and Thursday morning."]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_curtain_fabric",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "The linen pair softens the light better, though the cotton pair is easier to wash.",
+    "chat_turns": [
+      ["Other", "Would you choose the linen curtains or the cotton ones?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_library_renewal",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Yes, the new due date is next Thursday, so we can finish both books without rushing.",
+    "chat_turns": [
+      ["Other", "Were you able to renew the library books online?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_upload_progress",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Three files are still uploading; I'll send the folder when they finish.",
+    "chat_turns": [
+      ["Other", "Are the event photos available yet?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_ladder_transport",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Yes, with the back seats folded, and I've padded the side panel.",
+    "chat_turns": [
+      ["Other", "Did the borrowed ladder fit safely in the car?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_power_outage",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Good to know. I'll charge the laptop tonight and brew coffee before the electricity goes off.",
+    "chat_turns": [
+      ["Other", "The power will be off in our building from ten until noon."]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_wet_notebook",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "I'm sorry about that; I'll replace it if the pages don't dry flat.",
+    "chat_turns": [
+      ["Other", "The notebook cover got wet inside my bag."]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_forward_ending",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Let's replace the summary with one forward-looking sentence about what happens next.",
+    "chat_turns": [
+      ["Other", "The ending repeats too much from the introduction."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_pump_gauge",
+    "split": "test",
+    "mode": "chat",
+    "draft": "No, use the spare pump until we can replace this gauge.",
+    "chat_turns": [
+      ["Other", "The floor pump's gauge still reads zero."],
+      ["You", "The tyre is getting firmer, but the needle never moves."],
+      ["Other", "Should I keep using it?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_survey_themes",
+    "split": "test",
+    "mode": "chat",
+    "draft": "I've grouped them by theme, and the clearest request is shorter setup instructions with fewer unexplained terms.",
+    "chat_turns": [
+      ["Other", "Have you looked through the survey comments yet?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_onboarding_checklist",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Almost; I'm adding the building access steps and a contact for equipment questions.",
+    "chat_turns": [
+      ["Other", "Is the welcome checklist ready for the new starters?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_transcript_speakers",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Yes, but it mixed up two speakers, so I'm correcting the handoff section manually.",
+    "chat_turns": [
+      ["Other", "Did the meeting transcript finish processing?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_invoice_hold",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Please hold it until the tax line is corrected and the purchase reference is attached.",
+    "chat_turns": [
+      ["Other", "Can I submit the supplier invoice now?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_translation_tone",
+    "split": "test",
+    "mode": "chat",
+    "draft": "The meaning is accurate, although the last phrase sounds more formal than the original.",
+    "chat_turns": [
+      ["Other", "Does this translated heading sound natural to you?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_after_dinner_pickup",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Bring them home after dinner, and text me if the younger one gets tired.",
+    "chat_turns": [
+      ["Other", "When should I bring the children back this evening?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_freezer_stew",
+    "split": "test",
+    "mode": "chat",
+    "draft": "The round container has the vegetable stew; warm it gently and stir halfway through.",
+    "chat_turns": [
+      ["Other", "Which container in the freezer is tonight's dinner?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_found_glove",
+    "split": "test",
+    "mode": "chat",
+    "draft": "It might be mine; could you check whether there's a yellow stripe near the wrist?",
+    "chat_turns": [
+      ["Other", "I found a glove beside the goal after practice."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_lemon_cake",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Let's choose lemon with berries, since the meal itself will be fairly rich.",
+    "chat_turns": [
+      ["Other", "Should the celebration cake be chocolate or lemon?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_surprise_party",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Yes, Priya thought she was meeting us for dinner and looked genuinely shocked when she arrived.",
+    "chat_turns": [
+      ["Other", "Did everyone manage to keep the surprise party secret?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_planter_stability",
+    "split": "test",
+    "mode": "chat",
+    "draft": "I'll add two felt pads underneath and check that the drainage tray stays level.",
+    "chat_turns": [
+      ["Other", "The ceramic planter rocks slightly on the wooden shelf."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_school_first_day",
+    "split": "test",
+    "mode": "chat",
+    "draft": "She was nervous at drop-off, but came home excited about the science corner.",
+    "chat_turns": [
+      ["Other", "Did Maya enjoy her first day at the new school?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_storage_tag",
+    "split": "test",
+    "mode": "chat",
+    "draft": "I'll replace it with a paper tag tied through the handle.",
+    "chat_turns": [
+      ["Other", "The label on this storage box keeps peeling away at the corners."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_sofa_direction",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Face it toward the bookshelf; that leaves a clearer path from the doorway.",
+    "chat_turns": [
+      ["Other", "Should the sofa face the window or the bookshelf?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_crowd_menu",
+    "split": "test",
+    "mode": "chat",
+    "draft": "The potatoes will be easier for a crowd, especially with toppings served separately.",
+    "chat_turns": [
+      ["Other", "Would noodles or baked potatoes work better for the gathering?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_comedy_show",
+    "split": "test",
+    "mode": "chat",
+    "draft": "The comedy show gets my vote because we haven't seen that performer live.",
+    "chat_turns": [
+      ["Other", "Would you rather see the concert or the comedy show on Friday?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_smart_casual",
+    "split": "test",
+    "mode": "chat",
+    "draft": "I think a plain shirt and dark trousers will fit without feeling overdressed.",
+    "chat_turns": [
+      ["Other", "The invitation says smart casual. What are you wearing?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_late_portions",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Plan for twelve portions, then keep two smaller servings aside for late arrivals.",
+    "chat_turns": [
+      ["Other", "How many servings should the kitchen prepare?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_map_folding",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Fold the side panels inward first, then secure the narrow bundle with the elastic band.",
+    "chat_turns": [
+      ["Other", "This trail map keeps unfolding inside the jacket pocket."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_warranty_photos",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Take one close photo of the hinge and another showing the whole case.",
+    "chat_turns": [
+      ["Other", "Support asked for photos of the damaged hinge."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_audio_hum",
+    "split": "test",
+    "mode": "chat",
+    "draft": "I can reduce it, but I'll preserve a copy of the untouched audio first.",
+    "chat_turns": [
+      ["Other", "The interview recording has a low hum throughout."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_schedule_overlap",
+    "split": "test",
+    "mode": "chat",
+    "draft": "I'll move the warm-up earlier and leave a longer break before the final run.",
+    "chat_turns": [
+      ["Other", "The rehearsal schedule has two sessions that overlap."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_desk_collection",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Wednesday works, but the collection team will need access through the side entrance.",
+    "chat_turns": [
+      ["Other", "Can the old desk be collected on Wednesday?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_hotel_shuttle",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Let's board at the hotel, since carrying the bags across the terminal will take longer.",
+    "chat_turns": [
+      ["Other", "Should we catch the airport shuttle at the hotel or the terminal?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_mug_painting",
+    "split": "test",
+    "mode": "chat",
+    "draft": "That sounds fun; I'm free after dinner and can bring an old apron.",
+    "chat_turns": [
+      ["Other", "We're painting mugs together on Thursday evening."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_camera_strap",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Thread it through the buckle again, then lay it flat beside the camera before closing the bag.",
+    "chat_turns": [
+      ["Other", "The camera strap keeps twisting whenever I put it back in the bag."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_piano_fingering",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Start with slow five-note patterns, and pause whenever the wrists begin to stiffen.",
+    "chat_turns": [
+      ["Other", "Which exercise would help a beginner stop tensing their hands at the piano?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_neutral_incident_tone",
+    "split": "test",
+    "mode": "chat",
+    "draft": "We can describe what happened without assigning blame, then ask everyone for suggestions.",
+    "chat_turns": [
+      ["Other", "This incident note sounds more accusatory than I intended."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_costume_choice",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Lay out her two favorites tonight, and let her choose after trying both with the shoes.",
+    "chat_turns": [
+      ["Other", "Nina cannot decide which costume to wear for the school play."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z001_retrospective_focus",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Let's highlight the smoother handoff and keep the scheduling problem as our main improvement point.",
+    "chat_turns": [
+      ["Other", "Which points should we include in the team retrospective?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z002_garden_watering",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll water the new seedlings this evening and leave the established herbs until tomorrow.",
+    "chat_turns": [
+      ["Other", "Which garden beds still need water today?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z003_choir_arrival",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I can arrive twenty minutes early and help arrange the chairs before the choir warms up.",
+    "chat_turns": [
+      ["Other", "Could anyone help set up before choir rehearsal?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z004_yogurt_substitute",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Use plain yogurt instead, and reduce the added liquid slightly so the batter stays thick.",
+    "chat_turns": [
+      ["Other", "I just noticed we are out of buttermilk for the pancakes."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z005_parcel_collection",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll collect the parcel after work and use the locker code you sent me.",
+    "chat_turns": [
+      ["Other", "The parcel is ready in the lockers beside the station."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z006_room_signs",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Yes, the room names are printed, and I'll attach the directional arrows once the floor plan is confirmed.",
+    "chat_turns": [
+      ["Other", "Can the room signs be ready before registration opens?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z007_community_tools",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I can bring two hand trowels and extra gardening gloves for the planting session.",
+    "chat_turns": [
+      ["Other", "Do we have enough tools for the community garden volunteers?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z008_album_cover",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The landscape photo works best because everyone is visible without crowding the album title.",
+    "chat_turns": [
+      ["Other", "Which picture should we use on the family album cover?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z009_whiteboard_capture",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Photograph each whiteboard section before erasing it, then upload the images beside the written action list.",
+    "chat_turns": [
+      ["Other", "The workshop whiteboard is full of diagrams and decisions we need to keep."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z010_booklet_printing",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Choose short-edge binding in the print menu so both sides remain upright after the booklet is folded.",
+    "chat_turns": [
+      ["Other", "The back pages are upside down when this landscape booklet uses long-edge binding."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z011_book_club_room",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The reading room is quieter, and its round table will make the book discussion easier.",
+    "chat_turns": [
+      ["Other", "Should the book club meet in the cafe or the reading room?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z012_status_column",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Move the status column beside each task so unfinished work is easier to spot quickly.",
+    "chat_turns": [
+      ["Other", "How could we make this shared spreadsheet easier to scan?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z013_guitar_picks",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Keep the flexible picks for strumming and put the firmer ones beside the guitar used for single notes.",
+    "chat_turns": [
+      ["Other", "How should I sort these different guitar picks between the two cases?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z014_evening_dog_walk",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll take the evening walk, so you can handle his breakfast and morning outing.",
+    "chat_turns": [
+      ["Other", "Would you take the morning or evening dog walk tomorrow?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z015_lamp_connection",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Try reconnecting the plug beneath the base because that joint sometimes loosens when the lamp moves.",
+    "chat_turns": [
+      ["Other", "My desk lamp flickers whenever I adjust its arm."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z016_lost_containers",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Group the containers by color and add the date found beneath each one before the next class.",
+    "chat_turns": [
+      ["Other", "The community center's lost-property table is crowded with similar reusable containers."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z017_welcome_shift",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'm available for the opening hour and can show the next volunteer where everything is stored.",
+    "chat_turns": [
+      ["Other", "The first welcome desk shift is still unfilled."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z018_knitting_color",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The rust yarn complements the cream border while still giving the blanket enough contrast.",
+    "chat_turns": [
+      ["Other", "Would rust or gold look better in the middle of this blanket?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z019_museum_entry",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Let's enter when it opens, then visit the special exhibition before the afternoon crowds arrive.",
+    "chat_turns": [
+      ["Other", "Would an early or late museum visit suit Saturday better?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z020_label_cartridge",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Remove and reseat the tape cartridge, making sure its loose end passes beneath the small guide.",
+    "chat_turns": [
+      ["Other", "The label maker feeds tape but prints only a blank strip."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z021_gift_wrap",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The map pattern feels more personal, and the green ribbon will keep the finished gift from looking too busy.",
+    "chat_turns": [
+      ["Other", "Would the map-patterned paper or plain green wrap suit Arun's travel journal better?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z022_carpool_seat",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll take the folding seat in back, leaving the easier spots for the taller passengers.",
+    "chat_turns": [
+      ["Other", "What seating plan would keep the carpool comfortable for everyone?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z023_plant_shelf",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The lower shelf gets softer light, which should suit the fern better than the windowsill.",
+    "chat_turns": [
+      ["Other", "Where should I put the fern in this room?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z024_classroom_poster",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Place the schedule near the door where everyone can check it before entering the classroom.",
+    "chat_turns": [
+      ["Other", "Where would this weekly schedule poster be most useful?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z025_shared_playlist",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Add the quieter songs near the beginning and save the livelier tracks for later.",
+    "chat_turns": [
+      ["Other", "How should we order the songs in the shared playlist?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z026_badminton_time",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Seven works for me, and the outdoor courts should still have enough light then.",
+    "chat_turns": [
+      ["Other", "Would you rather play badminton at six or seven tonight?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z027_puzzle_sorting",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Let's group the edge pieces by color before searching for the four corners separately.",
+    "chat_turns": [
+      ["Other", "How should we start this enormous jigsaw puzzle?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z028_stage_lantern",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The wooden lantern looks more convincing and will be easier to carry across the stage.",
+    "chat_turns": [
+      ["Other", "Which prop should the actor carry in the final scene?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z029_bakery_collection",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll collect the bread at nine and bring a roomy bag so nothing gets crushed.",
+    "chat_turns": [
+      ["Other", "Can you handle the bakery pickup before our breakfast?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z030_chair_cushions",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The striped cushions brighten the plain chairs and hide small marks better than the white ones.",
+    "chat_turns": [
+      ["Other", "Which cushions look better on the outdoor chairs?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z031_phone_stand",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Tilt the stand back one notch so the screen stays visible without reflecting the ceiling light.",
+    "chat_turns": [
+      ["Other", "The phone screen has too much glare during video calls."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z032_trail_lunch",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Pack the wraps and apples because they will travel better than anything needing separate containers.",
+    "chat_turns": [
+      ["Other", "What should we carry for lunch on the trail?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z033_dance_level",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The beginner class suits me better because I want to practice the basic steps carefully.",
+    "chat_turns": [
+      ["Other", "Do you want to join the beginner or intermediate dance class?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z034_printmaking_supplies",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Bring an apron and a pencil; the workshop provides all the printmaking tools and paper.",
+    "chat_turns": [
+      ["Other", "What do I need to bring to the printmaking workshop?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z035_soap_dish",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Set it on the tiled ledge beside the tap, where water can drain without wetting the window frame.",
+    "chat_turns": [
+      ["Other", "Where should this new soap dish sit in the small bathroom?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z036_projector_adapter",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The adapter is in the top drawer, beside the spare presentation remote and charging cable.",
+    "chat_turns": [
+      ["Other", "Do you know where the projector adapter was stored?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z037_notice_board",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Post it beside the lift, where residents already stop to read the weekly notices.",
+    "chat_turns": [
+      ["Other", "Where should we display the notice about Saturday's courtyard gathering?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z038_calendar_color",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Use green for confirmed events and gray for plans that still need a final time.",
+    "chat_turns": [
+      ["Other", "How should we color the entries on this shared calendar?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z039_bread_proofing",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Give the dough another fifteen minutes because the center still springs back too quickly.",
+    "chat_turns": [
+      ["Other", "Does this bread dough look ready for the oven?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z040_wool_sweater",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Lay it flat and use the fabric comb gently, working in one direction without stretching the knit.",
+    "chat_turns": [
+      ["Other", "What is the safest way to remove the pills from this wool sweater?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z041_cousin_gift",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The illustrated recipe journal fits her interests and leaves room for family favorites later.",
+    "chat_turns": [
+      ["Other", "Would your cousin enjoy the recipe journal or the travel game more?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z042_game_night_snack",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll make the seasoned popcorn because it is easy to share without interrupting the game.",
+    "chat_turns": [
+      ["Other", "What snack are you bringing to our game night?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z043_sketchbook_paper",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Choose the heavier sketchbook because its paper will handle both ink lines and light washes.",
+    "chat_turns": [
+      ["Other", "Which sketchbook suits the mix of materials in the weekend drawing course?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z044_meeting_minutes",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I can draft the minutes today and send them to you for a quick accuracy check.",
+    "chat_turns": [
+      ["Other", "Who can write up the decisions from this morning's meeting?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z045_review_followup",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The revised function is clearer now, and I only have one small naming suggestion left.",
+    "chat_turns": [
+      ["Other", "Did the latest changes address your comments on the code review?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z046_talk_opening",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Open with the everyday example because it gives the audience a reason to care immediately.",
+    "chat_turns": [
+      ["Other", "Should my short talk begin with the definition or the example?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z047_pool_practice",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I can practice after lunch, when the quieter lane usually becomes available for longer stretches.",
+    "chat_turns": [
+      ["Other", "When can you work on your swimming technique today?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z048_room_airflow",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Open the smaller window first because it creates a breeze without making the room too chilly.",
+    "chat_turns": [
+      ["Other", "This room feels stuffy, but the outside air is cool."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z049_table_assembly",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Attach both side rails loosely before tightening anything, so the tabletop holes stay aligned.",
+    "chat_turns": [
+      ["Other", "Which step comes next while we assemble this small table?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z050_fair_price_tags",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Use the larger tags so visitors can read each price without lifting the handmade items.",
+    "chat_turns": [
+      ["Other", "Are these small price labels clear enough for the craft fair?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z051_folder_names",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Begin each folder with the meeting date, followed by a descriptive project label and the discussion topic.",
+    "chat_turns": [
+      ["Other", "What naming pattern would keep the workshop files in a useful order?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z052_seed_catalog",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Mark the compact varieties with blue tabs and use yellow ones for plants that prefer extra shade.",
+    "chat_turns": [
+      ["Other", "This seed catalog is crowded; which varieties deserve markers?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z053_evening_tea",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The mint blend sounds refreshing, and it will pair nicely with the lemon biscuits.",
+    "chat_turns": [
+      ["Other", "Would you prefer mint tea or the spiced blend after dinner?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z054_bookshelf_groups",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Group the books by subject, then keep each author's series together within those sections.",
+    "chat_turns": [
+      ["Other", "How should we organize the books on the new shelves?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z055_concert_seats",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The aisle seats are farther back, but they'll make arriving and leaving much easier.",
+    "chat_turns": [
+      ["Other", "Would you choose closer middle seats or the aisle pair for the concert?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z056_free_afternoon",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Keep Tuesday afternoon unscheduled, allowing us to rest or revisit whichever place we enjoy most.",
+    "chat_turns": [
+      ["Other", "Our trip schedule already looks quite full every day."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z057_group_photo",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Take the group picture before lunch, while everyone is together and the courtyard has even light.",
+    "chat_turns": [
+      ["Other", "When should we gather everyone for the reunion photo?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z058_spare_umbrella",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Yes, take the blue umbrella and leave it by my door whenever the rain stops.",
+    "chat_turns": [
+      ["Other", "Could I borrow an umbrella for my walk home?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z059_catalog_update",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Only the final category check remains, and I expect to share the updated catalog before lunch.",
+    "chat_turns": [
+      ["You", "I finished cleaning up the duplicate entries yesterday."],
+      ["Other", "What is still left before the catalog can be shared?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z060_flyer_spacing",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The first version gives each activity more space, so people can find the details faster.",
+    "chat_turns": [
+      ["You", "I prefer the first layout, although both use the same information."],
+      ["Other", "What makes that flyer layout work better for you?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z061_speech_encouragement",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Thanks, I'll practice the opening twice more and focus on speaking slowly instead of memorizing every word.",
+    "chat_turns": [
+      ["You", "My first rehearsal felt rushed, and I lost my place halfway through."],
+      ["Other", "The main ideas were clear, so another calm run should help."]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z062_moving_boxes",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Could you carry the lighter boxes upstairs while I move the plants and fragile kitchen items?",
+    "chat_turns": [
+      ["You", "Most of the packing is finished, but everything still needs to go upstairs."],
+      ["Other", "I can come by for an hour; where would my help be most useful?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z063_village_day_trip",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The village sounds better because we can explore on foot and avoid spending the afternoon in traffic.",
+    "chat_turns": [
+      ["You", "Both day trips fit our budget and leave early Saturday."],
+      ["Other", "Does the coastal drive or the hill village appeal to you more?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z064_family_dinner_time",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Half past six should work, giving everyone time to arrive without making dinner too late.",
+    "chat_turns": [
+      ["You", "Everyone can come on Sunday, but their afternoon plans end at different times."],
+      ["Other", "What dinner time would be easiest for the family?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z065_workshop_flyer_check",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Could you check the address and start time first, then scan the supply list for anything confusing?",
+    "chat_turns": [
+      ["You", "The workshop flyer is almost ready to post around the neighborhood."],
+      ["Other", "Which details need the closest review before it goes out?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z066_speaker_pairing",
+    "split": "train",
+    "mode": "chat",
+    "draft": "No, the light is steady, so I'll hold the button until it flashes and then reconnect.",
+    "chat_turns": [
+      ["You", "The speaker is powered on, but it does not appear in my available devices."],
+      ["Other", "It might not be in pairing mode yet; can you see a flashing light?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z067_aquarium_spacing",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Remove the tallest ornament and shift the small cave left, leaving the fish more open swimming space.",
+    "chat_turns": [
+      ["You", "The small aquarium looks crowded after I added two new decorations."],
+      ["Other", "Which pieces could move without hiding the plants or filter?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z068_sunset_photos",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The footbridge has the clearest western view, and the trees will frame the sunset nicely.",
+    "chat_turns": [
+      ["You", "I'd like to take a few sunset photos during our walk."],
+      ["Other", "Which spot in the park would give you the best view?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z069_wooden_spoon_finish",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Yes, I'll sand the handle once more with the finer sheet, especially where my thumb rests while stirring.",
+    "chat_turns": [
+      ["You", "The carved spoon looks finished, but the handle still feels rough in one place."],
+      ["Other", "Would another round of sanding improve it without changing the shape?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z070_running_pace",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Let's keep a conversational pace for the first loop and decide afterward whether to speed up.",
+    "chat_turns": [
+      ["You", "I have not run this route before, so I am unsure about the hills."],
+      ["Other", "We can start gently; what pace would feel comfortable?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z071_welcome_packets",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll assemble the remaining packets tonight and bring them in a labeled box tomorrow morning.",
+    "chat_turns": [
+      ["You", "The name cards are printed, and half the welcome packets are already complete."],
+      ["Other", "Can you finish the rest before the volunteer orientation?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z072_soap_refill",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Yes, I will rinse the funnel first and pour slowly so the dispenser does not foam over.",
+    "chat_turns": [
+      ["You", "The large soap refill bottle keeps spilling when I pour it into the small dispenser."],
+      ["Other", "Would the narrow kitchen funnel fit the opening?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z073_quiet_workspace",
+    "split": "train",
+    "mode": "chat",
+    "draft": "The table near the windows is quieter and still close enough for quick questions.",
+    "chat_turns": [
+      ["You", "I need a focused hour to finish the outline, but I do not want to leave the group."],
+      ["Other", "Would one of the side tables in the shared room work?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z074_invitation_tone",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Yes, a warmer line simply saying everyone is welcome will suit the relaxed invitation.",
+    "chat_turns": [
+      ["You", "I want the picnic invitation to sound relaxed and friendly."],
+      ["Other", "Does the sentence about confirming attendance feel too formal to you?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z075_tent_groundsheet",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Tuck the groundsheet fully underneath so rain cannot collect on its exposed edges overnight.",
+    "chat_turns": [
+      ["You", "The tent is standing evenly now, but some groundsheet still extends beyond it."],
+      ["Other", "Should we fold those corners under before securing the final pegs?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z076_document_versions",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Keep your clearer introduction and my updated figures, then review the combined version together tomorrow.",
+    "chat_turns": [
+      ["You", "We edited separate copies of the same document this afternoon."],
+      ["Other", "How should we combine them without losing either person's useful changes?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z077_status_updates",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'd keep written updates for routine progress and reserve a short call for decisions that need discussion.",
+    "chat_turns": [
+      ["You", "The team lead suggested a daily meeting for routine progress updates."],
+      ["Other", "You seemed hesitant; what alternative would you prefer?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z078_exhibition_prints",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll choose the three city scenes because their changing light creates a stronger sequence on the wall.",
+    "chat_turns": [
+      ["You", "There is only enough wall space for three of my five prints."],
+      ["Other", "Which group would tell the clearest story in the exhibition?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z079_weekend_chores",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll clean the kitchen and water the plants if you handle the floors and recycling.",
+    "chat_turns": [
+      ["You", "We can finish the apartment chores quickly if we split them."],
+      ["Other", "Which jobs would you rather take this morning?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z080_paper_airplanes",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Let's fold the simple wide-wing design first, then decorate each plane after we test it.",
+    "chat_turns": [
+      ["You", "The children want to make paper airplanes during their visit."],
+      ["Other", "Which design will be easiest for everyone to follow?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z081_bicycle_basket",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Yes, I'll tighten both lower brackets evenly, then check whether the basket stays level when the handlebars turn.",
+    "chat_turns": [
+      ["You", "The new bicycle basket tilts whenever I put a book inside."],
+      ["Other", "Do the brackets underneath need another adjustment?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z082_caption_readability",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Make the captions slightly larger and keep them on screen until each speaker finishes the sentence.",
+    "chat_turns": [
+      ["You", "The short video is ready, but some captions disappear before I can read them."],
+      ["Other", "What timing change would make them more comfortable to follow?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z083_basil_harvest",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Cut each stem just above a pair of leaves so the basil can branch again after tonight's harvest.",
+    "chat_turns": [
+      ["You", "The herb planter is full, and we need basil for tonight's pasta."],
+      ["Other", "Which leaves should I cut without weakening the plant?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z084_window_cleaning",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Let's clean the shaded window first, then tackle the sunny pane once the light moves away from it.",
+    "chat_turns": [
+      ["You", "Both balcony windows need cleaning, and I want to avoid leaving streaks."],
+      ["Other", "The morning sun reaches the right pane first; which one should we start with?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z085_baking_trays",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Let's bake the thinner tray first because it will cool sooner and can be decorated while the second finishes.",
+    "chat_turns": [
+      ["You", "The first tray holds thinner biscuits that will bake and cool faster, but both trays will not fit in the oven together."],
+      ["Other", "Which tray should go in first?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z086_reading_chair",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Put the chair beside the tall lamp, angled slightly toward the window rather than the television.",
+    "chat_turns": [
+      ["You", "I want a quiet reading corner without changing the whole room."],
+      ["Other", "Where would you place the spare armchair?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z087_club_agenda",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Start with upcoming events, then leave the final fifteen minutes for suggestions from newer members.",
+    "chat_turns": [
+      ["You", "Our hobby club meeting needs a simple agenda for Thursday."],
+      ["Other", "What agenda would give everyone a fair chance to contribute?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z088_cleanup_rain_plan",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Could we move the sorting tables under the shelter while keeping the outdoor route unless the rain becomes heavy?",
+    "chat_turns": [
+      ["You", "Light rain is forecast during the park cleanup, but volunteers still plan to come."],
+      ["Other", "How can we adjust the setup without cancelling everything?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z089_planning_priorities",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Begin with the launch date and unresolved dependencies, then assign owners only after those decisions are clear.",
+    "chat_turns": [
+      ["Other", "We only have thirty minutes for tomorrow's planning call."],
+      ["You", "Then we should avoid reviewing work that is already finished."],
+      ["Other", "Which topics deserve the first part of the conversation?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z090_friend_weekend",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Let's visit the old quarter Saturday morning and keep Sunday relaxed for breakfast and a neighborhood walk.",
+    "chat_turns": [
+      ["Other", "I booked my train and will stay from Friday evening until Sunday afternoon."],
+      ["You", "Wonderful, that gives us nearly two full days together."],
+      ["Other", "Is there anything you especially want us to do while I visit?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z091_external_display",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Switch the monitor input to the other port, since the cable connection already looks secure.",
+    "chat_turns": [
+      ["Other", "The external monitor says there is no signal after I connected the laptop."],
+      ["You", "The laptop recognizes a second screen, and both plugs are fully inserted."],
+      ["Other", "What should I check next?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z092_release_notes",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Group changes by user task and lead with the three improvements people will notice immediately.",
+    "chat_turns": [
+      ["Other", "The next software update includes many small improvements across the product."],
+      ["You", "I drafted one long list, but it is difficult to scan."],
+      ["Other", "How can we make the release notes easier to understand?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z093_donation_sorting",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Sort the children's books by reading level and place damaged copies in a separate review box.",
+    "chat_turns": [
+      ["Other", "Several cartons of donated books arrived at the community center."],
+      ["You", "I can bring labels and help organize them on Wednesday."],
+      ["Other", "What sorting system would make distribution easiest?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z094_sheet_sets",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Tuck the folded fitted sheet and pillowcases inside the matching flat sheet so the whole set stays bundled.",
+    "chat_turns": [
+      ["Other", "The clean fitted sheets keep unfolding and taking over the linen shelf."],
+      ["You", "I can refold them before we put the laundry away."],
+      ["Other", "Is there a simple way to keep each set together?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z095_cooperative_game",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Choose the cooperative game because the younger players can learn while everyone makes decisions together.",
+    "chat_turns": [
+      ["Other", "We need an activity that works for both adults and older children."],
+      ["You", "I have a strategy game and a cooperative mystery on the shelf."],
+      ["Other", "Which one would be more welcoming for first-time players?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z096_project_handoff",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Include the latest timeline, open questions, and links to the two files you'll update next.",
+    "chat_turns": [
+      ["Other", "I can take over the project while you are away next week."],
+      ["You", "Thanks, I am preparing a short handoff note this afternoon."],
+      ["Other", "What information would help me get started without another meeting?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z097_soup_timing",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Start the soup now and add the fresh herbs shortly before everyone sits down to eat.",
+    "chat_turns": [
+      ["Other", "The guests arrive in an hour, and the bread is already baking."],
+      ["You", "The vegetables are chopped, but I have not started the soup yet."],
+      ["Other", "When should it go on the stove?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z098_project_glossary",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Group related terms together and give each definition one short example from the current project.",
+    "chat_turns": [
+      ["Other", "New team members keep asking what several project abbreviations mean."],
+      ["You", "I gathered the terms into a shared page, but the list lacks any structure."],
+      ["Other", "What structure would keep the glossary useful as it grows?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z099_cloudy_photo_walk",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Keep the plan because the soft cloud cover will work well for portraits and building details.",
+    "chat_turns": [
+      ["Other", "The morning forecast changed from sunshine to bright clouds."],
+      ["You", "I was hoping to take photos around the historic district."],
+      ["Other", "Should we postpone the photography walk?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z100_open_mic_order",
+    "split": "train",
+    "mode": "chat",
+    "draft": "Alternate music and spoken pieces, placing the shortest performances between the two longer sets.",
+    "chat_turns": [
+      ["Other", "The neighborhood cafe has eight performers signed up for its first open-mic evening."],
+      ["You", "The list includes songs, poems, and two longer comedy sets."],
+      ["Other", "What running order would keep the evening varied?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z101_courtyard_tasks",
+    "split": "train",
+    "mode": "chat",
+    "draft": "One group can sweep the paths while the other weeds around the benches and flower beds.",
+    "chat_turns": [
+      ["Other", "Twelve residents signed up for the courtyard work session."],
+      ["You", "Most tools are ready, and the area naturally divides into two sections."],
+      ["Other", "How should we split the volunteers?"]
+    ]
+  },
+  {
+    "id": "v2_chat_train_z102_class_microphone",
+    "split": "train",
+    "mode": "chat",
+    "draft": "I'll turn off the laptop speakers and use headphones, which should stop the microphone from picking up the lesson audio.",
+    "chat_turns": [
+      ["Other", "Your microphone creates an echo whenever you speak during the online class."],
+      ["You", "It disappears when I lower the speaker volume, but then I cannot hear the instructor."],
+      ["Other", "Is there another simple setup we can try?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z001_basket_handle",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Use the darker reeds for the handle because they will define the shape against the pale basket.",
+    "chat_turns": [
+      ["Other", "Should the woven basket handle match the body or use the darker reeds?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z002_freezer_trays",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "I’d clear one level shelf for the first tray, then stack both only after the cubes are solid.",
+    "chat_turns": [
+      ["Other", "These filled ice trays will not sit level in the crowded freezer."]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z003_bird_hide",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Arriving just after sunrise gives us quiet trails and the best chance of seeing the water birds.",
+    "chat_turns": [
+      ["Other", "When should we reach the bird hide on Sunday?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z004_hallway_runner",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Turn the runner around so the wider border sits near the entrance and anchors the hallway.",
+    "chat_turns": [
+      ["Other", "This patterned runner looks unbalanced in the narrow hall."]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z005_language_topic",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Let's discuss familiar local dishes because both of us can describe their flavors and the places we know.",
+    "chat_turns": [
+      ["Other", "What topic should we use for tomorrow's language exchange practice?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z006_recipe_dividers",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Separate everyday meals from baking, then add smaller tabs for soups, salads, and side dishes.",
+    "chat_turns": [
+      ["Other", "How should I organize all these handwritten recipe cards?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z007_camping_lantern",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Hang the battery lantern from the center loop so it lights both sleeping areas without touching the tent fabric.",
+    "chat_turns": [
+      ["Other", "Where is the safest useful spot for this lantern inside the tent?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z008_mural_border",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "A simple leaf border will connect the panels without competing with the larger neighborhood scenes.",
+    "chat_turns": [
+      ["Other", "The community mural needs something to tie its separate sections together."]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z009_sewing_compartments",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Keep needles in the padded section and group threads by color in the smaller compartments.",
+    "chat_turns": [
+      ["Other", "Can you help me arrange this new sewing box?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z010_walking_encouragement",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Finishing that distance is already a wonderful milestone, and she can join us whenever she feels comfortable.",
+    "chat_turns": [
+      ["You", "My neighbor finished her first five-kilometer walk but is unsure about joining our weekend group."],
+      ["Other", "What could you say without pressuring her?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z011_model_sailboat",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "I'll move the small weight closer to the center, then test whether the hull sits level in shallow water.",
+    "chat_turns": [
+      ["You", "My model sailboat leans left even when the sail is folded."],
+      ["Other", "Could the removable weight underneath be sitting too far to one side?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z012_timeline_sequence",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "The photograph selection should finish first, with its dependent caption review moving to Thursday.",
+    "chat_turns": [
+      ["You", "We lost a day, and the caption review cannot begin until the final photographs are selected."],
+      ["Other", "Which task should move so the exhibition opening date stays unchanged?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z013_fox_sighting",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "It paused beside the stone wall for a moment, then slipped quietly into the bracken.",
+    "chat_turns": [
+      ["You", "I saw a fox near the footpath just after sunrise."],
+      ["Other", "Did it stay long enough for you to see where it went?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z014_chess_notes",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Yes, I'll write down the position after each mistake and add one sentence about the better move I found.",
+    "chat_turns": [
+      ["You", "I keep repeating the same mistakes when I review my chess games."],
+      ["Other", "Would a simple practice notebook help you notice the pattern?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z015_class_duration",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "I'd keep the original finish time and offer an optional follow-up session the next weekend.",
+    "chat_turns": [
+      ["You", "The facilitator suggested extending Saturday's class by an extra hour."],
+      ["Other", "Would that still work for the volunteers and room booking?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z016_debate_rehearsal",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Acknowledge their strongest point first, then explain our different conclusion using the shared evidence.",
+    "chat_turns": [
+      ["Other", "Our practice debate sounds like we are dismissing the other side completely."],
+      ["You", "I want the response to stay firm without becoming hostile."],
+      ["Other", "How could we frame the disagreement more fairly?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z017_fun_run_signs",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Could we place arrows before both turns and station one volunteer where the park path splits?",
+    "chat_turns": [
+      ["Other", "Several first-time participants are joining the charity fun run."],
+      ["You", "The course is short, but two junctions could be confusing."],
+      ["Other", "What route guidance should we add on the morning?"]
+    ]
+  },
+  {
+    "id": "v2_chat_valid_z018_table_tennis_serve",
+    "split": "valid",
+    "mode": "chat",
+    "draft": "Practice landing ten gentle serves in the same zone before adding more speed or spin.",
+    "chat_turns": [
+      ["Other", "My table tennis serve is fast but rarely lands where I intend."],
+      ["You", "I think I rush the motion whenever I try to add power."],
+      ["Other", "What should I focus on during the next practice session?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z001_measuring_spoons",
+    "split": "test",
+    "mode": "chat",
+    "draft": "They're back on the ring now, ordered from smallest to largest with every label facing forward.",
+    "chat_turns": [
+      ["Other", "These loose measuring spoons need to go back on their storage ring."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z002_remote_batteries",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Check that both batteries face the marked direction, then close the cover and try the power button again.",
+    "chat_turns": [
+      ["Other", "The television remote stopped responding after I replaced its batteries."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z003_mixing_bowls",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Lift the stack and nest each bowl from largest to smallest, rotating each one until its rim settles evenly.",
+    "chat_turns": [
+      ["Other", "The nested mixing bowls wobble whenever I slide their stack onto the shelf."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z004_drawer_dividers",
+    "split": "test",
+    "mode": "chat",
+    "draft": "I'd use the narrow sections for cutlery and keep the widest compartment for serving tools.",
+    "chat_turns": [
+      ["Other", "How should I arrange these adjustable dividers in the kitchen drawer?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z005_poetry_program",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Open with the shorter poems, then place the reflective piece just before the intermission.",
+    "chat_turns": [
+      ["Other", "What order would give our poetry reading a natural rhythm?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z006_hose_storage",
+    "split": "test",
+    "mode": "chat",
+    "draft": "I think a loose coil on the wall reel is best once the hose is fully drained.",
+    "chat_turns": [
+      ["Other", "What should I do with the garden hose after watering today?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z007_tablet_stand",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Place the tablet stand beyond the chopping board, angled toward you but away from any splashes.",
+    "chat_turns": [
+      ["Other", "Where can I put the recipe tablet while I cook at this crowded counter?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z008_shell_tray",
+    "split": "test",
+    "mode": "chat",
+    "draft": "The dark tray gives the pale shells stronger contrast, and its shallow edge keeps every shape visible.",
+    "chat_turns": [
+      ["Other", "Which tray shows this small shell collection more clearly, the dark wood or pale bamboo?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z009_miniature_golf",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Yes, splitting into pairs kept us moving, and nobody waited very long between holes.",
+    "chat_turns": [
+      ["Other", "Was the miniature golf course still fun with such a large group?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z010_shoe_tray",
+    "split": "test",
+    "mode": "chat",
+    "draft": "The space beside the coat hooks looks best because the front door can still open fully.",
+    "chat_turns": [
+      ["Other", "Where should this narrow shoe tray go in the entryway?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z011_bottle_drying",
+    "split": "test",
+    "mode": "chat",
+    "draft": "It's upside down on the rack now, with the lid beside it until both parts dry.",
+    "chat_turns": [
+      ["Other", "This reusable bottle still feels damp inside after washing."]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z012_record_sleeves",
+    "split": "test",
+    "mode": "chat",
+    "draft": "The torn sleeves need replacing first, and the protected records can return to the box alphabetically.",
+    "chat_turns": [
+      ["Other", "Where should I begin while organizing this box of old records?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z013_name_badges",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Alphabetical rows beside the entrance would make the badges easy to find, with blank cards at the end.",
+    "chat_turns": [
+      ["Other", "What layout would make the neighborhood forum badges quickest to find?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z014_model_railway",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Place the station after the wide curve, where the longest train can stop without blocking the bridge.",
+    "chat_turns": [
+      ["You", "The model railway has one open section between the tunnel and its river bridge."],
+      ["Other", "Would the station work better beside the straight track or after the curve?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z015_presentation_pacing",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Shorten the background section and keep the live example, since it explains the result more clearly.",
+    "chat_turns": [
+      ["You", "My practice presentation lasts twelve minutes, but the session allows only eight."],
+      ["Other", "Which part could you trim without losing the main message?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z016_quiz_host",
+    "split": "test",
+    "mode": "chat",
+    "draft": "You've prepared thoughtful questions, and your friendly pace will help everyone enjoy the evening.",
+    "chat_turns": [
+      ["You", "My friend is nervous about hosting the neighborhood quiz for the first time tonight."],
+      ["Other", "Could you send him a short encouraging message before people arrive?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z017_podcast_sequence",
+    "split": "test",
+    "mode": "chat",
+    "draft": "The short introduction belongs at the start; the interview comes next, and the practical demonstration closes the sequence.",
+    "chat_turns": [
+      ["You", "Our new podcast has a short introduction, an interview, and a practical demonstration ready."],
+      ["Other", "What sequence would introduce the series most clearly?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z018_embroidery_hoop",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Yes, the smaller hoop keeps the fabric evenly taut, and the curved outline is much easier to follow.",
+    "chat_turns": [
+      ["You", "I moved the fabric into a smaller embroidery hoop because the curved stitches looked loose."],
+      ["Other", "Did the smaller hoop make the outline easier to control?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z019_flower_height",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Trim the taller stems gradually and keep three at different heights to give the arrangement depth.",
+    "chat_turns": [
+      ["You", "These flowers look crowded because nearly every stem reaches the same height."],
+      ["Other", "How could we vary them without making the arrangement feel uneven?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z020_ferry_meeting",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Wait beside the ticket machines inside the terminal, and I'll meet you there ten minutes before boarding.",
+    "chat_turns": [
+      ["You", "I am taking the bus, while you will reach the ferry terminal on foot."],
+      ["Other", "Where should I wait so we do not miss each other?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z021_calligraphy_nib",
+    "split": "test",
+    "mode": "chat",
+    "draft": "The pointed nib gave me cleaner curves, while the broad one still suits the larger heading.",
+    "chat_turns": [
+      ["You", "I tested a broad nib and a pointed one on the invitation lettering."],
+      ["Other", "Which nib felt more controlled around the smaller names?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z022_keyboard_layout",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Yes, another layout is selected, so I'll switch back and test the punctuation keys in a blank note.",
+    "chat_turns": [
+      ["You", "Several punctuation keys suddenly produce different symbols on my laptop."],
+      ["Other", "The input language may have changed; can you see another layout selected?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z023_hand_drum",
+    "split": "test",
+    "mode": "chat",
+    "draft": "It's resting against the rug, not my legs, so I'll raise it onto my knees and try again.",
+    "chat_turns": [
+      ["You", "The hand drum sounds dull whenever I play it while sitting on the thick rug."],
+      ["Other", "Is its open bottom resting against the floor or your legs?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z024_welcome_lettering",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Could we make the main words taller and reserve the smaller lettering for the room and start time?",
+    "chat_turns": [
+      ["You", "The welcome sign is cheerful, but its message becomes hard to read across the hall."],
+      ["Other", "Which part should we enlarge without redesigning everything?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z025_cooking_stations",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Assign one pair to chopping and another to mixing, while the final pair prepares the serving table.",
+    "chat_turns": [
+      ["You", "Six people are helping at tonight's cooking club, but the kitchen has limited counter space."],
+      ["Other", "What arrangement would keep everyone useful without crowding the same counter?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z026_fan_rattle",
+    "split": "test",
+    "mode": "chat",
+    "draft": "I'd try the level desk pad first and keep the fan slightly away from the wall.",
+    "chat_turns": [
+      ["Other", "The small desk fan makes a rattling sound at its highest setting."],
+      ["You", "The front cover does not move, although the base rocks slightly on this shelf."],
+      ["Other", "What simple adjustment should we try first?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z027_science_display",
+    "split": "test",
+    "mode": "chat",
+    "draft": "The results graph belongs in the center, with the question above and the materials list beside the photographs.",
+    "chat_turns": [
+      ["Other", "Ari finished the experiment and now needs to assemble the science fair display."],
+      ["You", "We have a graph, three photographs, and short notes about the method."],
+      ["Other", "How should those pieces fit across the board?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z028_home_videos",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Choose the clearly dated tapes first and note each recording's label before placing it in the queue.",
+    "chat_turns": [
+      ["Other", "My parents found a box of old home videos with handwritten dates."],
+      ["You", "We want to digitize them but can only process four this weekend."],
+      ["Other", "Which four tapes belong at the front of the queue?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z029_marble_run",
+    "split": "test",
+    "mode": "chat",
+    "draft": "The sharp curve needs two extra blocks, and a slightly lower approach should keep the marble on track.",
+    "chat_turns": [
+      ["Other", "The children built a long marble run across the playroom floor."],
+      ["You", "The marble travels smoothly until it reaches one sharp cardboard bend."],
+      ["Other", "What change might keep it on the track?"]
+    ]
+  },
+  {
+    "id": "v2_chat_test_z030_duet_recording",
+    "split": "test",
+    "mode": "chat",
+    "draft": "Record the middle section by itself first, then play the full piece once without stopping for small mistakes.",
+    "chat_turns": [
+      ["Other", "Our duet sounds confident except for the handoff in the middle."],
+      ["You", "We want to record today's rehearsal and compare it with next week's practice."],
+      ["Other", "Which takes would give us the most useful comparison?"]
+    ]
+  }
+]

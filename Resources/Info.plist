@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- App Information -->
+    <key>CFBundleName</key>
+    <string>SpellType</string>
+
+    <key>CFBundleDisplayName</key>
+    <string>SpellType</string>
+
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+
+    <key>CFBundleVersion</key>
+    <string>21</string>
+
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.20</string>
+
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+
+    <key>CFBundleExecutable</key>
+    <string>SpellType</string>
+
+    <!-- App Icon -->
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+
+    <!-- Minimum macOS Version -->
+    <key>LSMinimumSystemVersion</key>
+    <string>$(MACOSX_DEPLOYMENT_TARGET)</string>
+
+    <!-- App Category -->
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.productivity</string>
+
+    <!-- UI Element (Menu Bar App) -->
+    <key>LSUIElement</key>
+    <true/>
+
+    <!-- Input ownership is a single-process contract. -->
+    <key>LSMultipleInstancesProhibited</key>
+    <true/>
+
+    <!-- Background Modes -->
+    <key>LSBackgroundOnly</key>
+    <false/>
+
+    <!-- High Resolution Capable -->
+    <key>NSHighResolutionCapable</key>
+    <true/>
+
+    <!-- Privacy Usage Descriptions -->
+
+    <!-- Accessibility Usage -->
+    <key>NSAccessibilityUsageDescription</key>
+    <string>SpellType uses Accessibility to read the active text field, follow your typing flow, and place accepted suggestions at the cursor. Suggestions are generated locally on your Mac.</string>
+
+    <!-- Copyright -->
+    <key>NSHumanReadableCopyright</key>
+    <string>Copyright © 2026 SpellType.</string>
+
+    <!-- App Transport Security -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <false/>
+    </dict>
+
+    <!-- Document Types (none for now) -->
+    <key>CFBundleDocumentTypes</key>
+    <array/>
+
+    <!-- URL Types (none for now) -->
+    <key>CFBundleURLTypes</key>
+    <array/>
+
+    <!-- Supported Platforms -->
+    <key>CFBundleSupportedPlatforms</key>
+    <array>
+        <string>MacOSX</string>
+    </array>
+</dict>
+</plist>

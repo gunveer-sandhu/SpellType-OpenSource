@@ -1,0 +1,41 @@
+.DS_Store
+/.build
+/.build-*
+/.spelltype-build-workflow.lock
+/.spelltype-build-recovery/
+/Packages
+xcuserdata/
+DerivedData/
+.netrc
+*.profraw
+__pycache__/
+*.pyc
+
+# Build Artifacts
+/build/
+SpellTypeApp.xcarchive/
+SpellType.app/
+SpellType_Installer.dmg
+SpellType-*.dmg
+AppIcon.icns
+
+# Temporary Build Files
+dmg_temp/
+pack.temp.dmg
+
+# Generated Xcode project (regenerate from project.yml with: make generate)
+SpellType.xcodeproj/
+
+# SPM artifacts (Xcode generates on demand)
+.swiftpm/
+
+# Editor/Tool Config
+.codex/
+
+# Local dev AX encyclopedia archives
+.spelltype-ax-probe/
+
+# Secrets
+.env
+.env.*
+!.env.example

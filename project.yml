@@ -1,0 +1,506 @@
+name: SpellType
+options:
+  bundleIdPrefix: com.spelltype
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "26.0"
+  createIntermediateGroups: true
+  defaultConfig: Debug
+  generateEmptyDirectories: false
+
+settings:
+  base:
+    ARCHS: arm64
+    SWIFT_VERSION: "6.2"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+
+packages:
+  mlx-swift:
+    url: https://github.com/ml-explore/mlx-swift
+    exactVersion: 0.31.3
+  mlx-swift-lm:
+    url: https://github.com/ml-explore/mlx-swift-lm
+    exactVersion: 2.31.3
+
+targets:
+  # -------------------------------------------------------
+  # SpellTypeDiagnostics — diagnostics support module
+  # -------------------------------------------------------
+  SpellTypeDiagnostics:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/Diagnostics
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.diagnostics
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeDiagnostics
+        DEFINES_MODULE: true
+
+  # -------------------------------------------------------
+  # SpellTypeInputEvents — low-level input-event contracts/tap
+  # -------------------------------------------------------
+  SpellTypeInputEvents:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/InputEvents
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.inputevents
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeInputEvents
+        DEFINES_MODULE: true
+    dependencies:
+      - sdk: ApplicationServices.framework
+
+  # -------------------------------------------------------
+  # SpellTypeInferenceContracts — raw inference facts shared across boundaries
+  # -------------------------------------------------------
+  SpellTypeInferenceContracts:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/InferenceContracts
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.inferencecontracts
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeInferenceContracts
+        DEFINES_MODULE: true
+
+  # -------------------------------------------------------
+  # SpellTypeModel — local model runtime
+  # -------------------------------------------------------
+  SpellTypeModel:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/Model
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.model
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeModel
+        DEFINES_MODULE: true
+    dependencies:
+      - target: SpellTypeInferenceContracts
+      - package: mlx-swift
+        product: MLX
+      - package: mlx-swift-lm
+        product: MLXLLM
+      - package: mlx-swift-lm
+        product: MLXLMCommon
+
+  # -------------------------------------------------------
+  # SpellTypeSurfaceProductContracts — surface-to-product contracts
+  # -------------------------------------------------------
+  SpellTypeSurfaceProductContracts:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/SurfaceProductContracts
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.surfaceproductcontracts
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeSurfaceProductContracts
+        DEFINES_MODULE: true
+
+  # -------------------------------------------------------
+  # SpellTypeSuggestionHandoff — suggestion handoff between autocomplete and surfaces
+  # -------------------------------------------------------
+  SpellTypeSuggestionHandoff:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/SuggestionHandoff
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.suggestionhandoff
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeSuggestionHandoff
+        DEFINES_MODULE: true
+
+  # -------------------------------------------------------
+  # SpellTypeProductWritingContracts — product-to-writing contracts
+  # -------------------------------------------------------
+  SpellTypeProductWritingContracts:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/ProductWritingContracts
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.productwritingcontracts
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeProductWritingContracts
+        DEFINES_MODULE: true
+
+  # -------------------------------------------------------
+  # SpellTypeWritingAutocompleteContracts — writing-to-autocomplete contracts
+  # -------------------------------------------------------
+  SpellTypeWritingAutocompleteContracts:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/WritingAutocompleteContracts
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.writingautocompletecontracts
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeWritingAutocompleteContracts
+        DEFINES_MODULE: true
+
+  # -------------------------------------------------------
+  # SpellTypeAutoComplete — autocomplete session and display policy
+  # -------------------------------------------------------
+  SpellTypeAutoComplete:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/AutoComplete
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.autocomplete
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeAutoComplete
+        DEFINES_MODULE: true
+    dependencies:
+      - target: SpellTypeInferenceContracts
+      - target: SpellTypeSuggestionHandoff
+      - target: SpellTypeWritingAutocompleteContracts
+
+  # -------------------------------------------------------
+  # SpellTypeWritingAdapters — shared writing prompt formatters
+  # -------------------------------------------------------
+  SpellTypeWritingAdapters:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/WritingAdapters
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.writingadapters
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeWritingAdapters
+        DEFINES_MODULE: true
+    dependencies:
+      - target: SpellTypeProductWritingContracts
+      - target: SpellTypeWritingAutocompleteContracts
+
+  # -------------------------------------------------------
+  # SpellTypeProductAdapters — app/product semantic adapters
+  # -------------------------------------------------------
+  SpellTypeProductAdapters:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/ProductAdapters
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.productadapters
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeProductAdapters
+        DEFINES_MODULE: true
+    dependencies:
+      - target: SpellTypeSurfaceProductContracts
+      - target: SpellTypeProductWritingContracts
+
+  # -------------------------------------------------------
+  # SpellTypeAccessibility — focused AX reading primitives
+  # -------------------------------------------------------
+  SpellTypeAccessibility:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/Accessibility
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.accessibility
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeAccessibility
+        DEFINES_MODULE: true
+    dependencies:
+      - sdk: ApplicationServices.framework
+
+  # -------------------------------------------------------
+  # SpellTypeSurfaceAdapters — host-specific read/write adapters
+  # -------------------------------------------------------
+  SpellTypeSurfaceAdapters:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType/SurfaceAdapters
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.surfaceadapters
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellTypeSurfaceAdapters
+        DEFINES_MODULE: true
+    dependencies:
+      - target: SpellTypeSuggestionHandoff
+      - target: SpellTypeSurfaceProductContracts
+      - target: SpellTypeAccessibility
+      - target: SpellTypeInputEvents
+      - target: SpellTypeDiagnostics
+      - sdk: ApplicationServices.framework
+
+  # -------------------------------------------------------
+  # SpellType — framework (library) target
+  # -------------------------------------------------------
+  SpellType:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/SpellType
+        excludes:
+          - Backend/**
+          - AutoComplete/**
+          - ProductAdapters/**
+          - ProductWritingContracts/**
+          - SuggestionHandoff/**
+          - SurfaceAdapters/**
+          - SurfaceProductContracts/**
+          - WritingAdapters/**
+          - WritingAutocompleteContracts/**
+          - Accessibility/**
+          - Diagnostics/**
+          - InferenceContracts/**
+          - InputEvents/**
+          - Model/**
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.framework
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        PRODUCT_NAME: SpellType
+        DEFINES_MODULE: true
+    dependencies:
+      - target: SpellTypeDiagnostics
+      - target: SpellTypeAccessibility
+      - target: SpellTypeInputEvents
+      - target: SpellTypeInferenceContracts
+      - target: SpellTypeModel
+      - target: SpellTypeAutoComplete
+      - target: SpellTypeSuggestionHandoff
+      - target: SpellTypeProductAdapters
+      - target: SpellTypeProductWritingContracts
+      - target: SpellTypeSurfaceAdapters
+      - target: SpellTypeSurfaceProductContracts
+      - target: SpellTypeWritingAdapters
+      - target: SpellTypeWritingAutocompleteContracts
+      - sdk: ApplicationServices.framework
+
+  # -------------------------------------------------------
+  # SpellTypeApp — main application target
+  # -------------------------------------------------------
+  SpellTypeApp:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/SpellTypeApp
+    resources:
+      - path: Sources/SpellTypeApp/PrivacyInfo.xcprivacy
+      - path: Sources/SpellTypeApp/Assets.xcassets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.community
+        PRODUCT_NAME: SpellType
+        PRODUCT_MODULE_NAME: SpellTypeApp
+        INFOPLIST_FILE: Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Resources/SpellType.entitlements
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        ENABLE_HARDENED_RUNTIME: true
+        LD_RUNPATH_SEARCH_PATHS:
+          - "@executable_path/../Frameworks"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: false
+        COMBINE_HIDPI_IMAGES: true
+      configs:
+        Release:
+          CODE_SIGN_ENTITLEMENTS: Resources/SpellType.Release.entitlements
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+    dependencies:
+      - target: SpellTypeDiagnostics
+        embed: true
+      - target: SpellTypeInputEvents
+        embed: true
+      - target: SpellTypeInferenceContracts
+        embed: true
+      - target: SpellTypeModel
+        embed: true
+      - target: SpellTypeAccessibility
+        embed: true
+      - target: SpellTypeAutoComplete
+        embed: true
+      - target: SpellTypeSuggestionHandoff
+        embed: true
+      - target: SpellTypeProductAdapters
+        embed: true
+      - target: SpellTypeProductWritingContracts
+        embed: true
+      - target: SpellTypeSurfaceAdapters
+        embed: true
+      - target: SpellTypeSurfaceProductContracts
+        embed: true
+      - target: SpellTypeWritingAdapters
+        embed: true
+      - target: SpellTypeWritingAutocompleteContracts
+        embed: true
+      - target: SpellType
+        embed: true
+
+  # -------------------------------------------------------
+  # SpellTypeTests — focused app behavior and migration coverage
+  # -------------------------------------------------------
+  SpellTypeTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests/SpellTypeTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.tests
+        GENERATE_INFOPLIST_FILE: true
+    dependencies:
+      - target: SpellType
+      - target: SpellTypeModel
+      - target: SpellTypeSuggestionHandoff
+
+  # -------------------------------------------------------
+  # SpellTypeAXProbeTool — local dev AX encyclopedia archive
+  # -------------------------------------------------------
+  # Standalone development tool. It deliberately does not depend on the
+  # SpellType framework so production autocomplete code does not carry probe
+  # capture/query machinery.
+  SpellTypeAXProbeTool:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Sources/SpellTypeAXProbeTool
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.axprobe
+        PRODUCT_NAME: spelltype-axprobe
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        LD_RUNPATH_SEARCH_PATHS:
+          - "@executable_path"
+    dependencies:
+      - sdk: ApplicationServices.framework
+      - sdk: libsqlite3.tbd
+
+  # -------------------------------------------------------
+  # SpellTypeCodexQualityEvalTool — synthetic local OLMo quality benchmark
+  # -------------------------------------------------------
+  # Standalone development tool. It builds prompts through the production
+  # Codex product and shared writing adapters, but does not ship in SpellType.
+  SpellTypeCodexQualityEvalTool:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Sources/SpellTypeCodexQualityEvalTool
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.codexqualityeval
+        PRODUCT_NAME: spelltype-codex-quality-eval
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        LD_RUNPATH_SEARCH_PATHS:
+          - "@executable_path"
+    dependencies:
+      - target: SpellTypeAutoComplete
+      - target: SpellTypeModel
+      - target: SpellTypeProductAdapters
+      - target: SpellTypeProductWritingContracts
+      - target: SpellTypeSurfaceAdapters
+      - target: SpellTypeSurfaceProductContracts
+      - target: SpellTypeWritingAdapters
+      - target: SpellTypeWritingAutocompleteContracts
+
+  # -------------------------------------------------------
+  # SpellTypeChatGPTQualityEvalTool — host-context and prompt replay gate
+  # -------------------------------------------------------
+  # Standalone development tool. It replays representative ChatGPT AX
+  # transcript structures through the production SurfaceAdapter extractor and
+  # the resulting context through the production product/writing adapters.
+  SpellTypeChatGPTQualityEvalTool:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Sources/SpellTypeChatGPTQualityEvalTool
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spelltype.chatgptqualityeval
+        PRODUCT_NAME: spelltype-chatgpt-quality-eval
+        GENERATE_INFOPLIST_FILE: true
+        SKIP_INSTALL: true
+        LD_RUNPATH_SEARCH_PATHS:
+          - "@executable_path"
+    dependencies:
+      - sdk: AppKit.framework
+      - target: SpellTypeAccessibility
+      - target: SpellTypeProductAdapters
+      - target: SpellTypeSurfaceAdapters
+      - target: SpellTypeSurfaceProductContracts
+      - target: SpellTypeWritingAdapters
+      - target: SpellTypeWritingAutocompleteContracts
+
+schemes:
+  SpellTypeApp:
+    build:
+      targets:
+        SpellTypeApp: all
+    run:
+      config: Debug
+      executable: SpellTypeApp
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - SpellTypeTests
+    archive:
+      config: Release
+
+  SpellTypeAXProbeTool:
+    build:
+      targets:
+        SpellTypeAXProbeTool: all
+    run:
+      config: Debug
+      executable: SpellTypeAXProbeTool
+
+  SpellTypeCodexQualityEvalTool:
+    build:
+      targets:
+        SpellTypeCodexQualityEvalTool: all
+    run:
+      config: Debug
+      executable: SpellTypeCodexQualityEvalTool
+
+  SpellTypeChatGPTQualityEvalTool:
+    build:
+      targets:
+        SpellTypeChatGPTQualityEvalTool: all
+    run:
+      config: Debug
+      executable: SpellTypeChatGPTQualityEvalTool
