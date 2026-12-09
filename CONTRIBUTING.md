@@ -1,7 +1,10 @@
-# Working on a fork
+# Contributing to SpellType
 
-Start with the [build instructions](README.md#build-and-run). Run the nearest
-check when you change the app, and record the result in your fork.
+Issues, pull requests, and forks are welcome. See the
+[project status](README.md#project-status) for maintenance and response expectations.
+
+Start with the [build instructions](README.md#build-and-run). Run the checks
+that cover your change, and include the results when opening a pull request.
 
 | Change | Command |
 | --- | --- |

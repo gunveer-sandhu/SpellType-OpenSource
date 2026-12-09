@@ -28,5 +28,5 @@ make codex-quality-eval ARGS="export-prompts --input /path/to/cases.jsonl"
 make codex-quality-eval ARGS="run-jsonl --input /path/to/compiled-cases.jsonl"
 ```
 
-See [the release 004 model record](../../docs/model-release-004.md) for the
-production model decision and retained provenance.
+See [model provenance](../../docs/model.md#model-provenance) for the upstream
+revision and how the released weights were prepared.
