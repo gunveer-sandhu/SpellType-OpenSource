@@ -2,8 +2,12 @@
 
 ## Get the model
 
-- [Model ZIP (1.68 GB)](https://github.com/gunveer-sandhu/SpellType-OpenSource/releases/download/v1.0.20/spelltype-model-mac-arm64-stable-004.zip)
-- [SHA-256 checksum](https://github.com/gunveer-sandhu/SpellType-OpenSource/releases/download/v1.0.20/spelltype-model-mac-arm64-stable-004.zip.sha256)
+Both hosts provide the same 1.68 GB archive and SHA-256 checksum.
+
+| Source | Model archive | Checksum |
+| --- | --- | --- |
+| GitHub Releases | [Model ZIP](https://github.com/gunveer-sandhu/SpellType-OpenSource/releases/download/v1.0.20/spelltype-model-mac-arm64-stable-004.zip) | [SHA-256](https://github.com/gunveer-sandhu/SpellType-OpenSource/releases/download/v1.0.20/spelltype-model-mac-arm64-stable-004.zip.sha256) |
+| Hugging Face | [Model ZIP](https://huggingface.co/gunveersandhu/spelltype-model-mac-arm64-stable-004/resolve/8d57e3bc26bd6d7a3cac83a7f47b9bfd89e9e731/spelltype-model-mac-arm64-stable-004.zip) | [SHA-256](https://huggingface.co/gunveersandhu/spelltype-model-mac-arm64-stable-004/resolve/8d57e3bc26bd6d7a3cac83a7f47b9bfd89e9e731/spelltype-model-mac-arm64-stable-004.zip.sha256) |
 
 The archive contains the exact model files that the app verifies at import.
 
